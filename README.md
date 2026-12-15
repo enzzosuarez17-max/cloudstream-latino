@@ -7,12 +7,12 @@ Listas **M3U** de **películas y series** en español latino para CloudStream, c
 | Carpeta | Archivo | Contenido |
 |---|---|---|
 | `listas/` | `PELIS-LATINO.m3u` | 11.070 películas (59 categorías) del panel Stalker Latino, todas con `tvg-logo` (portada) |
-| `listas/` | `SERIES-LATINO.m3u` | 111.611 episodios de 2.805 series, nombres completos y **organizados por serie y temporada** (9.308 grupos), todos con `tvg-logo`. Incluye **Casados con hijos (2005) (Argentina)** completa (212 episodios: T1 137 + T2 75), las versiones **(1987) (EE.UU.)** y **(2004) (Colombia)** desambiguadas, y **Peaky Blinders (2013)** completa en español latino (36 episodios, 6 temporadas; h264 1280x692/720 a 1920x960, audio en español verificado) |
+| `listas/` | `SERIES-LATINO.m3u` | 112.176 episodios de 2.829 series, nombres completos y **organizados por serie y temporada** (9.349 grupos), todos con `tvg-logo`. Incluye **Casados con hijos (2005) (Argentina)** completa (212 episodios: T1 137 + T2 75), las versiones **(1987) (EE.UU.)** y **(2004) (Colombia)** desambiguadas, y **Peaky Blinders (2013)** completa en español latino (36 episodios, 6 temporadas; h264 1280x692/720 a 1920x960, audio en español verificado). Además incluye 24 series verificadas del índice Matnos no duplicadas (566 episodios en español latino; p. ej. Daria, Narcos: Colombia, Física o Química, Ciencia Traviesa, Okupas y Mujeres Asesinas) |
 | `listas/` | `NETFLIX-LATINO.m3u` | **Netflix**: 882 películas + 618 series / 12.043 episodios, organizado por temporada, con portada |
 | `listas/` | `NETFLIX-SERIES-LATINO.m3u` | **Netflix solo series**: 614 series / 12.043 episodios (sin películas), por temporada, con portada |
 | `listas/` | `MP4-PUBLICOS-ZEDFLIX.m3u` | 1.224 películas MP4 directas (sin cuenta), todas con `tvg-logo` |
 | `listas/` | `MP4-PUBLICOS-HOGARTV.m3u` | 160 películas MP4 directas (sin cuenta), todas con `tvg-logo` |
-| `catalogos/` | `stalker-latino.json` | 11.070 pelis + 2.805 series + 1.137 canales, con `link`, `poster` y `fondo` |
+| `catalogos/` | `stalker-latino.json` | 11.070 pelis + 2.829 series + 1.137 canales, con `link`, `poster` y `fondo` |
 | `catalogos/` | `zedflix.json` | 6.032 pelis + 3.055 series (catálogo API Zedflix) con `poster` y `fondo` |
 | `catalogos/` | `hogartv.json` | 580 pelis + 2.721 series (catálogo API HogarTV) con `poster` y `fondo` |
 | `catalogos/` | `fuentes.json` | Índice de las 7 fuentes |
