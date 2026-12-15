@@ -7,8 +7,8 @@
  "actualizado": "2026-12-15",
  "totales": {
   "peliculas": 11070,
-  "series": 2803,
-  "episodios": 111363,
+  "series": 2804,
+  "episodios": 111575,
   "canales": 1137
  },
  "categorias_peliculas": [
@@ -391935,7 +391935,7 @@
    "fondo": "https://image.tmdb.org/t/p/original/z95mrTaae0yQRpqVLHXm3rkTU6a.jpg"
   },
   {
-   "nombre": "Casados con hijos (1987)",
+   "nombre": "Casados con hijos (1987) (EE.UU.)",
    "anio": "1987",
    "genero": "Comedia",
    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5pBpIBWudxv1kisNL4rj41RLjpZ.jpg",
@@ -570767,7 +570767,7 @@
    "fondo": "https://image.tmdb.org/t/p/original/5zmiBoMzeeVdQ62no55JOJMY498.jpg"
   },
   {
-   "nombre": "Casados con hijos (2004)",
+   "nombre": "Casados con hijos (2004) (Colombia)",
    "anio": "2004",
    "genero": "Comedia",
    "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/q6NUCthyBfsWfMSJvhunm46ULUq.jpg",
@@ -818628,6 +818628,1292 @@
     }
    ],
    "fondo": "https://image.tmdb.org/t/p/original/5vUux2vNUTqwCzb7tVcH18XnsF.jpg"
+  },
+  {
+   "nombre": "Casados con hijos (2005) (Argentina)",
+   "anio": "2005",
+   "genero": "Comedia",
+   "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/b4MWFEp2lSBgIo6byrRvqRXXz8e.jpg",
+   "plot": "Serie de comedia argentina emitida por Telefe entre 2005 y 2006. La familia Argento vive en el barrio de Bajo Flores, Buenos Aires: Pepe Argento (Guillermo Francella) y Mirtha (Florencia Peña), con sus hijos Paloma (Luisana Lopilato) y Ciro (Darío Lopilato), junto a sus vecinos Dardo Fuseneco (Marcelo de Bellis) y Érica (Érica Rivas).",
+   "temporadas": [
+    1,
+    2
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E01 - Hogar dulce hogar",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-001.%20Hogar%20dulce%20hogar%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E02 - Supergía",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-002.%20Superg%C3%ADa%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E03 - Un tiro al aire",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-003.%20Un%20tiro%20al%20aire%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E04 - Te lo digo por mi bien",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-004.%20Te%20lo%20digo%20por%20mi%20bien%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E05 - Toro Viejo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-005.%20Toro%20Viejo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E06 - Bardo en lo de Dardo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-006.%20Bardo%20en%20lo%20de%20Dardo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E07 - Pepe toma cartas en el asunto",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-007.%20Pepe%20toma%20cartas%20en%20el%20asunto%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E08 - La primera trabajadora",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-008.%20La%20primera%20trabajadora%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E09 - Las promotogas",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-009.%20Las%20promotogas%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E10 - Pepesadillas",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-010.%20Pepesadillas%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E11 - Lo quién es el jefe",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-011.%20Lo%20Qui%C3%A9n%20es%20el%20jefe%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E12 - Calentitos los panchos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-012.%20Calentitos%20los%20panchos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E13 - Mar de las Pompas fúnebres (Parte 1)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-013.%20Mar%20de%20las%20Pompas%20f%C3%BAnebres%20%28Parte%201%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E14 - Mar de las Pompas fúnebres (Parte 2)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-014.%20Mar%20de%20las%20Pompas%20f%C3%BAnebres%20%28Parte%202%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E15 - Tesoro mío",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-015.%20Tesoro%20m%C3%ADo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E16 - Todos los perros van en celo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-016.%20Todos%20los%20perros%20van%20en%20celo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E17 - Arde Troya",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-017.%20Arde%20Troya%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E18 - Los Argento pierden la línea",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-018.%20Los%20Argento%20pierden%20la%20l%C3%ADnea%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 19,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E19 - Los caballos las prefieren rubias",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-019.%20Los%20caballos%20las%20prefieren%20rubias%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 20,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E20 - Como bola sin manija",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-020.%20Como%20bola%20sin%20manija%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 21,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E21 - Dardito bigotito",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-021.%20Dardito%20bigotito%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 22,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E22 - La venganza será terrible",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-022.%20La%20venganza%20ser%C3%A1%20terrible%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 23,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E23 - Gracias a la Vivi",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-023.%20Gracias%20a%20la%20Vivi%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 24,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E24 - Los exterminators",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-024.%20Los%20exterminators%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 25,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E25 - Me quiere, no me quiere",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-025.%20Me%20quiere%2C%20no%20me%20quiere%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 26,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E26 - Dardo, el imparable",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-026.%20Dardo%2C%20el%20imparable%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 27,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E27 - El juego de las lágrimas (Parte 1)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-027.%20El%20juego%20de%20las%20l%C3%A1grimas%20%28Parte%201%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 28,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E28 - El juego de las lágrimas (Parte 2)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-028.%20El%20juego%20de%20las%20l%C3%A1grimas%20%28Parte%202%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 29,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E29 - Billetera mata galán",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-029.%20Billetera%20mata%20gal%C3%A1n%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 30,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E30 - El libro de la buena memoria",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-030.%20El%20libro%20de%20la%20buena%20memoria%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 31,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E31 - Sandro sudario",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-031.%20Sandro%20sudario%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 32,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E32 - Ese es mi amigo el puma",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-032.%20Ese%20es%20mi%20amigo%20el%20puma%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 33,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E33 - Un inodoro para Pepe",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-033.%20Un%20inodoro%20para%20Pepe%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 34,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E34 - El cumpleaños de Moni",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-034.%20El%20cumplea%C3%B1os%20de%20Moni%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 35,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E35 - Sábado busarda",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-035.%20S%C3%A1bado%20busarda%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 36,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E36 - Ese abogado del diablo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-036.%20Ese%20abogado%20del%20diablo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 37,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E37 - El sueño de la gitana",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-037.%20El%20sue%C3%B1o%20de%20la%20gitana%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 38,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E38 - La peluquería de Don Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-038.%20La%20peluquer%C3%ADa%20de%20Don%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 39,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E39 - La cena de los tontos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-039.%20La%20cena%20de%20los%20tontos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 40,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E40 - Fantasías avivadas de ayer y hoy",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-040.%20Fantas%C3%ADas%20avivadas%20de%20ayer%20y%20hoy%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 41,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E41 - Recursos inhumanos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-041.%20Recursos%20inhumanos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 42,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E42 - Un golpe bajo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-042.%20Un%20golpe%20bajo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 43,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E43 - Casa tomada",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-043.%20Casa%20tomada%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 44,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E44 - Deus ex-machina",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-044.%20Deus%20ex-machina%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 45,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E45 - Unión vecinal",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-045.%20Uni%C3%B3n%20vecinal%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 46,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E46 - La ventana indiscreta",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-046.%20La%20ventana%20indiscreta%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 47,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E47 - Un ángel para tu soledad (Parte 1)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-047.%20Un%20%C3%A1ngel%20para%20tu%20soledad%20%28Parte%201%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 48,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E48 - Un ángel para tu soledad (Parte 2)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-048.%20Un%20%C3%A1ngel%20para%20tu%20soledad%20%28Parte%202%29%20%5B1080p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 49,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E49 - Mente insana in corpore insano",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-049.%20Mente%20insana%20in%20corpore%20insano%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 50,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E50 - Mondo Cane",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-050.%20Mondo%20Cane%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 51,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E51 - La ley de la caries",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-051.%20La%20ley%20de%20la%20caries%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 52,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E52 - Tristeza nao tem fim",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-052.%20Tristeza%20nao%20tem%20fim%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 53,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E53 - La gansa de la fortuna",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-053.%20La%20gansa%20de%20la%20fortuna%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 54,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E54 - 0-800-Nabo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-054.%200-800-Nabo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 55,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E55 - Esquizoargento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-055.%20Esquizoargento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 56,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E56 - El zoo-ilógico",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-056.%20El%20zoo-il%C3%B3gico%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 57,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E57 - El zapatero en el tejado",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-057.%20El%20zapatero%20en%20el%20tejado%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 58,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E58 - Los rubios",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-058.%20Los%20rubios%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 59,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E59 - Asignaturas pen-dientes",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-059.%20Asignaturas%20pen-dientes%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 60,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E60 - El adiós de Dardo (Parte 1)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-060.%20El%20adi%C3%B3s%20de%20Dardo%20%28Parte%201%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 61,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E61 - El adiós de Dardo (Parte 2)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-061.%20El%20adi%C3%B3s%20de%20Dardo%20%28Parte%202%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 62,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E62 - Un Argento independiente",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-062.%20Un%20Argento%20independiente%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 63,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E63 - Dardo, el fugitivo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-063.%20Dardo%2C%20el%20fugitivo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 64,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E64 - Todo por la Mosca",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-064.%20Todo%20por%20la%20Mosca%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 65,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E65 - Empepeorando",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-065.%20Empepeorando%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 66,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E66 - Los Argento meten el perro",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-066.%20Los%20Argento%20meten%20el%20perro%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 67,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E67 - Los de afuera tiran palos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-067.%20Los%20de%20afuera%20tiran%20palos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 68,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E68 - Sana, sana colita de rana",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-068.%20Sana%2C%20sana%20colita%20de%20rana%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 69,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E69 - Cultura y calentura",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-069.%20Cultura%20y%20calentura%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 70,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E70 - El bebé más caro del mundo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-070.%20El%20beb%C3%A9%20m%C3%A1s%20caro%20del%20mundo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 71,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E71 - Hay alguien ahí",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-071.%20Hay%20alguien%20ah%C3%AD%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 72,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E72 - La vuelta de Dardo (Parte 1)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-072.%20La%20vuelta%20de%20Dardo%20%28Parte%201%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 73,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E73 - La vuelta de Dardo (Parte 2)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-073.%20La%20vuelta%20de%20Dardo%20%28Parte%202%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 74,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E74 - El padrino Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-074.%20El%20padrino%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 75,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E75 - Yo soy el Pepe de la gente",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-075.%20Yo%20soy%20el%20Pepe%20de%20la%20gente%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 76,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E76 - Crees que soy sexy",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-076.%20Crees%20que%20soy%20sexy%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 77,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E77 - El baño es el mejor amigo del hombre",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-077.%20El%20ba%C3%B1o%20es%20el%20mejor%20amigo%20del%20hombre%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 78,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E78 - Todo por un vinilo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-078.%20Todo%20por%20un%20vinilo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 79,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E79 - Paola, la reina de las salchichas",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-079.%20Paola%2C%20la%20reina%20de%20las%20salchichas%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 80,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E80 - Pañales y videos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-080.%20Pa%C3%B1ales%20y%20videos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 81,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E81 - La separación (Parte 1)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-081.%20La%20separaci%C3%B3n%20%28Parte%201%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 82,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E82 - La separación (Parte 2)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-082.%20La%20separaci%C3%B3n%20%28Parte%202%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 83,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E83 - La separación (Parte 3)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-083.%20La%20separaci%C3%B3n%20%28Parte%203%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 84,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E84 - La separación (Parte 4)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-084.%20La%20separaci%C3%B3n%20%28Parte%204%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 85,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E85 - Los Argento en el hipermercado (Parte 1)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-085.%20Los%20Argento%20en%20el%20hipermercado%20%28Parte%201%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 86,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E86 - Los Argento en el hipermercado (Parte 2)",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-086.%20Los%20Argento%20en%20el%20hipermercado%20%28Parte%202%29%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 87,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E87 - Fatiga, el semental",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-087.%20Fatiga%2C%20el%20semental%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 88,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E88 - Los niños que escriben en el cielo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-088.%20Los%20ni%C3%B1os%20que%20escriben%20en%20el%20cielo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 89,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E89 - Quién llamó a la cigüeña",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-089.%20Qui%C3%A9n%20llam%C3%B3%20a%20la%20cig%C3%BCe%C3%B1a%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 90,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E90 - Las aventuras de MioPepe Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-090.%20Las%20aventuras%20de%20MioPepe%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 91,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E91 - Argento que bien se TV",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-091.%20Argento%20que%20bien%20se%20TV%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 92,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E92 - El inspector Pepe y el caso del Ojo del Faraón",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-092.%20El%20inspector%20Pepe%20y%20el%20caso%20del%20Ojo%20del%20Fara%C3%B3n%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 93,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E93 - El testamento de Pepe",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-093.%20El%20testamento%20de%20Pepe%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 94,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E94 - El deporte y Añanga",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-094.%20El%20deporte%20y%20A%C3%B1anga%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 95,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E95 - El cumpleaños de Coqui",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-095.%20El%20cumplea%C3%B1os%20de%20Coqui%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 96,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E96 - Rockeando en lo de los Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-096.%20Rockeando%20en%20lo%20de%20los%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 97,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E97 - Moni pitonisa",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-097.%20Moni%20pitonisa%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 98,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E98 - Un natalicio para el hospicio",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-098.%20Un%20natalicio%20para%20el%20hospicio%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 99,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E99 - Un Argento fuera de estación",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-099.%20Un%20Argento%20fuera%20de%20estaci%C3%B3n%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 100,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E100 - 100% Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-100.%20100%25%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 101,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E101 - Paola, la empleada del mes",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-101.%20Paola%2C%20la%20empleada%20del%20mes%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 102,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E102 - La venganza del muerto",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-102.%20La%20venganza%20del%20muerto%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 103,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E103 - Un Argento suelto en la universidad",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-103.%20Un%20Argento%20suelto%20en%20la%20universidad%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 104,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E104 - El debut de Coqui",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-104.%20El%20debut%20de%20Coqui%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 105,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E105 - El debut y despedida de Coqui",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-105.%20El%20debut%20y%20despedida%20de%20Coqui%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 106,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E106 - Los Argento fraudulentos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-106.%20Los%20Argento%20fraudulentos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 107,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E107 - Todo preso es político",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-107.%20Todo%20preso%20es%20pol%C3%ADtico%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 108,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E108 - Un Pepe de historieta",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-108.%20Un%20Pepe%20de%20historieta%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 109,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E109 - Tiempo de calientes",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-109.%20Tiempo%20de%20calientes%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 110,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E110 - Una de piratas",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-110.%20Una%20de%20piratas%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 111,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E111 - Viejos son los trapos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-111.%20Viejos%20son%20los%20trapos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 112,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E112 - Un golpe, una palpada y enseguida volvemos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-112.%20Un%20golpe%2C%20una%20palpada%20y%20enseguida%20volvemos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 113,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E113 - Cine de super acción",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-113.%20Cine%20de%20super%20acci%C3%B3n%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 114,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E114 - Rapipepe",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-114.%20Rapipepe%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 115,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E115 - Los doce sueldos del patíbulo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-115.%20Los%20doce%20sueldos%20del%20pat%C3%ADbulo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 116,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E116 - Pepe está en oferta",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-116.%20Pepe%20est%C3%A1%20en%20oferta%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 117,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E117 - Pepe Argento, el encapotado",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-117.%20Pepe%20Argento%2C%20el%20encapotado%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 118,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E118 - Si quiere saber qué pasa en este capítulo, apriete 1",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-118.%20Si%20quiere%20saber%20qu%C3%A9%20pasa%20en%20este%20cap%C3%ADtulo%2C%20apriete%201%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 119,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E119 - Remoras y metrosexuales",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-119.%20Remoras%20y%20metrosexuales%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 120,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E120 - El sátiro de la media tres cuartos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-120.%20El%20s%C3%A1tiro%20de%20la%20media%20tres%20cuartos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 121,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E121 - Canción para mi muerte",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-121.%20Canci%C3%B3n%20para%20mi%20muerte%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 122,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E122 - El demonio matrimonio",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-122.%20El%20demonio%20matrimonio%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 123,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E123 - El sexo sentido",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-123.%20El%20sexo%20sentido%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 124,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E124 - Fatiga y el increíble Coqui",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-124.%20Fatiga%20y%20el%20incre%C3%ADble%20Coqui%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 125,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E125 - Pepe decapitado",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-125.%20Pepe%20decapitado%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 126,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E126 - Los celos de Pepe",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-126.%20Los%20celos%20de%20Pepe%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 127,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E127 - La vida por un sillón",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-127.%20La%20vida%20por%20un%20sill%C3%B3n%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 128,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E128 - La manzana de la discordia",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-128.%20La%20manzana%20de%20la%20discordia%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 129,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E129 - La venta del Chevy",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-129.%20La%20venta%20del%20Chevy%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 130,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E130 - Pepe, el romántico",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-130.%20Pepe%2C%20el%20rom%C3%A1ntico%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 131,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E131 - El ángel del Abasto",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-131.%20El%20%C3%A1ngel%20del%20Abasto%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 132,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E132 - Sexo, cola y rock and roll",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-132.%20Sexo%2C%20cola%20y%20rock%20and%20roll%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 133,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E133 - Algo sabe Paola",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-133.%20Algo%20sabe%20Paola%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 134,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E134 - Moni radioactiva",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-134.%20Moni%20radioactiva%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 135,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E135 - Durmiendo junto a la enemiga",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-135.%20Durmiendo%20junto%20a%20la%20enemiga%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 136,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E136 - Pepe, el jodón",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-136.%20Pepe%2C%20el%20jod%C3%B3n%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 137,
+     "titulo": "Casados con hijos (2005) (Argentina) - S01E137 - El gran final",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T1-137.%20El%20gran%20final%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E01 - Pepe qué mal se te ve",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-01.%20Pepe%20qu%C3%A9%20mal%20se%20te%20ve%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E02 - El pozo de la infelicidad",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-02.%20El%20pozo%20de%20la%20infelicidad%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E03 - Zapatero a tus zapatos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-03.%20Zapatero%20a%20tus%20zapatos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E04 - Pepe, el héroe del régimen",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-04.%20Pepe%2C%20el%20h%C3%A9roe%20del%20r%C3%A9gimen%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E05 - Mi enfermedad",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-05.%20Mi%20enfermedad%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E06 - Doble vida",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-06.%20Doble%20vida%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E07 - La cruz de Pepe Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-07.%20La%20cruz%20de%20Pepe%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E08 - Hard Gol Café",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-08.%20Hard%20Gol%20Caf%C3%A9%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E09 - Casa tomada",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-09.%20Casa%20tomada%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E10 - Esposo se alquila",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-10.%20Esposo%20se%20alquila%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 11,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E11 - Los buscadores del sexo perdido",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-11.%20Los%20buscadores%20del%20sexo%20perdido%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 12,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E12 - Cenizas del paraíso",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-12.%20Cenizas%20del%20para%C3%ADso%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 13,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E13 - Muñeca brava",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-13.%20Mu%C3%B1eca%20brava%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 14,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E14 - Una Moni último modelo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-14.%20Una%20Moni%20%C3%BAltimo%20modelo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 15,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E15 - La epidemia Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-15.%20La%20epidemia%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 16,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E16 - Hasta que la suerte nos separe",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-16.%20Hasta%20que%20la%20suerte%20nos%20separe%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 17,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E17 - El roland garrón de los Fuseneco",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-17.%20El%20roland%20garr%C3%B3n%20de%20los%20Fuseneco%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 18,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E18 - Pepe, el demoledor",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-18.%20Pepe%2C%20el%20demoledor%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 19,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E19 - Vidas cruzadas",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-19.%20Vidas%20cruzadas%20%5B480p%7D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 20,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E20 - Poderosa Afrodita",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-20.%20Poderosa%20Afrodita%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 21,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E21 - La tormenta imperfecta",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-21.%20La%20tormenta%20imperfecta%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 22,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E22 - La mancha voráz",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-22.%20La%20mancha%20vor%C3%A1z%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 23,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E23 - La época de las cruzadas",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-23.%20La%20%C3%A9poca%20de%20las%20cruzadas%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 24,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E24 - La mucamita que dio el mal paso",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-24.%20La%20mucamita%20que%20dio%20el%20mal%20paso%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 25,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E25 - Los invasores",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-25.%20Los%20invasores%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 26,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E26 - El hijo de la exnovia",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-26.%20El%20hijo%20de%20la%20exnovia%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 27,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E27 - Il morto que ladra",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-27.%20Il%20morto%20que%20ladra%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 28,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E28 - Pepe, ratonazo de laboratorio",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-28.%20Pepe%2C%20ratonazo%20de%20laboratorio%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 29,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E29 - El deporte y el hambre",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-29.%20El%20deporte%20y%20el%20hambre%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 30,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E30 - El imperfecto asesino",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-30.%20El%20imperfecto%20asesino%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 31,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E31 - Como por arte de mafia",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-31.%20Como%20por%20arte%20de%20mafia%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 32,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E32 - Sudor de Gavilanes",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-32.%20Sudor%20de%20Gavilanes%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 33,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E33 - Moni en la cuarta dimensión",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-33.%20Moni%20en%20la%20cuarta%20dimensi%C3%B3n%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 34,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E34 - Pepe en Pampa y la Vía Láctea",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-34.%20Pepe%20en%20Pampa%20y%20la%20V%C3%ADa%20L%C3%A1ctea%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 35,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E35 - Los cavadores del curro perdido",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-35.%20Los%20cavadores%20del%20curro%20perdido%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 36,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E36 - Juego de dados, juego de villanos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-36.%20Juego%20de%20dados%2C%20juego%20de%20villanos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 37,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E37 - El cortito de Pepe Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-37.%20El%20cortito%20de%20Pepe%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 38,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E38 - Una filial para Pepe Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-38.%20Una%20filial%20para%20Pepe%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 39,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E39 - El duro rostro de la política",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-39.%20El%20duro%20rostro%20de%20la%20pol%C3%ADtica%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 40,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E40 - La maldición Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-40.%20La%20maldici%C3%B3n%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 41,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E41 - El Día de la Raza Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-41.%20El%20D%C3%ADa%20de%20la%20Raza%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 42,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E42 - Rocky Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-42.%20Rocky%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 43,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E43 - La selva de Moni",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-43.%20La%20selva%20de%20Moni%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 44,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E44 - Ser o no ser Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-44.%20Ser%20o%20no%20ser%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 45,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E45 - El milagro Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-45.%20El%20milagro%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 46,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E46 - La mafia canelones",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-46.%20La%20mafia%20canelones%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 47,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E47 - Sobreviviendo a los Argento",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-47.%20Sobreviviendo%20a%20los%20Argento%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 48,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E48 - Tomátelo con soda",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-48.%20Tom%C3%A1telo%20con%20soda%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 49,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E49 - Vamos a la playa",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-49.%20Vamos%20a%20la%20playa%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 50,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E50 - Tigre suelto, vaca instalada",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-50.%20Tigre%20suelto%2C%20vaca%20instalada%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 51,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E51 - Dejad que los problemas vengan a Pepe",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-51.%20Dejad%20que%20los%20problemas%20vengan%20a%20Pepe%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 52,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E52 - Cero cero Pepe, agente secreto",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-52.%20Cero%20cero%20Pepe%2C%20agente%20secreto%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 53,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E53 - Las novicias rebeldes",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-53.%20Las%20novicias%20rebeldes%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 54,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E54 - Cuestión de pesos... pesados",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-54.%20Cuesti%C3%B3n%20de%20pesos...%20pesados%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 55,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E55 - El conventillo de la culona",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-55.%20El%20conventillo%20de%20la%20culona%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 56,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E56 - La jaula de los locos",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-56.%20La%20jaula%20de%20los%20locos%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 57,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E57 - La última curda de los Fuseneco",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-57.%20La%20%C3%BAltima%20curda%20de%20los%20Fuseneco%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 58,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E58 - Coqui rock",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-58.%20Coqui%20rock%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 59,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E59 - Estoy hecho un demonio",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-59.%20Estoy%20hecho%20un%20demonio%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 60,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E60 - Un bum bum editorial",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-60.%20Un%20bum%20bum%20editorial%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 61,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E61 - Enjauladas",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-61.%20Enjauladas%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 62,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E62 - Coqui de América",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-62.%20Coqui%20de%20Am%C3%A9rica%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 63,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E63 - Los Argento y el retiro involuntario",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-63.%20Los%20Argento%20y%20el%20retiro%20involuntario%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 64,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E64 - El mito de la corvina negra",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-64.%20El%20mito%20de%20la%20corvina%20negra%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 65,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E65 - Con el Chevy no se jode",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-65.%20Con%20el%20Chevy%20no%20se%20jode%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 66,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E66 - La novia carbonizada",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-66.%20La%20novia%20carbonizada%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 67,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E67 - Un ladrón con cien años de perdón",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-67.%20Un%20ladr%C3%B3n%20con%20cien%20a%C3%B1os%20de%20perd%C3%B3n%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 68,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E68 - Adiós querido chivo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-68.%20Adi%C3%B3s%20querido%20chivo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 69,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E69 - Una vieja traba familiar",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-69.%20Una%20vieja%20traba%20familiar%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 70,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E70 - Atrapados sin salida",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-70.%20Atrapados%20sin%20salida%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 71,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E71 - Pepe, el bombero loco",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-71.%20Pepe%2C%20el%20bombero%20loco%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 72,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E72 - Salven a las ballenas",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-72.%20Salven%20a%20las%20ballenas%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 73,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E73 - La novena es la vencida",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-73.%20La%20novena%20es%20la%20vencida%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 74,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E74 - El regreso del muerto vivo",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-74.%20El%20regreso%20del%20muerto%20vivo%20%5B480p%5D.mp4"
+    },
+    {
+     "t": 2,
+     "e": 75,
+     "titulo": "Casados con hijos (2005) (Argentina) - S02E75 - El final",
+     "link": "https://archive.org/download/s-01-e-06-bardo-en-lo-de-dardo-nf-480p/T2-75.%20El%20final%20%5B480p%5D.mp4"
+    }
+   ],
+   "fondo": "https://image.tmdb.org/t/p/original/b4MWFEp2lSBgIo6byrRvqRXXz8e.jpg"
   }
  ],
  "canales": [
