@@ -7,8 +7,8 @@
  "actualizado": "2026-12-15",
  "totales": {
   "peliculas": 11070,
-  "series": 2805,
-  "episodios": 111611,
+  "series": 2829,
+  "episodios": 112176,
   "canales": 1137
  },
  "categorias_peliculas": [
@@ -181270,12 +181270,6 @@
      "e": 4,
      "titulo": "La ley de los audaces - S08E04 - Ingreso por metro cuadrado",
      "link": "http://stalkertvlatinopanel.com:8080/series/visual04/visual04/786691.mkv"
-    },
-    {
-     "t": 8,
-     "e": 5,
-     "titulo": "La Ley de los Audaces - S08E05 - Baños de barro",
-     "link": "http://stalkertvlatinopanel.com:8080/series/visual04/visual04/173018.mkv"
     },
     {
      "t": 8,
@@ -820148,6 +820142,3731 @@
     }
    ],
    "fondo": "https://image.tmdb.org/t/p/original/ikqlGaEt9lv9LEUX02LO9fNJ0x4.jpg"
+  },
+  {
+   "nombre": "Daria (1997)",
+   "anio": "1997",
+   "genero": "",
+   "poster": "https://i.ibb.co/7N3rtNq/0982bea477c934ced0e3b0e573931b331610f5d968683f3b5cc6ba270e80c2d8-1.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Daria (1997) - S01E01",
+     "link": "https://dl.dropbox.com/s/hi6xu40l306yc3v/1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Daria (1997) - S01E02",
+     "link": "https://dl.dropbox.com/s/oot0ztkazhhlnry/2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Daria (1997) - S01E03",
+     "link": "https://dl.dropbox.com/s/e8nwjzwghgn6h1e/3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Daria (1997) - S01E04",
+     "link": "https://dl.dropbox.com/s/57yc7go1yst10cf/4.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Daria (1997) - S01E05",
+     "link": "https://dl.dropbox.com/s/onbdvkxmf3g9sw6/01%20x%2005.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Daria (1997) - S01E06",
+     "link": "https://dl.dropbox.com/s/wu28b6htl651koa/01%20x%2006.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Daria (1997) - S01E07",
+     "link": "https://dl.dropbox.com/s/rp18wciv363kerr/01%20x%2007.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Daria (1997) - S01E08",
+     "link": "https://dl.dropbox.com/s/oibczgba352zqmj/01%20x%2008.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Daria (1997) - S01E09",
+     "link": "https://dl.dropbox.com/s/gslg7jwqshfwmkk/01%20x%2009.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Daria (1997) - S01E10",
+     "link": "https://dl.dropbox.com/s/v8a7tqungp3og47/01%20x%2010.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Daria (1997) - S01E11",
+     "link": "https://dl.dropbox.com/s/4igdld2wbprgkfz/01%20x%2011.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Daria (1997) - S01E12",
+     "link": "https://dl.dropbox.com/s/z50z3nrvtvxhyji/01%20x%2012.mp4"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Daria (1997) - S01E13",
+     "link": "https://dl.dropbox.com/s/txsfqx64broollq/01%20x%2013.mp4"
+    }
+   ],
+   "fondo": "https://i.ibb.co/7N3rtNq/0982bea477c934ced0e3b0e573931b331610f5d968683f3b5cc6ba270e80c2d8-1.jpg"
+  },
+  {
+   "nombre": "El camino de la noche (2020)",
+   "anio": "2020",
+   "genero": "",
+   "poster": "https://i.ibb.co/XFYPCDt/port.jpg",
+   "plot": "",
+   "temporadas": [
+    1,
+    2
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "El camino de la noche (2020) - S01E01 - Sylvie",
+     "link": "https://dl.dropbox.com/scl/fi/7sxq5epe36h5cr4ann1sd/1.mkv?rlkey=2wl99gtgvngn6b4a9ke3xltc5"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "El camino de la noche (2020) - S01E02 - Jakub",
+     "link": "https://dl.dropbox.com/scl/fi/iwydv2e2iz9omv7qsjwrg/2.mkv?rlkey=h99q26fnarb3gz67pe50rrzz5"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "El camino de la noche (2020) - S01E03 - Mathieu",
+     "link": "https://dl.dropbox.com/scl/fi/e1x865xy07c6uyu4qxitr/3.mkv?rlkey=a64hztup655s6sy1of2tp7c6u"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "El camino de la noche (2020) - S01E04 - Ayaz",
+     "link": "https://dl.dropbox.com/scl/fi/euyaysjtqr59olwxfg2o7/4.mkv?rlkey=p81ukpa2u5vxmd1rv3913sb5f"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "El camino de la noche (2020) - S01E05 - Rik",
+     "link": "https://dl.dropbox.com/scl/fi/3d7f51mrjwxzax46kmb6n/5.mkv?rlkey=w2v019zz6fi4gqoyp1l7vov6n"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "El camino de la noche (2020) - S01E06 - Terenzio",
+     "link": "https://dl.dropbox.com/scl/fi/ko5n5sm2yi70uzz9qqzwm/6.mkv?rlkey=hmt6p9sgpi8pjnr19oukq1zfi"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "El camino de la noche (2020) - S02E01 - Zara",
+     "link": "https://dl.dropbox.com/scl/fi/0a5wncnka166yom1pb6f6/1.mkv?rlkey=2vcndk6c6y5i35mwz0zpr2vs3"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "El camino de la noche (2020) - S02E02 - Laura",
+     "link": "https://dl.dropbox.com/scl/fi/qf0560g2d9m733p7cbj0f/2.mkv?rlkey=b2hdd5b6n46cvqbbwpdyx6jd5"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "El camino de la noche (2020) - S02E03 - Ines",
+     "link": "https://dl.dropbox.com/scl/fi/5hbx9ycvefjwxzqsipl8c/3.mkv?rlkey=lgrnrwa5z7xwhlc5trp82w1fg"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "El camino de la noche (2020) - S02E04 - Gia",
+     "link": "https://dl.dropbox.com/scl/fi/gz4pynja3ep39qspino8u/4.mkv?rlkey=2uww8b3u5k05ngn0jvlyjbsdq"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "El camino de la noche (2020) - S02E05 - Thea",
+     "link": "https://dl.dropbox.com/scl/fi/ciqmqr5scrqkw1n4ezx6p/5.mkv?rlkey=vqlysa21yqabtnsqo6qdhl3h4"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "El camino de la noche (2020) - S02E06 - Asil",
+     "link": "https://dl.dropbox.com/scl/fi/mka8y0fwkocen5x742kwd/6.mkv?rlkey=iryxd7mygfa3g0ztfstr2u5nt"
+    }
+   ],
+   "fondo": "https://i.ibb.co/XFYPCDt/port.jpg"
+  },
+  {
+   "nombre": "Estacion 11 (2021)",
+   "anio": "2021",
+   "genero": "",
+   "poster": "https://artworks.thetvdb.com/banners/v4/series/366529/backgrounds/61bb18038ac23_t.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Estacion 11 (2021) - S01E01 - rueda de fuego",
+     "link": "https://archive.org/download/carros_20220112/E11s01.mkv"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Estacion 11 (2021) - S01E02 - Un halcón de una sierra de mano",
+     "link": "https://archive.org/download/carros_20220112/E11s02.mkv"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Estacion 11 (2021) - S01E03 - Huracán",
+     "link": "https://archive.org/download/carros_20220112/E11s03.mkv"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Estacion 11 (2021) - S01E04 - Rosencrantz y Guildenstern no están muertos",
+     "link": "https://archive.org/download/carros_20220112/E11s04.mkv"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Estacion 11 (2021) - S01E05 - El aeropuerto de la ciudad de Severn",
+     "link": "https://archive.org/download/carros_20220112/E11s05.mkv"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Estacion 11 (2021) - S01E06 - La supervivencia es insuficiente",
+     "link": "https://archive.org/download/carros_20220112/E11s06.mkv"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Estacion 11 (2021) - S01E07 - Adiós mi hogar dañado",
+     "link": "https://archive.org/download/carros_20220112/E11s07.mkv"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Estacion 11 (2021) - S01E08 - ¿Quién está ahí?",
+     "link": "https://archive.org/download/carros_20220113/se8.mkv"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Estacion 11 (2021) - S01E09 - Dra. Chaudhary",
+     "link": "https://archive.org/download/carros_20220113/se9.mkv"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Estacion 11 (2021) - S01E10 - círculo ininterrumpido",
+     "link": "https://archive.org/download/carros_20220113/se10.mkv"
+    }
+   ],
+   "fondo": "https://artworks.thetvdb.com/banners/v4/series/366529/backgrounds/61bb18038ac23_t.jpg"
+  },
+  {
+   "nombre": "Haunted (2018)",
+   "anio": "2018",
+   "genero": "",
+   "poster": "https://artworks.thetvdb.com/banners/fanart/original/5bce342643af1_t.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Haunted (2018) - S01E01 - La mujer de blanco",
+     "link": "https://archive.org/download/carros_20220113/H1o1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Haunted (2018) - S01E02 - el matadero",
+     "link": "https://archive.org/download/carros_20220113/H1o2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Haunted (2018) - S01E03 - Demonio en la oscuridad",
+     "link": "https://archive.org/download/carros_20220113/H1o3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Haunted (2018) - S01E04 - Hijos del pozo",
+     "link": "https://archive.org/download/carros_20220113/H1o4.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Haunted (2018) - S01E05 - Infección alienígena",
+     "link": "https://archive.org/download/carros_20220113/H1o5.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Haunted (2018) - S01E06 - Lápida robada",
+     "link": "https://archive.org/download/carros_20220113/H1o6.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Haunted (2018) - S01E07 - el imitador",
+     "link": "https://archive.org/download/carros_20220113/H2o1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Haunted (2018) - S01E08 - Guardián del mal",
+     "link": "https://archive.org/download/carros_20220113/H2o2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Haunted (2018) - S01E09 - Culto de la tortura",
+     "link": "https://archive.org/download/carros_20220113/H2o3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Haunted (2018) - S01E10 - Espíritus de abajo",
+     "link": "https://archive.org/download/carros_20220113/H2o4.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Haunted (2018) - S01E11 - Demonio de la guerra",
+     "link": "https://archive.org/download/carros_20220113/H2o5.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Haunted (2018) - S01E12 - nacido maldito",
+     "link": "https://archive.org/download/carros_20220113/H2o6.mp4"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Haunted (2018) - S01E13 - en los pinos",
+     "link": "https://archive.org/download/carros_20220113/H3o1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "Haunted (2018) - S01E14 - Embrujado por Henry",
+     "link": "https://archive.org/download/carros_20220113/H3o2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "Haunted (2018) - S01E15 - Don del mal",
+     "link": "https://archive.org/download/carros_20220113/H3o3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "Haunted (2018) - S01E16 - La bruja detrás del muro",
+     "link": "https://archive.org/download/carros_20220113/H3o4.mp4"
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "Haunted (2018) - S01E17 - gato demonio",
+     "link": "https://archive.org/download/carros_20220113/H3o5.mp4"
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "Haunted (2018) - S01E18 - pecados de mi padre",
+     "link": "https://archive.org/download/carros_20220113/H3o6.mp4"
+    }
+   ],
+   "fondo": "https://artworks.thetvdb.com/banners/fanart/original/5bce342643af1_t.jpg"
+  },
+  {
+   "nombre": "Landscapers (2021)",
+   "anio": "2021",
+   "genero": "",
+   "poster": "https://artworks.thetvdb.com/banners/v4/series/375516/backgrounds/6198d3eacca73_t.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Landscapers (2021) - S01E01",
+     "link": "https://archive.org/download/carros_20220112/L5o1.mkv"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Landscapers (2021) - S01E02",
+     "link": "https://archive.org/download/carros_20220112/L5o2.mkv"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Landscapers (2021) - S01E03",
+     "link": "https://archive.org/download/carros_20220112/L5o3.mkv"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Landscapers (2021) - S01E04",
+     "link": "https://archive.org/download/carros_20220112/L5o4.mkv"
+    }
+   ],
+   "fondo": "https://artworks.thetvdb.com/banners/v4/series/375516/backgrounds/6198d3eacca73_t.jpg"
+  },
+  {
+   "nombre": "LUGARES MUERTOS",
+   "anio": "",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/309/772710.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "LUGARES MUERTOS - S01E01 - Muerte de agua oscura",
+     "link": "https://archive.org/download/tinaco_20210420/LM01.mkv"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "LUGARES MUERTOS - S01E02 - Habitación de Nolwazi",
+     "link": "https://archive.org/download/tinaco_20210420/LM02.mkv"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "LUGARES MUERTOS - S01E03 - La bruja de 12 años",
+     "link": "https://archive.org/download/tinaco_20210420/LM03.mkv"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "LUGARES MUERTOS - S01E04 - Cazando a un asesino",
+     "link": "https://archive.org/download/tinaco_20210420/LM04.mkv"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "LUGARES MUERTOS - S01E05 - Debajo del museo",
+     "link": "https://archive.org/download/tinaco_20210420/LM05.mkv"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "LUGARES MUERTOS - S01E06 - Hay algo dentro del arbol",
+     "link": "https://archive.org/download/tinaco_20210420/LM06.mkv"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "LUGARES MUERTOS - S01E07 - Isla de la muerte",
+     "link": "https://archive.org/download/tinaco_20210420/LM07.mkv"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "LUGARES MUERTOS - S01E08 - La verdad",
+     "link": "https://archive.org/download/tinaco_20210420/LM08.mkv"
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/309/772710.jpg"
+  },
+  {
+   "nombre": "Narcos: Colombia (2015)",
+   "anio": "2015",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246087.jpg",
+   "plot": "",
+   "temporadas": [
+    1,
+    2,
+    3
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Narcos: Colombia (2015) - S01E01 - Descenso",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x01.mkv"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Narcos: Colombia (2015) - S01E02 - La espada de Simón Bolívar",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x02.mkv"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Narcos: Colombia (2015) - S01E03 - Los hombres de siempre",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x03.mkv"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Narcos: Colombia (2015) - S01E04 - El palacio en llamas",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x04.mkv"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Narcos: Colombia (2015) - S01E05 - Habrá futuro",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x05.mkv"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Narcos: Colombia (2015) - S01E06 - Explosivos",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x06.mkv"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Narcos: Colombia (2015) - S01E07 - Llorarás lágrimas de sangre",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x07.mkv"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Narcos: Colombia (2015) - S01E08 - La gran mentira",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x08.mkv"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Narcos: Colombia (2015) - S01E09 - La catedral",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x09.mkv"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Narcos: Colombia (2015) - S01E10 - Despegue",
+     "link": "https://archive.org/download/1x-01_202301/53450N%201/1x10.mkv"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Narcos: Colombia (2015) - S02E01 - Al fin libre",
+     "link": "https://archive.org/download/2x-09_202301/53450N%202/2x01.mkv"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Narcos: Colombia (2015) - S02E02 - Cambalache",
+     "link": "https://archive.org/download/2x-09_202301/53450N%202/2x02.mkv"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Narcos: Colombia (2015) - S02E03 - Nuestro hombre en Madrid",
+     "link": "https://archive.org/download/2x-09_202301/53450N%202/2x03.mkv"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Narcos: Colombia (2015) - S02E04 - El bueno el malo y el muerto",
+     "link": "https://archive.org/download/2x-09_202301/53450N%202/2x04.mkv"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Narcos: Colombia (2015) - S02E05 - Los enemigos de mi enemigo",
+     "link": "https://archive.org/download/2x-09_202301/53450N%202/2x05.mkv"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "Narcos: Colombia (2015) - S02E06 - Los Pepes",
+     "link": "https://archive.org/download/2x-09_202301/53450N%202/2x06.mkv"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "Narcos: Colombia (2015) - S02E07 - Alemania 1993",
+     "link": "https://archive.org/download/2x-09_202301/53450N%202/2x07.mkv"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "Narcos: Colombia (2015) - S02E08 - El patrón se va",
+     "link": "https://archive.org/download/2x-01_20230104/53450N%202/2x08.mkv"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "Narcos: Colombia (2015) - S02E09 - Nuestra finca",
+     "link": "https://archive.org/download/2x-01_20230104/53450N%202/2x09.mkv"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "Narcos: Colombia (2015) - S02E10 - ¡Al fin cayó!",
+     "link": "https://archive.org/download/2x-01_20230104/53450N%202/2x10.mkv"
+    },
+    {
+     "t": 3,
+     "e": 1,
+     "titulo": "Narcos: Colombia (2015) - S03E01 - La estrategia del capo",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x01.mkv"
+    },
+    {
+     "t": 3,
+     "e": 2,
+     "titulo": "Narcos: Colombia (2015) - S03E02 - La KGB de Cali",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x02.mkv"
+    },
+    {
+     "t": 3,
+     "e": 3,
+     "titulo": "Narcos: Colombia (2015) - S03E03 - Sigue el dinero",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x03.mkv"
+    },
+    {
+     "t": 3,
+     "e": 4,
+     "titulo": "Narcos: Colombia (2015) - S03E04 - Jaque mate",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x04.mkv"
+    },
+    {
+     "t": 3,
+     "e": 5,
+     "titulo": "Narcos: Colombia (2015) - S03E05 - MRO",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x05.mkv"
+    },
+    {
+     "t": 3,
+     "e": 6,
+     "titulo": "Narcos: Colombia (2015) - S03E06 - El mejor plan",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x06.mkv"
+    },
+    {
+     "t": 3,
+     "e": 7,
+     "titulo": "Narcos: Colombia (2015) - S03E07 - Sin salida",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x07.mkv"
+    },
+    {
+     "t": 3,
+     "e": 8,
+     "titulo": "Narcos: Colombia (2015) - S03E08 - Convivir",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x08.mkv"
+    },
+    {
+     "t": 3,
+     "e": 9,
+     "titulo": "Narcos: Colombia (2015) - S03E09 - Todos los hombres del presidente",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x09.mkv"
+    },
+    {
+     "t": 3,
+     "e": 10,
+     "titulo": "Narcos: Colombia (2015) - S03E10 - De vuelta a Cali",
+     "link": "https://archive.org/download/3x-01_202301/53450N%203/3x10.mkv"
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246087.jpg"
+  },
+  {
+   "nombre": "NO GRITES",
+   "anio": "",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/414/1035769.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "NO GRITES - S01E01 - Selfie",
+     "link": "https://archive.org/download/almohadas_202104/N0%20Gr1t3s%20-%20s01e01.mkv"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "NO GRITES - S01E02 - Bienes raíces",
+     "link": "https://archive.org/download/almohadas_202104/N0%20Gr1t3s%20-%20s01e02.mkv"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "NO GRITES - S01E03 - Posesión",
+     "link": "https://archive.org/download/almohadas_202104/N0%20Gr1t3s%20-%20s01e03.mkv"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "NO GRITES - S01E04 - Purgatorio",
+     "link": "https://archive.org/download/almohadas_202104/N0%20Gr1t3s%20-%20s01e04.mkv"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "NO GRITES - S01E05 - Parto",
+     "link": "https://archive.org/download/almohadas_202104/N0%20Gr1t3s%20-%20s01e05.mkv"
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/414/1035769.jpg"
+  },
+  {
+   "nombre": "Tales of the Empire (2024)",
+   "anio": "2024",
+   "genero": "",
+   "poster": "https://i.ibb.co/Yt4GrJx/port.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Tales of the Empire (2024) - S01E01 - El Camino del miedo",
+     "link": "https://dl.dropbox.com/scl/fi/2jwrlf54k6j4l07f1iq9g/1.mkv?rlkey=xmun8avjb9cdklddahpzp0ci6&st=4sxh32sy"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Tales of the Empire (2024) - S01E02 - El camino de la ira",
+     "link": "https://dl.dropbox.com/scl/fi/lcsxmtiu2qcfkr7fl72kd/2.mkv?rlkey=8cd6rx3dqkh3ahjlvyin3ntxf&st=phhyg4k7"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Tales of the Empire (2024) - S01E03 - El camino del odio",
+     "link": "https://dl.dropbox.com/scl/fi/7d50q887f9r49wozhegwd/3.mkv?rlkey=lde3fopsmzaybmq3tan988cyl&st=notv2zwu"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Tales of the Empire (2024) - S01E04 - Dedicado",
+     "link": "https://dl.dropbox.com/scl/fi/5nuwf2gi5y8rcmqmz3gf3/4.mkv?rlkey=tndilb5fvnz06i0i6xpy86gx1&st=7rhxrt4f"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Tales of the Empire (2024) - S01E05 - Realizacion",
+     "link": "https://dl.dropbox.com/scl/fi/5pcn140njclzzaou3skir/5.mkv?rlkey=yid2e78acxy8n3u4i0k4lv2yq&st=ad5e0jcd"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Tales of the Empire (2024) - S01E06 - El camino de la salida",
+     "link": "https://dl.dropbox.com/scl/fi/r054k8x7ctv8jq1noj0fq/6.mkv?rlkey=4b6fo7824m293z5g751afpr3g&st=rmxsr73w"
+    }
+   ],
+   "fondo": "https://i.ibb.co/Yt4GrJx/port.jpg"
+  },
+  {
+   "nombre": "TRAILER PARK BOYS",
+   "anio": "",
+   "genero": "",
+   "poster": "https://images-na.ssl-images-amazon.com/images/I/81tOpeQ0OmL._SY606_.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "TRAILER PARK BOYS - S01E01 - Larga historia corta ... Un oso me arrancó la polla y se la comió",
+     "link": "https://archive.org/download/temp-1-cap-3_202103/Trailer%20Park%20Boys%20-%20The%20Animated%20Series-%20Temp%201%20-%20Cap%201-%205/Temp%201%20-%20Cap%201.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "TRAILER PARK BOYS - S01E02 - El Pepperoni Cobra",
+     "link": "https://archive.org/download/temp-1-cap-3_202103/Trailer%20Park%20Boys%20-%20The%20Animated%20Series-%20Temp%201%20-%20Cap%201-%205/Temp%201%20-%20Cap%202.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "TRAILER PARK BOYS - S01E03 - El Stanley Bong",
+     "link": "https://archive.org/download/temp-1-cap-3_202103/Trailer%20Park%20Boys%20-%20The%20Animated%20Series-%20Temp%201%20-%20Cap%201-%205/Temp%201%20-%20Cap%203.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "TRAILER PARK BOYS - S01E04 - El ordeñador de pene",
+     "link": "https://archive.org/download/temp-1-cap-3_202103/Trailer%20Park%20Boys%20-%20The%20Animated%20Series-%20Temp%201%20-%20Cap%201-%205/Temp%201%20-%20Cap%204.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "TRAILER PARK BOYS - S01E05 - Lavado de autos de Big Ho",
+     "link": "https://archive.org/download/temp-1-cap-3_202103/Trailer%20Park%20Boys%20-%20The%20Animated%20Series-%20Temp%201%20-%20Cap%201-%205/Temp%201%20-%20Cap%205.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "TRAILER PARK BOYS - S01E06 - Los tres mostaza",
+     "link": "https://archive.org/download/t-1.-ep-9-trailer-park-boys-the-animated-series-huracan-ricky/TEMP-1%20CAP%205-10/%5BT1.Ep6%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Todos%20para%20uno....mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "TRAILER PARK BOYS - S01E07 - Bastardos de Satanás",
+     "link": "https://archive.org/download/t-1.-ep-9-trailer-park-boys-the-animated-series-huracan-ricky/TEMP-1%20CAP%205-10/%5BT1.Ep7%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Los%20Bastardos%20de%20Satan%C3%A1s.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "TRAILER PARK BOYS - S01E08 - Hierba espacial",
+     "link": "https://archive.org/download/t-1.-ep-9-trailer-park-boys-the-animated-series-huracan-ricky/TEMP-1%20CAP%205-10/%5BT1.Ep8%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Marihuana%20espacial.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "TRAILER PARK BOYS - S01E09 - Huracán ricky",
+     "link": "https://archive.org/download/t-1.-ep-9-trailer-park-boys-the-animated-series-huracan-ricky/TEMP-1%20CAP%205-10/%5BT1.Ep9%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Hurac%C3%A1n%20Ricky.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "TRAILER PARK BOYS - S01E10 - Trailerstock",
+     "link": "https://archive.org/download/t-1.-ep-9-trailer-park-boys-the-animated-series-huracan-ricky/TEMP-1%20CAP%205-10/%5BT1.Ep10%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Trailerstock.ia.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "TRAILER PARK BOYS - S01E11 - Duber",
+     "link": "https://archive.org/download/t-2.-ep-2-trailer-park-boys-the-animated-series-video-viral/Temp%202%20-%20Cap%201-%205/%5BT2.Ep1%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Permitido%20fumar.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "TRAILER PARK BOYS - S01E12 - Video viral",
+     "link": "https://archive.org/download/t-2.-ep-2-trailer-park-boys-the-animated-series-video-viral/Temp%202%20-%20Cap%201-%205/%5BT2.Ep2%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Video%20viral.mp4"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "TRAILER PARK BOYS - S01E13 - El taxista me jodió",
+     "link": "https://archive.org/download/t-2.-ep-2-trailer-park-boys-the-animated-series-video-viral/Temp%202%20-%20Cap%201-%205/%5BT2.Ep3%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Rebeli%C3%B3n%20fiscal.mp4"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "TRAILER PARK BOYS - S01E14 - Scamazon",
+     "link": "https://archive.org/download/t-2.-ep-2-trailer-park-boys-the-animated-series-video-viral/Temp%202%20-%20Cap%201-%205/%5BT2.Ep4%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Estafamazon.mp4"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "TRAILER PARK BOYS - S01E15 - Clint Eatswood",
+     "link": "https://archive.org/download/t-2.-ep-2-trailer-park-boys-the-animated-series-video-viral/Temp%202%20-%20Cap%201-%205/%5BT2.Ep5%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Una%20pel%C3%ADcula%20de%20Clint.mp4"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "TRAILER PARK BOYS - S01E16 - La primera vez que fumamos marihuana",
+     "link": "https://archive.org/download/t-2.-ep-7-trailer-park-boys-the-animated-series-bubbles-para-alcalde/Temp%202%20-%20Cap%206-%2010/%5BT2.Ep6%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20La%20primera%20vez%20que%20fumamos.mp4"
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "TRAILER PARK BOYS - S01E17 - Burbujas para alcalde",
+     "link": "https://archive.org/download/t-2.-ep-7-trailer-park-boys-the-animated-series-bubbles-para-alcalde/Temp%202%20-%20Cap%206-%2010/%5BT2.Ep7%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Bubbles%20para%20alcalde.mp4"
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "TRAILER PARK BOYS - S01E18 - La redención de Bagshank",
+     "link": "https://archive.org/download/t-2.-ep-7-trailer-park-boys-the-animated-series-bubbles-para-alcalde/Temp%202%20-%20Cap%206-%2010/%5BT2.Ep8%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Pesadilla%20de%20fuga.mp4"
+    },
+    {
+     "t": 1,
+     "e": 19,
+     "titulo": "TRAILER PARK BOYS - S01E19 - La lista de mierda",
+     "link": "https://archive.org/download/t-2.-ep-7-trailer-park-boys-the-animated-series-bubbles-para-alcalde/Temp%202%20-%20Cap%206-%2010/%5BT2.Ep9%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20La%20lista%20final.mp4"
+    },
+    {
+     "t": 1,
+     "e": 20,
+     "titulo": "TRAILER PARK BOYS - S01E20 - Bueno chicos, supongo que tengo que morirme",
+     "link": "https://archive.org/download/t-2.-ep-7-trailer-park-boys-the-animated-series-bubbles-para-alcalde/Temp%202%20-%20Cap%206-%2010/%5BT2.Ep10%5D%20Trailer%20Park%20Boys%20-%20The%20Animated%20Series%20-%20Buen%20momento%20para%20morir.mp4"
+    }
+   ],
+   "fondo": "https://images-na.ssl-images-amazon.com/images/I/81tOpeQ0OmL._SY606_.jpg"
+  },
+  {
+   "nombre": "Ciencia Traviesa",
+   "anio": "",
+   "genero": "",
+   "poster": "https://ftpmirror.your.org/pub/wikimedia/images/wikipedia/he/archive/7/7c/20081206204210!Avood.JPG",
+   "plot": "",
+   "temporadas": [
+    1,
+    2
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Ciencia Traviesa - S01E01 - El don",
+     "link": "https://archive.org/download/cienciatraviesa1x01eldonlatino720phd/Ciencia%20traviesa%201x01%20-%20El%20don%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Ciencia Traviesa - S01E02 - El secreto",
+     "link": "https://archive.org/download/cienciatraviesa1x02/Ciencia%20traviesa%201x02%20-%20El%20secreto%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Ciencia Traviesa - S01E03 - Las elecciones",
+     "link": "https://archive.org/download/cienciatraviesa1x03laseleccioneslatino360p/Ciencia%20traviesa%201x03%20-%20Las%20elecciones%20%28Latino%29%28360P%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Ciencia Traviesa - S01E04 - El traje de judo",
+     "link": "https://archive.org/download/cienciatraviesa1x04eltrajedejudolatino360pjdjddjxkd/Ciencia%20traviesa%201x04%20-%20El%20traje%20de%20judo%20%28Latino%29%28360P%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Ciencia Traviesa - S01E05 - Holograma",
+     "link": "https://archive.org/download/cienciatraviesa1x05hologramalatino360p/Ciencia%20traviesa%201x05%20-%20Holograma%20%28Latino%29%28360P%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Ciencia Traviesa - S01E06 - Amenaza en el laboratorio",
+     "link": "https://archive.org/download/cienciatraviesa1x06amenazaenellaboratorio360pgicjjx/Ciencia%20traviesa%201x06%20-%20Amenaza%20en%20el%20laboratorio%28360P%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Ciencia Traviesa - S01E07 - El auto invisible",
+     "link": "https://archive.org/download/cienciatraviesa1x07elautoinvisiblelatino360p/Ciencia%20traviesa%201x07%20-%20El%20auto%20invisible%20%28Latino%29%28360P%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Ciencia Traviesa - S01E08 - Cita doble",
+     "link": "https://archive.org/download/cienciatraviesa1x08citadoblelatino360p/Ciencia%20traviesa%201x08%20-%20Cita%20doble%20%28Latino%29%28360P%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Ciencia Traviesa - S01E09 - Fiesta de cumpleaños",
+     "link": "https://archive.org/download/cienciatraviesa1x09fiestadecumpleanoslati360p/Ciencia%20traviesa%201x09%20-%20Fiesta%20de%20cumplea%C3%B1os%20%28Lati%28360P%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Ciencia Traviesa - S01E10 - Poción de amor",
+     "link": "https://archive.org/download/cienciatraviesa1x09fiestadecumpleanoslati360p/Ciencia%20traviesa%201x10%20-%20Posion%20de%20amor%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Ciencia Traviesa - S01E11 - Nanobots",
+     "link": "https://archive.org/download/cienciatraviesa1x11nanobotslatino720phd/Ciencia%20traviesa%201x11%20-%20Nanobots%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Ciencia Traviesa - S01E12 - Vigilancia",
+     "link": "https://archive.org/download/cienciatraviesa1x12vigilancialatino720phd/Ciencia%20traviesa%201x12%20-%20Vigilancia%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Ciencia Traviesa - S01E13 - Campana centenaria",
+     "link": "https://archive.org/download/cienciatraviesa1x13campanacentenarialatino720phd/Ciencia%20traviesa%201x13%20-%20Campa%C3%B1a%20centenaria%20%28Latino%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "Ciencia Traviesa - S01E14 - Laboratorio secreto",
+     "link": "https://archive.org/download/cienciatraviesa1x14ellaboratoriosecretola720phd/Ciencia%20traviesa%201x14%20-%20El%20laboratorio%20secreto%20%28La%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "Ciencia Traviesa - S01E15 - Melon explosivo",
+     "link": "https://archive.org/download/cienciatraviesa1x15melonexplosivolatino720phd/Ciencia%20traviesa%201x15%20-%20Melon%20explosivo%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "Ciencia Traviesa - S01E16 - Fama",
+     "link": "https://archive.org/download/cienciatraviesa1x16famalatino720phd/Ciencia%20traviesa%201x16%20-%20Fama%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "Ciencia Traviesa - S01E17 - Teletransportacion",
+     "link": "https://archive.org/download/cienciatraviesa1x17teletransportacionlatino720phd/Ciencia%20traviesa%201x17%20-%20Teletransportacion%20%28Latino%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "Ciencia Traviesa - S01E18 - Extraña cita",
+     "link": "https://archive.org/download/cienciatraviesa1x18extranacitalatino720phd/Ciencia%20traviesa%201x18%20-%20Extra%C3%B1a%20cita%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 19,
+     "titulo": "Ciencia Traviesa - S01E19 - Excursión",
+     "link": "https://archive.org/download/cienciatraviesa1x19excursionlatino720phd/Ciencia%20traviesa%201x19%20-%20Excursion%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 20,
+     "titulo": "Ciencia Traviesa - S01E20 - Nana",
+     "link": "https://archive.org/download/cienciatraviesa1x20nanalatino720phd/Ciencia%20traviesa%201x20%20-%20Nana%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 21,
+     "titulo": "Ciencia Traviesa - S01E21 - Juego virtual",
+     "link": "https://archive.org/download/cienciatraviesa1x21juegovirtuallatino720phd/Ciencia%20traviesa%201x21%20-%20Juego%20virtual%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 22,
+     "titulo": "Ciencia Traviesa - S01E22 - Russ desenfrenado",
+     "link": "https://archive.org/download/cienciatraviesa1x22russdescenfrenadolatino720phd/Ciencia%20traviesa%201x22%20-%20Russ%20descenfrenado%20%28Latino%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 23,
+     "titulo": "Ciencia Traviesa - S01E23 - Rayo 2000",
+     "link": "https://archive.org/download/cienciatraviesa1x23rayo2000bitratelatino720phd/Ciencia%20traviesa%201x23%20-%20Rayo%202000%20bitrate%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 24,
+     "titulo": "Ciencia Traviesa - S01E24 - El clon",
+     "link": "https://archive.org/download/cienciatraviesa1x24elclondeldirectorlati720phd/Ciencia%20traviesa%201x24%20-%20El%20clon%20del%20director%20%28Lati%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 25,
+     "titulo": "Ciencia Traviesa - S01E25 - Jaque mate",
+     "link": "https://archive.org/download/cienciatraviesa1x25jaquematelatino720phd/Ciencia%20traviesa%201x25%20-%20Jaque%20mate%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 26,
+     "titulo": "Ciencia Traviesa - S01E26 - Fin del juego",
+     "link": "https://archive.org/download/cienciatraviesa1x26findeljuegolatino720phd/Ciencia%20traviesa%201x26%20-%20Fin%20del%20juego%20%28Latino%29%28720P_HD%29.mp4"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Ciencia Traviesa - S02E01 - Las moscas",
+     "link": "https://archive.org/download/2x01_20200225/2x01%20-%20.mp4"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Ciencia Traviesa - S02E02 - Dulces sueños",
+     "link": "https://archive.org/download/2x02_20200225/2x02%20-%20.mp4"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Ciencia Traviesa - S02E03 - Super pez",
+     "link": "https://archive.org/download/2x03_20200225/2x03%20.mp4"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Ciencia Traviesa - S02E04 - Fiebre",
+     "link": "https://archive.org/download/2x04_20200225/2x04.mp4"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Ciencia Traviesa - S02E05 - Un amigo en apuros",
+     "link": "https://archive.org/download/2x05_20200225/2x05%20.mp4"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "Ciencia Traviesa - S02E06 - El gran tonto",
+     "link": "https://archive.org/download/2x06_20200225/2x06.mp4"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "Ciencia Traviesa - S02E07 - Por poco",
+     "link": "https://archive.org/download/2x07_20200225/2x07.mp4"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "Ciencia Traviesa - S02E08 - Anillo de confianza",
+     "link": "https://archive.org/download/2x08_20200225/2x08.mp4"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "Ciencia Traviesa - S02E09 - Misty",
+     "link": "https://archive.org/download/2x09_20200225/2x09.mp4"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "Ciencia Traviesa - S02E10 - Atrápame si puedes",
+     "link": "https://archive.org/download/2x10_20200225/2x10.mp4"
+    },
+    {
+     "t": 2,
+     "e": 11,
+     "titulo": "Ciencia Traviesa - S02E11 - Koala en la niebla",
+     "link": "https://archive.org/download/2x11_20200225/2x11.mp4"
+    },
+    {
+     "t": 2,
+     "e": 12,
+     "titulo": "Ciencia Traviesa - S02E12 - Un día en la vida",
+     "link": "https://archive.org/download/2x12_20200225/2x12.mp4"
+    },
+    {
+     "t": 2,
+     "e": 13,
+     "titulo": "Ciencia Traviesa - S02E13 - Un rayo",
+     "link": "https://archive.org/download/2x13_20200225/2x13.mp4"
+    },
+    {
+     "t": 2,
+     "e": 14,
+     "titulo": "Ciencia Traviesa - S02E14 - El eslabón debil",
+     "link": "https://archive.org/download/2x14_20200225/2x14.mp4"
+    },
+    {
+     "t": 2,
+     "e": 15,
+     "titulo": "Ciencia Traviesa - S02E15 - Hablando con los animales",
+     "link": "https://archive.org/download/2x15_20200225/2x15.mp4"
+    },
+    {
+     "t": 2,
+     "e": 16,
+     "titulo": "Ciencia Traviesa - S02E16 - Verity de la laguna negra",
+     "link": "https://archive.org/download/2x16_20200225/2x16.mp4"
+    },
+    {
+     "t": 2,
+     "e": 17,
+     "titulo": "Ciencia Traviesa - S02E17 - La verdad está ahí afuera",
+     "link": "https://archive.org/download/2x17_20200225/2x17.mp4"
+    },
+    {
+     "t": 2,
+     "e": 18,
+     "titulo": "Ciencia Traviesa - S02E18 - Perro volador",
+     "link": "https://archive.org/download/2x18_20200225/2x18.mp4"
+    },
+    {
+     "t": 2,
+     "e": 19,
+     "titulo": "Ciencia Traviesa - S02E19 - Loco por ti",
+     "link": "https://archive.org/download/2x19_20200225/2x19%20.mp4"
+    },
+    {
+     "t": 2,
+     "e": 20,
+     "titulo": "Ciencia Traviesa - S02E20 - Bucle temporal",
+     "link": "https://archive.org/download/2x20_20200225/2x20.mp4"
+    },
+    {
+     "t": 2,
+     "e": 21,
+     "titulo": "Ciencia Traviesa - S02E21 - Bajo el agua",
+     "link": "https://archive.org/download/2x21_20200225/2x21.mp4"
+    },
+    {
+     "t": 2,
+     "e": 22,
+     "titulo": "Ciencia Traviesa - S02E22 - La chica fantasma",
+     "link": "https://archive.org/download/2x22_20200225/2x22.mp4"
+    },
+    {
+     "t": 2,
+     "e": 23,
+     "titulo": "Ciencia Traviesa - S02E23 - Chico araña",
+     "link": "https://archive.org/download/2x23_20200225/2x23.mp4"
+    },
+    {
+     "t": 2,
+     "e": 24,
+     "titulo": "Ciencia Traviesa - S02E24 - Conocer a los padres",
+     "link": "https://archive.org/download/2x24_20200225/2x24.mp4"
+    },
+    {
+     "t": 2,
+     "e": 25,
+     "titulo": "Ciencia Traviesa - S02E25 - Jack pasa a la acción",
+     "link": "https://archive.org/download/2x25_20200225/2x25.mp4"
+    },
+    {
+     "t": 2,
+     "e": 26,
+     "titulo": "Ciencia Traviesa - S02E26 - Rey mimoso",
+     "link": "https://archive.org/download/2x26_20200225/2x26.mp4"
+    }
+   ],
+   "fondo": "https://ftpmirror.your.org/pub/wikimedia/images/wikipedia/he/archive/7/7c/20081206204210!Avood.JPG"
+  },
+  {
+   "nombre": "Cumbia Ninja",
+   "anio": "",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/361/903180.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Cumbia Ninja - S01E01",
+     "link": "http://archive.org/download/mio3_yopmail_1/01.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Cumbia Ninja - S01E02",
+     "link": "http://archive.org/download/mio3_yopmail_1/2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Cumbia Ninja - S01E03",
+     "link": "http://archive.org/download/mio3_yopmail_1/3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Cumbia Ninja - S01E04",
+     "link": "http://archive.org/download/mio3_yopmail_1/4.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Cumbia Ninja - S01E05",
+     "link": "http://archive.org/download/mio3_yopmail_1/5.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Cumbia Ninja - S01E06",
+     "link": "http://archive.org/download/mio3_yopmail_1/6.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Cumbia Ninja - S01E07",
+     "link": "http://archive.org/download/mio3_yopmail_1/7.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Cumbia Ninja - S01E08",
+     "link": "http://archive.org/download/mio3_yopmail_1/8.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Cumbia Ninja - S01E09",
+     "link": "http://archive.org/download/mio3_yopmail_1/10.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Cumbia Ninja - S01E10",
+     "link": "http://archive.org/download/mio3_yopmail_1/11.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Cumbia Ninja - S01E11",
+     "link": "http://archive.org/download/mio3_yopmail_1/12.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Cumbia Ninja - S01E12",
+     "link": "http://archive.org/download/mio3_yopmail_1/13.mp4"
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/361/903180.jpg"
+  },
+  {
+   "nombre": "Dinosaurios (esp)",
+   "anio": "",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/402/1006153.jpg",
+   "plot": "",
+   "temporadas": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Dinosaurios (esp) - S01E01 - El poderoso megalosaurus",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20101.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Dinosaurios (esp) - S01E02 - La danza del apareamiento",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20102.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Dinosaurios (esp) - S01E03 - Dia del hurling",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20103.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Dinosaurios (esp) - S01E04 - Mediodia",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20104.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Dinosaurios (esp) - S01E05 - El aullido",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20105.mp4"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Dinosaurios (esp) - S02E01 - El niño de oro",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20201.mp4"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Dinosaurios (esp) - S02E02 - Desafio familiar",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20202.mp4"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Dinosaurios (esp) - S02E03 - Nunca comi por mi padre",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20203.mp4"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Dinosaurios (esp) - S02E04 - El cuento de Charlene",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20204.mp4"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Dinosaurios (esp) - S02E05 - Especie en peligro",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20205.mp4"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "Dinosaurios (esp) - S02E06 - Empleado del mes",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20206.mp4"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "Dinosaurios (esp) - S02E07 - Cuando la comida se estropea",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20207.mp4"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "Dinosaurios (esp) - S02E08 - Oportunidades profesionales",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20208.mp4"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "Dinosaurios (esp) - S02E09 - Soltero...con hijos",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20209.mp4"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "Dinosaurios (esp) - S02E10 - Como ligar con chicas",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20210.mp4"
+    },
+    {
+     "t": 2,
+     "e": 11,
+     "titulo": "Dinosaurios (esp) - S02E11 - Cambiados al nacer",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20211.mp4"
+    },
+    {
+     "t": 2,
+     "e": 12,
+     "titulo": "Dinosaurios (esp) - S02E12 - Dia del refrigerador",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20212.mp4"
+    },
+    {
+     "t": 2,
+     "e": 13,
+     "titulo": "Dinosaurios (esp) - S02E13 - ¿Que significaba sexual Harris?",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20213.mp4"
+    },
+    {
+     "t": 2,
+     "e": 14,
+     "titulo": "Dinosaurios (esp) - S02E14 - Fran live",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20214.mp4"
+    },
+    {
+     "t": 2,
+     "e": 15,
+     "titulo": "Dinosaurios (esp) - S02E15 - Erupciones de poder",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20215.mp4"
+    },
+    {
+     "t": 2,
+     "e": 16,
+     "titulo": "Dinosaurios (esp) - S02E16 - The clip ahow",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20216.mp4"
+    },
+    {
+     "t": 2,
+     "e": 17,
+     "titulo": "Dinosaurios (esp) - S02E17 - Una nieva hoja",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20217.mp4"
+    },
+    {
+     "t": 2,
+     "e": 18,
+     "titulo": "Dinosaurios (esp) - S02E18 - La ultima tentacion de Ethil",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20218.mp4"
+    },
+    {
+     "t": 2,
+     "e": 19,
+     "titulo": "Dinosaurios (esp) - S02E19 - De nueces a la guerra parte 1",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20219.mp4"
+    },
+    {
+     "t": 2,
+     "e": 20,
+     "titulo": "Dinosaurios (esp) - S02E20 - De nueces a la guerra parte 2",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20220.mp4"
+    },
+    {
+     "t": 2,
+     "e": 21,
+     "titulo": "Dinosaurios (esp) - S02E21 - Esclavo de la moda",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20221.mp4"
+    },
+    {
+     "t": 2,
+     "e": 22,
+     "titulo": "Dinosaurios (esp) - S02E22 - Y el ganador es",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20222.mp4"
+    },
+    {
+     "t": 2,
+     "e": 24,
+     "titulo": "Dinosaurios (esp) - S02E24 - WESAYSO sabe mejor",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20224.mp4"
+    },
+    {
+     "t": 3,
+     "e": 1,
+     "titulo": "Dinosaurios (esp) - S03E01 - La naturaleza llama",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20301.mp4"
+    },
+    {
+     "t": 3,
+     "e": 2,
+     "titulo": "Dinosaurios (esp) - S03E02 - Lenguaje infantil",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20302.mp4"
+    },
+    {
+     "t": 3,
+     "e": 3,
+     "titulo": "Dinosaurios (esp) - S03E03 - Network genius",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20303.mp4"
+    },
+    {
+     "t": 3,
+     "e": 4,
+     "titulo": "Dinosaurios (esp) - S03E04 - El descubrimiemto",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20304.mp4"
+    },
+    {
+     "t": 3,
+     "e": 5,
+     "titulo": "Dinosaurios (esp) - S03E05 - Little boy boo",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20305.mp4"
+    },
+    {
+     "t": 3,
+     "e": 6,
+     "titulo": "Dinosaurios (esp) - S03E06 - Guerra bacteriologica",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20306.mp4"
+    },
+    {
+     "t": 3,
+     "e": 7,
+     "titulo": "Dinosaurios (esp) - S03E07 - Hambre de amor",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20307.mp4"
+    },
+    {
+     "t": 3,
+     "e": 8,
+     "titulo": "Dinosaurios (esp) - S03E08 - Licencia para padres",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20308.mp4"
+    },
+    {
+     "t": 3,
+     "e": 9,
+     "titulo": "Dinosaurios (esp) - S03E09 - El mundo plano de Charlene",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20309.mp4"
+    },
+    {
+     "t": 3,
+     "e": 10,
+     "titulo": "Dinosaurios (esp) - S03E10 - Fin de semana salvaje",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20310.mp4"
+    },
+    {
+     "t": 3,
+     "e": 11,
+     "titulo": "Dinosaurios (esp) - S03E11 - El hijo tambien se levanta",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20311.mp4"
+    },
+    {
+     "t": 3,
+     "e": 12,
+     "titulo": "Dinosaurios (esp) - S03E12 - Llegar a conocerte",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20312.mp4"
+    },
+    {
+     "t": 3,
+     "e": 13,
+     "titulo": "Dinosaurios (esp) - S03E13 - Tarjeta verde",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20313.mp4"
+    },
+    {
+     "t": 3,
+     "e": 14,
+     "titulo": "Dinosaurios (esp) - S03E14 - Fuera de la sarten",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20314.mp4"
+    },
+    {
+     "t": 3,
+     "e": 15,
+     "titulo": "Dinosaurios (esp) - S03E15 - Esteroides al cielo",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20315.mp4"
+    },
+    {
+     "t": 3,
+     "e": 16,
+     "titulo": "Dinosaurios (esp) - S03E16 - Cariño extraño a los niños",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20316.mp4"
+    },
+    {
+     "t": 3,
+     "e": 17,
+     "titulo": "Dinosaurios (esp) - S03E17 - Musica del pantano",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20317.mp4"
+    },
+    {
+     "t": 3,
+     "e": 18,
+     "titulo": "Dinosaurios (esp) - S03E18 - Dirty dancin",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20318.mp4"
+    },
+    {
+     "t": 3,
+     "e": 19,
+     "titulo": "Dinosaurios (esp) - S03E19 - Si yo fuera un arbol",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20319.mp4"
+    },
+    {
+     "t": 3,
+     "e": 20,
+     "titulo": "Dinosaurios (esp) - S03E20 - No estamos solos",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20320.mp4"
+    },
+    {
+     "t": 3,
+     "e": 21,
+     "titulo": "Dinosaurios (esp) - S03E21 - Charlene y sus asombrosos humanos",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20321.mp4"
+    },
+    {
+     "t": 3,
+     "e": 22,
+     "titulo": "Dinosaurios (esp) - S03E22 - El clip show 2",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20322.mp4"
+    },
+    {
+     "t": 4,
+     "e": 1,
+     "titulo": "Dinosaurios (esp) - S04E01 - Monstruo debajo de la cama",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20401.mp4"
+    },
+    {
+     "t": 4,
+     "e": 2,
+     "titulo": "Dinosaurios (esp) - S04E02 - Earl no seas un heroe",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20402.mp4"
+    },
+    {
+     "t": 4,
+     "e": 3,
+     "titulo": "Dinosaurios (esp) - S04E03 - La historia mas grande jamas vendida",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20403.mp4"
+    },
+    {
+     "t": 4,
+     "e": 4,
+     "titulo": "Dinosaurios (esp) - S04E04 - Conduciendo a la señorita Ethil",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20404.mp4"
+    },
+    {
+     "t": 4,
+     "e": 5,
+     "titulo": "Dinosaurios (esp) - S04E05 - Gran premio mayor de Earl",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20405.mp4"
+    },
+    {
+     "t": 4,
+     "e": 6,
+     "titulo": "Dinosaurios (esp) - S04E06 - Los terribles dos",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20406.mp4"
+    },
+    {
+     "t": 4,
+     "e": 7,
+     "titulo": "Dinosaurios (esp) - S04E07 - Cambiando la naturaleza",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20407.mp4"
+    },
+    {
+     "t": 4,
+     "e": 8,
+     "titulo": "Dinosaurios (esp) - S04E08 - Aroma de un reptil",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20408.mp4"
+    },
+    {
+     "t": 4,
+     "e": 9,
+     "titulo": "Dinosaurios (esp) - S04E09 - Earl y Pearl",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20409.mp4"
+    },
+    {
+     "t": 4,
+     "e": 10,
+     "titulo": "Dinosaurios (esp) - S04E10 - La vida en el Faust Lane",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20410.mp4"
+    },
+    {
+     "t": 4,
+     "e": 11,
+     "titulo": "Dinosaurios (esp) - S04E11 - Variaciones sobre un parque tematico",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20411.mp4"
+    },
+    {
+     "t": 4,
+     "e": 12,
+     "titulo": "Dinosaurios (esp) - S04E12 - Chica trabajadora",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20412.mp4"
+    },
+    {
+     "t": 4,
+     "e": 13,
+     "titulo": "Dinosaurios (esp) - S04E13 - Into the woods",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20413.mp4"
+    },
+    {
+     "t": 4,
+     "e": 14,
+     "titulo": "Dinosaurios (esp) - S04E14 - Georgie debe morir",
+     "link": "https://archive.org/download/DINOSAURIOSJimHenson105/DINOSAURIOS%20Jim%20Henson%20414.mp4"
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/402/1006153.jpg"
+  },
+  {
+   "nombre": "Fisica o Quimica (2008)",
+   "anio": "2008",
+   "genero": "",
+   "poster": "https://i.ibb.co/gPrPWwn/PORT.jpg",
+   "plot": "",
+   "temporadas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Fisica o Quimica (2008) - S01E01 - Cosas que hacer antes de estar muerto",
+     "link": "https://archive.org/download/foq_20220928/1X1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Fisica o Quimica (2008) - S01E02 - Sólo es sexo",
+     "link": "https://archive.org/download/foq_20220928/1X2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Fisica o Quimica (2008) - S01E03 - Daños colaterales",
+     "link": "https://archive.org/download/foq_20220928/1X3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Fisica o Quimica (2008) - S01E04 - Hace falta valor",
+     "link": "https://archive.org/download/foq_20220928/1X4.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Fisica o Quimica (2008) - S01E05 - El precio de la verdad",
+     "link": "https://archive.org/download/foq_20220928/1X5.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Fisica o Quimica (2008) - S01E06 - Egoísmo razonable",
+     "link": "https://archive.org/download/foq_20220928/1X6.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Fisica o Quimica (2008) - S01E07 - Secretos y mentiras 1ª parte",
+     "link": "https://archive.org/download/foq_20220928/1X7.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Fisica o Quimica (2008) - S01E08 - Secretos y mentiras 2ª parte",
+     "link": "https://archive.org/download/foq_20220928/1X8.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Fisica o Quimica (2008) - S01E09 - P1 Cosas que hacer antes de casarse",
+     "link": "https://archive.org/download/MULT1S3R13/FOQ%20%20Rencuentro1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Fisica o Quimica (2008) - S01E10 - P2 Sí puedes volver atrás",
+     "link": "https://archive.org/download/MULT1S3R13/FOQ%20%20Rencuentro2.mp4"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Fisica o Quimica (2008) - S02E01 - Las mejores intenciones",
+     "link": "https://archive.org/download/foq_20220928/2X1.mp4"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Fisica o Quimica (2008) - S02E02 - El corazón tiene razones que la razón desconoce",
+     "link": "https://archive.org/download/foq_20220928/2X2.mp4"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Fisica o Quimica (2008) - S02E03 - Una cuestión de equilibrio",
+     "link": "https://archive.org/download/foq_20220928/2X3.mp4"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Fisica o Quimica (2008) - S02E04 - Yo soy yo... y mi circunstancia",
+     "link": "https://archive.org/download/foq_20220928/2X4.mp4"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Fisica o Quimica (2008) - S02E05 - De la amistad",
+     "link": "https://archive.org/download/foq_20220928/2X5.mp4"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "Fisica o Quimica (2008) - S02E06 - Verdades aplazadas",
+     "link": "https://archive.org/download/foq_20220928/2X6.mp4"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "Fisica o Quimica (2008) - S02E07 - El pasado siempre llama dos veces",
+     "link": "https://archive.org/download/foq_20220928/2X7.mp4"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "Fisica o Quimica (2008) - S02E08 - Elecciones",
+     "link": "https://archive.org/download/foq_20220928/2X8.mp4"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "Fisica o Quimica (2008) - S02E09 - Adictos",
+     "link": "https://archive.org/download/foq_20220928/2X9.mp4"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "Fisica o Quimica (2008) - S02E10 - Mentiras tan frías",
+     "link": "https://archive.org/download/foq_20220928/2X10.mp4"
+    },
+    {
+     "t": 2,
+     "e": 11,
+     "titulo": "Fisica o Quimica (2008) - S02E11 - Cuestión de confianza",
+     "link": "https://archive.org/download/foq_20220928/2X11.mp4"
+    },
+    {
+     "t": 2,
+     "e": 12,
+     "titulo": "Fisica o Quimica (2008) - S02E12 - Te quiero y es mi culpa",
+     "link": "https://archive.org/download/foq_20220928/2X12.mp4"
+    },
+    {
+     "t": 2,
+     "e": 13,
+     "titulo": "Fisica o Quimica (2008) - S02E13 - El eterno retorno 1ª parte",
+     "link": "https://archive.org/download/foq_20220928/2X13.mp4"
+    },
+    {
+     "t": 2,
+     "e": 14,
+     "titulo": "Fisica o Quimica (2008) - S02E14 - El eterno retorno 2ª parte",
+     "link": "https://archive.org/download/foq_20220928/2X14.mp4"
+    },
+    {
+     "t": 3,
+     "e": 1,
+     "titulo": "Fisica o Quimica (2008) - S03E01 - Empezar de nuevo",
+     "link": "https://archive.org/download/foq_20220928/3X1.mp4"
+    },
+    {
+     "t": 3,
+     "e": 2,
+     "titulo": "Fisica o Quimica (2008) - S03E02 - El adiós",
+     "link": "https://archive.org/download/foq_20220928/3X2.mp4"
+    },
+    {
+     "t": 3,
+     "e": 3,
+     "titulo": "Fisica o Quimica (2008) - S03E03 - Crimen y castigo",
+     "link": "https://archive.org/download/foq_20220928/3X3.mp4"
+    },
+    {
+     "t": 3,
+     "e": 4,
+     "titulo": "Fisica o Quimica (2008) - S03E04 - ¿Y tú que te apuestas?",
+     "link": "https://archive.org/download/foq_20220928/3X4.mp4"
+    },
+    {
+     "t": 3,
+     "e": 5,
+     "titulo": "Fisica o Quimica (2008) - S03E05 - La prueba",
+     "link": "https://archive.org/download/foq_20220928/3X5.mp4"
+    },
+    {
+     "t": 3,
+     "e": 6,
+     "titulo": "Fisica o Quimica (2008) - S03E06 - Yo te atraigo, tú me atraes…",
+     "link": "https://archive.org/download/foq_20220928/3X6.mp4"
+    },
+    {
+     "t": 3,
+     "e": 7,
+     "titulo": "Fisica o Quimica (2008) - S03E07 - Lo que no me atrevo a decirte",
+     "link": "https://archive.org/download/foq_20220928/3X7.mp4"
+    },
+    {
+     "t": 3,
+     "e": 8,
+     "titulo": "Fisica o Quimica (2008) - S03E08 - Yo nunca he…",
+     "link": "https://archive.org/download/foq_20220928/3X8.mp4"
+    },
+    {
+     "t": 3,
+     "e": 9,
+     "titulo": "Fisica o Quimica (2008) - S03E09 - Superación",
+     "link": "https://archive.org/download/foq_20220928/3X9.mp4"
+    },
+    {
+     "t": 3,
+     "e": 10,
+     "titulo": "Fisica o Quimica (2008) - S03E10 - Salto al vacío 1ª parte",
+     "link": "https://archive.org/download/foq_20220928/3X10.mp4"
+    },
+    {
+     "t": 3,
+     "e": 11,
+     "titulo": "Fisica o Quimica (2008) - S03E11 - Salto al vacío 2ª parte",
+     "link": "https://archive.org/download/foq_20220928/3X11.mp4"
+    },
+    {
+     "t": 4,
+     "e": 1,
+     "titulo": "Fisica o Quimica (2008) - S04E01 - El final del verano",
+     "link": "https://archive.org/download/foq_20220928/4X1.mp4"
+    },
+    {
+     "t": 4,
+     "e": 2,
+     "titulo": "Fisica o Quimica (2008) - S04E02 - Maternidad",
+     "link": "https://archive.org/download/foq_20220928/4X2.mp4"
+    },
+    {
+     "t": 4,
+     "e": 3,
+     "titulo": "Fisica o Quimica (2008) - S04E03 - Cuestión de posibilidades",
+     "link": "https://archive.org/download/foq_20220928/4X3.mp4"
+    },
+    {
+     "t": 4,
+     "e": 4,
+     "titulo": "Fisica o Quimica (2008) - S04E04 - Lo hago por tu bien",
+     "link": "https://archive.org/download/foq_20220928/4X4.mp4"
+    },
+    {
+     "t": 4,
+     "e": 5,
+     "titulo": "Fisica o Quimica (2008) - S04E05 - No se lo cuentes a nadie",
+     "link": "https://archive.org/download/foq_20220928/4X5.mp4"
+    },
+    {
+     "t": 4,
+     "e": 6,
+     "titulo": "Fisica o Quimica (2008) - S04E06 - Sinceramente…",
+     "link": "https://archive.org/download/foq_20220928/4X6.mp4"
+    },
+    {
+     "t": 4,
+     "e": 7,
+     "titulo": "Fisica o Quimica (2008) - S04E07 - Confía en mí",
+     "link": "https://archive.org/download/foq_20220928/4X7.mp4"
+    },
+    {
+     "t": 4,
+     "e": 8,
+     "titulo": "Fisica o Quimica (2008) - S04E08 - Tú primero",
+     "link": "https://archive.org/download/foq_20220928/4X8.mp4"
+    },
+    {
+     "t": 4,
+     "e": 9,
+     "titulo": "Fisica o Quimica (2008) - S04E09 - Aceptar responsabilidades",
+     "link": "https://archive.org/download/foq_20220928/4X9.mp4"
+    },
+    {
+     "t": 4,
+     "e": 10,
+     "titulo": "Fisica o Quimica (2008) - S04E10 - Otra oportunidad",
+     "link": "https://archive.org/download/foq_20220928/4X10.mp4"
+    },
+    {
+     "t": 4,
+     "e": 11,
+     "titulo": "Fisica o Quimica (2008) - S04E11 - Autocontrol",
+     "link": "https://archive.org/download/foq_20220928/4X11.mp4"
+    },
+    {
+     "t": 4,
+     "e": 12,
+     "titulo": "Fisica o Quimica (2008) - S04E12 - El tránsito de Venus",
+     "link": "https://archive.org/download/foq_20220928/4X12.mp4"
+    },
+    {
+     "t": 4,
+     "e": 13,
+     "titulo": "Fisica o Quimica (2008) - S04E13 - Renuncias 1ª parte",
+     "link": "https://archive.org/download/foq_20220928/4X13.mp4"
+    },
+    {
+     "t": 4,
+     "e": 14,
+     "titulo": "Fisica o Quimica (2008) - S04E14 - Renuncias 2ª parte",
+     "link": "https://archive.org/download/foq_20220928/4X14.mp4"
+    },
+    {
+     "t": 5,
+     "e": 1,
+     "titulo": "Fisica o Quimica (2008) - S05E01 - La fiesta",
+     "link": "https://archive.org/download/foq_20220928/5X1.mp4"
+    },
+    {
+     "t": 5,
+     "e": 2,
+     "titulo": "Fisica o Quimica (2008) - S05E02 - Fotos",
+     "link": "https://archive.org/download/foq_20220928/5X2.mp4"
+    },
+    {
+     "t": 5,
+     "e": 3,
+     "titulo": "Fisica o Quimica (2008) - S05E03 - Todo lo que me has ocultado",
+     "link": "https://archive.org/download/foq_20220928/5X3.mp4"
+    },
+    {
+     "t": 5,
+     "e": 4,
+     "titulo": "Fisica o Quimica (2008) - S05E04 - El partido",
+     "link": "https://archive.org/download/foq_20220928/5X4.mp4"
+    },
+    {
+     "t": 5,
+     "e": 5,
+     "titulo": "Fisica o Quimica (2008) - S05E05 - La sonrisa de la Gioconda",
+     "link": "https://archive.org/download/foq_20220928/5X5.mp4"
+    },
+    {
+     "t": 5,
+     "e": 6,
+     "titulo": "Fisica o Quimica (2008) - S05E06 - No te vayas",
+     "link": "https://archive.org/download/foq_20220928/5X6.mp4"
+    },
+    {
+     "t": 5,
+     "e": 7,
+     "titulo": "Fisica o Quimica (2008) - S05E07 - Lo que piensan los demás",
+     "link": "https://archive.org/download/foq_20220928/5X7.mp4"
+    },
+    {
+     "t": 5,
+     "e": 8,
+     "titulo": "Fisica o Quimica (2008) - S05E08 - inceridad. 1ª parte",
+     "link": "https://archive.org/download/foq_20220928/5X8.mp4"
+    },
+    {
+     "t": 5,
+     "e": 9,
+     "titulo": "Fisica o Quimica (2008) - S05E09 - Sinceridad. 2ª parte",
+     "link": "https://archive.org/download/foq_20220928/5X9.mp4"
+    },
+    {
+     "t": 6,
+     "e": 1,
+     "titulo": "Fisica o Quimica (2008) - S06E01 - Es hora de tomar decisiones",
+     "link": "https://archive.org/download/foq_20220928/6X1.avi"
+    },
+    {
+     "t": 6,
+     "e": 2,
+     "titulo": "Fisica o Quimica (2008) - S06E02 - Romeo y Julieta",
+     "link": "https://archive.org/download/foq_20220928/6X2.avi"
+    },
+    {
+     "t": 6,
+     "e": 3,
+     "titulo": "Fisica o Quimica (2008) - S06E03 - Deseo",
+     "link": "https://archive.org/download/foq_20220928/6X3.avi"
+    },
+    {
+     "t": 6,
+     "e": 4,
+     "titulo": "Fisica o Quimica (2008) - S06E04 - Segunda oportunidad",
+     "link": "https://archive.org/download/foq_20220928/6X4.avi"
+    },
+    {
+     "t": 6,
+     "e": 5,
+     "titulo": "Fisica o Quimica (2008) - S06E05 - Crisis",
+     "link": "https://archive.org/download/foq_20220928/6X5.mp4"
+    },
+    {
+     "t": 6,
+     "e": 6,
+     "titulo": "Fisica o Quimica (2008) - S06E06 - La excursión",
+     "link": "https://archive.org/download/foq_20220928/6X6.avi"
+    },
+    {
+     "t": 6,
+     "e": 7,
+     "titulo": "Fisica o Quimica (2008) - S06E07 - Táctica y estrategia",
+     "link": "https://archive.org/download/foq_20220928/6X7.avi"
+    },
+    {
+     "t": 6,
+     "e": 8,
+     "titulo": "Fisica o Quimica (2008) - S06E08 - Confesiones que nunca llegan",
+     "link": "https://archive.org/download/foq_20220928/6X8.avi"
+    },
+    {
+     "t": 6,
+     "e": 9,
+     "titulo": "Fisica o Quimica (2008) - S06E09 - Lo peor de nosotros",
+     "link": "https://archive.org/download/foq_20220928/6X9.avi"
+    },
+    {
+     "t": 6,
+     "e": 10,
+     "titulo": "Fisica o Quimica (2008) - S06E10 - Cuando todo cobra sentido",
+     "link": "https://archive.org/download/foq_20220928/6X10.avi"
+    },
+    {
+     "t": 6,
+     "e": 11,
+     "titulo": "Fisica o Quimica (2008) - S06E11 - En una despedida",
+     "link": "https://archive.org/download/foq_20220928/6X11.avi"
+    },
+    {
+     "t": 6,
+     "e": 12,
+     "titulo": "Fisica o Quimica (2008) - S06E12 - Decisiones",
+     "link": "https://archive.org/download/foq_20220928/6X12.avi"
+    },
+    {
+     "t": 6,
+     "e": 13,
+     "titulo": "Fisica o Quimica (2008) - S06E13 - Carpe Diem. 1ª parte",
+     "link": "https://archive.org/download/foq_20220928/6X13.avi"
+    },
+    {
+     "t": 6,
+     "e": 14,
+     "titulo": "Fisica o Quimica (2008) - S06E14 - Carpe Diem. 2ª parte",
+     "link": "https://archive.org/download/foq_20220928/6X14.avi"
+    },
+    {
+     "t": 7,
+     "e": 1,
+     "titulo": "Fisica o Quimica (2008) - S07E01 - Revolución",
+     "link": "https://archive.org/download/foq_20220928/7X1.avi"
+    },
+    {
+     "t": 7,
+     "e": 2,
+     "titulo": "Fisica o Quimica (2008) - S07E02 - Espectáculo",
+     "link": "https://archive.org/download/foq_20220928/7X2.avi"
+    },
+    {
+     "t": 7,
+     "e": 3,
+     "titulo": "Fisica o Quimica (2008) - S07E03 - Desnudos",
+     "link": "https://archive.org/download/foq_20220928/7X3.avi"
+    },
+    {
+     "t": 7,
+     "e": 4,
+     "titulo": "Fisica o Quimica (2008) - S07E04 - Contenido y forma",
+     "link": "https://archive.org/download/foq_20220928/7X4.avi"
+    },
+    {
+     "t": 7,
+     "e": 5,
+     "titulo": "Fisica o Quimica (2008) - S07E05 - Nunca te olvides de mi nombre",
+     "link": "https://archive.org/download/foq_20220928/7X5.avi"
+    },
+    {
+     "t": 7,
+     "e": 6,
+     "titulo": "Fisica o Quimica (2008) - S07E06 - Te veo",
+     "link": "https://archive.org/download/foq_20220928/7X6.avi"
+    },
+    {
+     "t": 7,
+     "e": 7,
+     "titulo": "Fisica o Quimica (2008) - S07E07 - Si pudiera volver atrás",
+     "link": "https://archive.org/download/foq_20220928/7X7.avi"
+    },
+    {
+     "t": 7,
+     "e": 8,
+     "titulo": "Fisica o Quimica (2008) - S07E08 - Especial: Lo que hemos vivido",
+     "link": "https://archive.org/download/foq_20220928/ESPECIAL%20LO%20VIVIDO.avi"
+    }
+   ],
+   "fondo": "https://i.ibb.co/gPrPWwn/PORT.jpg"
+  },
+  {
+   "nombre": "Jiban (1989)",
+   "anio": "1989",
+   "genero": "",
+   "poster": "https://4.bp.blogspot.com/-hWzTVmEo1Sw/USwkDHfAVyI/AAAAAAAADro/Mtsu9sqwW1c/s1600/jiban+Poster.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Jiban (1989) - S01E01 - Mi encantadora jefecita",
+     "link": "https://archive.org/download/foco04/foco01.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Jiban (1989) - S01E02 - ¡Te quiero! Hermano Naoto",
+     "link": "https://archive.org/download/foco04/foco02.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Jiban (1989) - S01E03 - El hombre raro y los vegetales fantasma",
+     "link": "https://archive.org/download/foco04/foco03.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Jiban (1989) - S01E04 - Una linda rosa de regalo",
+     "link": "https://archive.org/download/foco04/foco04.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Jiban (1989) - S01E05 - ¡Los tres vehículos en acción! ¡Rescatando al robot idol!",
+     "link": "https://archive.org/download/foco04/foco05.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Jiban (1989) - S01E06 - El secreto del huevo de dinosaurio roto",
+     "link": "https://archive.org/download/foco07/foco06.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Jiban (1989) - S01E07 - ¡El señor del terrible resfriado!",
+     "link": "https://archive.org/download/foco07/foco07.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Jiban (1989) - S01E08 - ¡Dekoboko! Agujereando Tokio",
+     "link": "https://archive.org/download/foco07/foco08.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Jiban (1989) - S01E09 - El cachorro que se volvió gato",
+     "link": "https://archive.org/download/foco07/foco09.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Jiban (1989) - S01E10 - ¿Papá no es papá?",
+     "link": "https://archive.org/download/foco07/foco10.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Jiban (1989) - S01E11 - La promesa de la niña y el guerrero",
+     "link": "https://archive.org/download/foco15/foco11.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Jiban (1989) - S01E12 - ¡Peligro! Youko - Senpai",
+     "link": "https://archive.org/download/foco15/foco12.mp4"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Jiban (1989) - S01E13 - Ayudando a un muchacho triste",
+     "link": "https://archive.org/download/foco15/foco13.mp4"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "Jiban (1989) - S01E14 - ¡Amor, la remontada al juego!",
+     "link": "https://archive.org/download/foco15/foco14.mp4"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "Jiban (1989) - S01E15 - El hombre lobo que le gusta el piano",
+     "link": "https://archive.org/download/foco15/foco15.mp4"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "Jiban (1989) - S01E16 - ¡Soy el hombre invisible!",
+     "link": "https://archive.org/download/foco19/foco16.mp4"
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "Jiban (1989) - S01E17 - ¡Nacimiento! Jiban vs el arma mortal",
+     "link": "https://archive.org/download/foco19/foco17.mp4"
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "Jiban (1989) - S01E18 - Madre e hija al borde de la tristeza",
+     "link": "https://archive.org/download/foco19/foco18.mp4"
+    },
+    {
+     "t": 1,
+     "e": 19,
+     "titulo": "Jiban (1989) - S01E19 - ¡Devolviendo la placa policial!",
+     "link": "https://archive.org/download/foco19/foco19.mp4"
+    },
+    {
+     "t": 1,
+     "e": 20,
+     "titulo": "Jiban (1989) - S01E20 - ¡Lluvia de dinero en la ciudad!",
+     "link": "https://archive.org/download/foco19/foco20.mp4"
+    },
+    {
+     "t": 1,
+     "e": 21,
+     "titulo": "Jiban (1989) - S01E21 - Insecto de acero, insecto venenoso, insecto guerrilla",
+     "link": "https://archive.org/download/foco21_202002/foco21.mp4"
+    },
+    {
+     "t": 1,
+     "e": 22,
+     "titulo": "Jiban (1989) - S01E22 - ¡¡Mayumi apareció!!",
+     "link": "https://archive.org/download/foco21_202002/foco22.mp4"
+    },
+    {
+     "t": 1,
+     "e": 23,
+     "titulo": "Jiban (1989) - S01E23 - El mounstro que le gusta comer libros",
+     "link": "https://archive.org/download/foco21_202002/foco23.mp4"
+    },
+    {
+     "t": 1,
+     "e": 24,
+     "titulo": "Jiban (1989) - S01E24 - ¡¡Bienvenido al gran mundo espiritual!!",
+     "link": "https://archive.org/download/foco21_202002/foco24.mp4"
+    },
+    {
+     "t": 1,
+     "e": 25,
+     "titulo": "Jiban (1989) - S01E25 - ¡¡Destruir a la diosa!!",
+     "link": "https://archive.org/download/foco21_202002/foco25.mp4"
+    },
+    {
+     "t": 1,
+     "e": 26,
+     "titulo": "Jiban (1989) - S01E26 - El dragón que come jovencitas",
+     "link": "https://archive.org/download/34_20200211/foco26.mp4"
+    },
+    {
+     "t": 1,
+     "e": 27,
+     "titulo": "Jiban (1989) - S01E27 - De adorables niños a diabólicos niños",
+     "link": "https://archive.org/download/34_20200211/27.mp4"
+    },
+    {
+     "t": 1,
+     "e": 28,
+     "titulo": "Jiban (1989) - S01E28 - ¿Mi papá es el doctor Giba?",
+     "link": "https://archive.org/download/34_20200211/28.mp4"
+    },
+    {
+     "t": 1,
+     "e": 29,
+     "titulo": "Jiban (1989) - S01E29 - ¡Los demonios de las citas!",
+     "link": "https://archive.org/download/34_20200211/29.mp4"
+    },
+    {
+     "t": 1,
+     "e": 30,
+     "titulo": "Jiban (1989) - S01E30 - Kotaro y el espectáculo del monstruo",
+     "link": "https://archive.org/download/34_20200211/30.mp4"
+    },
+    {
+     "t": 1,
+     "e": 31,
+     "titulo": "Jiban (1989) - S01E31 - Batalla ninja en una noche de verano",
+     "link": "https://archive.org/download/34_20200211/31.mp4"
+    },
+    {
+     "t": 1,
+     "e": 32,
+     "titulo": "Jiban (1989) - S01E32 - Lágrimas de perlas en el mar dorado",
+     "link": "https://archive.org/download/34_20200211/32.mp4"
+    },
+    {
+     "t": 1,
+     "e": 33,
+     "titulo": "Jiban (1989) - S01E33 - La milenaria flor de loto de Garbo",
+     "link": "https://archive.org/download/34_20200211/33.mp4"
+    },
+    {
+     "t": 1,
+     "e": 34,
+     "titulo": "Jiban (1989) - S01E34 - ¡La heróica muerte de jiban!",
+     "link": "https://archive.org/download/34_20200211/34.mp4"
+    },
+    {
+     "t": 1,
+     "e": 35,
+     "titulo": "Jiban (1989) - S01E35 - ¡¡Perfect Jiban!!",
+     "link": "https://archive.org/download/34_20200211/35.mp4"
+    },
+    {
+     "t": 1,
+     "e": 36,
+     "titulo": "Jiban (1989) - S01E36 - ¡El monstruo espadachín soñador!",
+     "link": "https://archive.org/download/foco41/foco%2036.mp4"
+    },
+    {
+     "t": 1,
+     "e": 37,
+     "titulo": "Jiban (1989) - S01E37 - ¡¿Soy la mujer más bella del mundo?!",
+     "link": "https://archive.org/download/foco41/foco%2037.mp4"
+    },
+    {
+     "t": 1,
+     "e": 38,
+     "titulo": "Jiban (1989) - S01E38 - Esta es mi ciudad natal. ¡Mamá!",
+     "link": "https://archive.org/download/foco40/foco%2038.mp4"
+    },
+    {
+     "t": 1,
+     "e": 39,
+     "titulo": "Jiban (1989) - S01E39 - ¡La bomba del anillo de mayumi!",
+     "link": "https://archive.org/download/foco40/foco%2039.mp4"
+    },
+    {
+     "t": 1,
+     "e": 40,
+     "titulo": "Jiban (1989) - S01E40 - Gran revuelta !! Reloj Embrujado",
+     "link": "https://archive.org/download/foco42/foco%2040.mp4"
+    },
+    {
+     "t": 1,
+     "e": 41,
+     "titulo": "Jiban (1989) - S01E41 - ¡Digresión! Policía inmanejable",
+     "link": "https://archive.org/download/foco40/foco%2041.mp4"
+    },
+    {
+     "t": 1,
+     "e": 42,
+     "titulo": "Jiban (1989) - S01E42 - ¡¡El rock and roll del monstruo!!",
+     "link": "https://archive.org/download/foco42/foco%2042.mp4"
+    },
+    {
+     "t": 1,
+     "e": 43,
+     "titulo": "Jiban (1989) - S01E43 - ¡Youko le inyecta a Jiban....!",
+     "link": "https://archive.org/download/foco42/foco%2043.mp4"
+    },
+    {
+     "t": 1,
+     "e": 44,
+     "titulo": "Jiban (1989) - S01E44 - El genio científico que se convirtió en un niño",
+     "link": "https://archive.org/download/foco42/foco%2044.mp4"
+    },
+    {
+     "t": 1,
+     "e": 45,
+     "titulo": "Jiban (1989) - S01E45 - ¡Operación terrible de calamar humano!",
+     "link": "https://archive.org/download/foco42/foco%2045.mp4"
+    },
+    {
+     "t": 1,
+     "e": 46,
+     "titulo": "Jiban (1989) - S01E46 - ¡Me gusta! Dos hermanos",
+     "link": "https://archive.org/download/foco48/foco%2046.mp4"
+    },
+    {
+     "t": 1,
+     "e": 47,
+     "titulo": "Jiban (1989) - S01E47 - ¡Choque! ¡Batalla final de Navidad!",
+     "link": "https://archive.org/download/foco48/foco%2047.mp4"
+    },
+    {
+     "t": 1,
+     "e": 48,
+     "titulo": "Jiban (1989) - S01E48 - ¡Fiesta de exterminio de Bioron que termina el año!",
+     "link": "https://archive.org/download/foco48/foco%2048.mp4"
+    },
+    {
+     "t": 1,
+     "e": 49,
+     "titulo": "Jiban (1989) - S01E49 - La Base devastada de Jiban",
+     "link": "https://archive.org/download/foco48/foco%2049.mp4"
+    },
+    {
+     "t": 1,
+     "e": 50,
+     "titulo": "Jiban (1989) - S01E50 - Enlace entre lineas y puntos",
+     "link": "https://archive.org/download/foco48/foco%2050.mp4"
+    },
+    {
+     "t": 1,
+     "e": 51,
+     "titulo": "Jiban (1989) - S01E51 - ¡Reduzca la ilusión Mayumi!",
+     "link": "https://archive.org/download/foco48/foco%2051.mp4"
+    },
+    {
+     "t": 1,
+     "e": 52,
+     "titulo": "Jiban (1989) - S01E52 - La batalla final del amor",
+     "link": "https://archive.org/download/foco48/foco%2052.mp4"
+    },
+    {
+     "t": 1,
+     "e": 53,
+     "titulo": "Jiban (1989) - S01E53 - Jiban la pelicula",
+     "link": "https://archive.org/download/focope/foco%20pe.mp4"
+    }
+   ],
+   "fondo": "https://4.bp.blogspot.com/-hWzTVmEo1Sw/USwkDHfAVyI/AAAAAAAADro/Mtsu9sqwW1c/s1600/jiban+Poster.jpg"
+  },
+  {
+   "nombre": "La Casa de las Flores",
+   "anio": "",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/249/624365.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "La Casa de las Flores - S01E01",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x01%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "La Casa de las Flores - S01E02",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x02%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "La Casa de las Flores - S01E03",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x03%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "La Casa de las Flores - S01E04",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x04%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "La Casa de las Flores - S01E05",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x05%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "La Casa de las Flores - S01E06",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x06%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "La Casa de las Flores - S01E07",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x07%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "La Casa de las Flores - S01E08",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x08%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "La Casa de las Flores - S01E09",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x09%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "La Casa de las Flores - S01E10",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x10%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "La Casa de las Flores - S01E11",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x11%20%5Bwww.descargas2020.com%5D.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "La Casa de las Flores - S01E12",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x12%20%5Bwww.descargas2020.com%5D.ogv"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "La Casa de las Flores - S01E13",
+     "link": "http://archive.org/download/LaCasaDeLasFlores720p1x13www.descargas2020.com/La%20Casa%20De%20Las%20Flores%20720p%201x13%20%5Bwww.descargas2020.com%5D.mp4"
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/249/624365.jpg"
+  },
+  {
+   "nombre": "El Rey de la colina (1997)",
+   "anio": "1997",
+   "genero": "",
+   "poster": "https://i.ibb.co/bWSywhs/king-of-hill-banner-1.jpg",
+   "plot": "",
+   "temporadas": [
+    1,
+    2
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "El Rey de la colina (1997) - S01E01",
+     "link": "https://dl.dropbox.com/s/i38k0s8wfitt3y3/1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "El Rey de la colina (1997) - S01E02",
+     "link": "https://dl.dropbox.com/s/zs67zjspq62nnks/2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "El Rey de la colina (1997) - S01E03",
+     "link": "https://dl.dropbox.com/s/1pky7aipx0xv6ac/3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "El Rey de la colina (1997) - S01E04",
+     "link": "https://dl.dropbox.com/s/6s05c592vubex23/4.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "El Rey de la colina (1997) - S01E05",
+     "link": "https://dl.dropbox.com/s/98mbmhq1r98ebiu/5.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "El Rey de la colina (1997) - S01E06",
+     "link": "https://dl.dropbox.com/s/w0uh7zn2ethzuz9/6.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "El Rey de la colina (1997) - S01E07",
+     "link": "https://dl.dropbox.com/s/1s90m3t3nupx6c6/7.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "El Rey de la colina (1997) - S01E08",
+     "link": "https://dl.dropbox.com/s/xpvz2hl5f66z971/8.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "El Rey de la colina (1997) - S01E09",
+     "link": "https://dl.dropbox.com/s/0t38qk25ggnxmu8/9.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "El Rey de la colina (1997) - S01E10",
+     "link": "https://dl.dropbox.com/s/7ma0m6p14vunvmc/10.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "El Rey de la colina (1997) - S01E11",
+     "link": "https://dl.dropbox.com/s/q7rt31klqlpu84p/11.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "El Rey de la colina (1997) - S01E12",
+     "link": "https://dl.dropbox.com/s/gh3x4lzpuzoh8r7/12.mp4"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "El Rey de la colina (1997) - S02E01",
+     "link": "https://dl.dropbox.com/s/h9anh6hov6n4ls3/1.mp4"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "El Rey de la colina (1997) - S02E02",
+     "link": "https://dl.dropbox.com/s/6bgwoab7uzlskks/2.mp4"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "El Rey de la colina (1997) - S02E03",
+     "link": "https://dl.dropbox.com/s/0fb2vrdq0jj8eqm/3.mp4"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "El Rey de la colina (1997) - S02E04",
+     "link": "https://dl.dropbox.com/s/944l7e0fetbrq33/4.mp4"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "El Rey de la colina (1997) - S02E05",
+     "link": "https://dl.dropbox.com/s/i2jy7dh96lcn9i6/5.mp4"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "El Rey de la colina (1997) - S02E06",
+     "link": "https://dl.dropbox.com/s/3fchc0dz267xo4y/6.mp4"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "El Rey de la colina (1997) - S02E07",
+     "link": "https://dl.dropbox.com/s/zw4ixbdwkkgz01o/7.mp4"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "El Rey de la colina (1997) - S02E08",
+     "link": "https://dl.dropbox.com/s/5t1bc5yylcyt8ba/8.mp4"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "El Rey de la colina (1997) - S02E09",
+     "link": "https://dl.dropbox.com/s/5fvlro1dx57o3a2/9.mp4"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "El Rey de la colina (1997) - S02E10",
+     "link": "https://dl.dropbox.com/s/f2b75n8atqz2pwu/10.mp4"
+    },
+    {
+     "t": 2,
+     "e": 11,
+     "titulo": "El Rey de la colina (1997) - S02E11",
+     "link": "https://dl.dropbox.com/s/e03k1tndzbksfto/11.mp4"
+    },
+    {
+     "t": 2,
+     "e": 12,
+     "titulo": "El Rey de la colina (1997) - S02E12",
+     "link": "https://dl.dropbox.com/s/mibjc7o2uee77bf/12.mp4"
+    },
+    {
+     "t": 2,
+     "e": 13,
+     "titulo": "El Rey de la colina (1997) - S02E13",
+     "link": "https://dl.dropbox.com/s/zvfy0ic4wj1cpsy/13.mp4"
+    },
+    {
+     "t": 2,
+     "e": 14,
+     "titulo": "El Rey de la colina (1997) - S02E14",
+     "link": "https://dl.dropbox.com/s/mfavtp38jc6x83j/14.mp4"
+    },
+    {
+     "t": 2,
+     "e": 15,
+     "titulo": "El Rey de la colina (1997) - S02E15",
+     "link": "https://dl.dropbox.com/s/khyryedr8hqypim/15.mp4"
+    },
+    {
+     "t": 2,
+     "e": 16,
+     "titulo": "El Rey de la colina (1997) - S02E16",
+     "link": "https://dl.dropbox.com/s/p77746w1oz3029r/16.mp4"
+    },
+    {
+     "t": 2,
+     "e": 17,
+     "titulo": "El Rey de la colina (1997) - S02E17",
+     "link": "https://dl.dropbox.com/s/x9bexbxzuel9a7f/17.mp4"
+    },
+    {
+     "t": 2,
+     "e": 18,
+     "titulo": "El Rey de la colina (1997) - S02E18",
+     "link": "https://dl.dropbox.com/s/wjvxsfce5ippdqq/18.mp4"
+    },
+    {
+     "t": 2,
+     "e": 19,
+     "titulo": "El Rey de la colina (1997) - S02E19",
+     "link": "https://dl.dropbox.com/s/qirtuiwatgud1vt/19.mp4"
+    },
+    {
+     "t": 2,
+     "e": 20,
+     "titulo": "El Rey de la colina (1997) - S02E20",
+     "link": "https://dl.dropbox.com/s/b0ycxlme19115gv/20.mp4"
+    },
+    {
+     "t": 2,
+     "e": 21,
+     "titulo": "El Rey de la colina (1997) - S02E21",
+     "link": "https://dl.dropbox.com/s/l8hwqkq5pqcf3tf/21.mp4"
+    },
+    {
+     "t": 2,
+     "e": 22,
+     "titulo": "El Rey de la colina (1997) - S02E22",
+     "link": "https://dl.dropbox.com/s/hxwxg8ogsbfyz7k/22.mp4"
+    },
+    {
+     "t": 2,
+     "e": 23,
+     "titulo": "El Rey de la colina (1997) - S02E23",
+     "link": "https://dl.dropbox.com/s/w1a11t8ja76bq7o/23.mp4"
+    }
+   ],
+   "fondo": "https://i.ibb.co/bWSywhs/king-of-hill-banner-1.jpg"
+  },
+  {
+   "nombre": "Robocop: Prime Directives",
+   "anio": "",
+   "genero": "",
+   "poster": "https://archive.org/download/poster-robo/poster%20robo.png",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Robocop: Prime Directives - S01E01",
+     "link": "https://archive.org/download/zzrotis1/wovokoppd/rovoDRepi1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Robocop: Prime Directives - S01E02",
+     "link": "https://archive.org/download/zzrotis1/wovokoppd/rovoDRepi2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Robocop: Prime Directives - S01E03",
+     "link": "https://archive.org/download/zzrotis1/wovokoppd/rovoDRepi3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Robocop: Prime Directives - S01E04",
+     "link": "https://archive.org/download/zzrotis1/wovokoppd/rovoDRepi4.mp4"
+    }
+   ],
+   "fondo": "https://archive.org/download/poster-robo/poster%20robo.png"
+  },
+  {
+   "nombre": "Rubi",
+   "anio": "",
+   "genero": "",
+   "poster": "https://i.ibb.co/sFKkNrt/Image100.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Rubi - S01E01 - No me va a tragar la pobreza",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/Ed8Uia-DJCRLpQ96HvV08QoBEA8ge4yJLjjm5yumAq9Wjw?download=1"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Rubi - S01E02 - Tan bella como perversa",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EdiUp2nLXOZFlwSRpHC-a3ABunUB298JV-EDe8QHdrTG6A?download=1"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Rubi - S01E03 - No eres el hombre que necesito",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/ETWdxl0nYNpAsRZN-KIt-kQBqm_3UTqso2ccwJp6qBQ2ZA?download=1"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Rubi - S01E04 - Héctor deja plantada a Maribel en el altar",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EQCbQ2uII5BDpPT-izztdjkBCYKLy2HkL8NNPFrtlWtF8g?download=1"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Rubi - S01E05 - ¡Rubí se casa con Héctor!",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EbMehpMRpcVLkuhEOfA1vQEBIZcr5s01rh5WYm_N-_aIgg?download=1"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Rubi - S01E06 - Un desastre firmado con mi nombre",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EfmgI62GsY1AmsNUcUitHQIBpn-4QSNe1jBilReAoV7lfg?download=1"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Rubi - S01E07 - ¡Carla es en realidad Fernandita!",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EVA_m_U3hhRAkzW3-46NwPwByRwrYevVfSl-hs4TJLVMWQ?download=1"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Rubi - S01E08 - Rubí le pide el divorcio a Héctor",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EUQMRiW4OpBJqELeFEk8RPEB04yVNzm005EEspCvtRhfwA?download=1"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Rubi - S01E09 - ¡Rubí escapa a México!",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EaeIhmjC5qRMp7wCpUZjJWkBIuGISH0JQvsCrxvt1f3ybg?download=1"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Rubi - S01E10 - Rubí le pide perdón a Maribel",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/ETRw2PvWUVtHlQ0UDvN_oLUBhzN37lBrWCRAWmMoIqD-BA?download=1"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Rubi - S01E11 - Nace una estrella",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EXR7vOYj5VZDkeqjBOd7t0wBX24C67FvO9RWipjHbvgSxQ?download=1"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Rubi - S01E12 - Mis sueños hechos realidad",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EXg8JGwyOxNKmL0st1f6UVcBZCLgPMdDaaCAB6kAQbQR2Q?download=1"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Rubi - S01E13 - Héctor secuestra a Rubí",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EY3dzp4PXPBOhJPrcZ2gQTsBXctLRQAk2BUI28yBpP6_HQ?download=1"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "Rubi - S01E14 - Cayetano cae en la trampa de Rubí",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EewSzPTW8JpJn3bfyyX-vUoBA5h10GgQXd1D_EbQtvLKHw?download=1"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "Rubi - S01E15 - Mi peor fracaso en la vida",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EXZ9_fW-7gdPmsrc0OLWCIABiestThdDsmpPq2vy1_HGoQ?download=1"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "Rubi - S01E16 - Yo maté a mi mamá",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EYtS2M5S959OlRkOdWkX3JwBTCJJPibNmklTdZmDP88wZA?download=1"
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "Rubi - S01E17 - Un príncipe de carne y hueso",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EaYJg5baeP9JvxNiPCc0CmEBOmSIBrfkxqHecbWILu4WIw?download=1"
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "Rubi - S01E18 - La joya que más brilla",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EW3b2fVy35ZCuD5gqf0ubfwB_83tPFYDrt4sfpE2vDc_yw?download=1"
+    },
+    {
+     "t": 1,
+     "e": 20,
+     "titulo": "Rubi - S01E20 - Cortesía diplomática",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EXfJPNFQ3xVNqWCAPFUg-iYBVHFVCkqEmp6AE7N6FybEjw?download=1"
+    },
+    {
+     "t": 1,
+     "e": 21,
+     "titulo": "Rubi - S01E21 - Devorada por su apetito",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EeJQK4df8iZAkfu0N_nQzZYBKowZwo0hlBoWifFX_Ws_Nw?download=1"
+    },
+    {
+     "t": 1,
+     "e": 22,
+     "titulo": "Rubi - S01E22 - Rubí no recibe ni un centavo de la fortuna de Héctor",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/ESzc54VlR0hDmVuIDhp7LBQBTtIv8SJUPVVa4Sx8o4TMdA?download=1"
+    },
+    {
+     "t": 1,
+     "e": 23,
+     "titulo": "Rubi - S01E23 - La reina de España desprecia a Rubí",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EVmnwG8ZTcJAnaJ0ipxmpgUBAAn_JGZF1l9XZ0HgKXcvDQ?download=1"
+    },
+    {
+     "t": 1,
+     "e": 24,
+     "titulo": "Rubi - S01E24 - Te regreso tu sangre azul, príncipe",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EfxyihKhWHdIp2bc9sTEz48B3kPc9vkccY7crWY5KEQ50Q?download=1"
+    },
+    {
+     "t": 1,
+     "e": 25,
+     "titulo": "Rubi - S01E25 - ¡Estoy más vivo que nunca!",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EcqkB_r_cPhOkN5xpeGGJJYBMFzjza7Ql9Xnua9MTC9wwg?download=1"
+    },
+    {
+     "t": 1,
+     "e": 26,
+     "titulo": "Rubi - S01E26 - Rubí pierde su belleza",
+     "link": "https://docentecoahuila-my.sharepoint.com/:v:/g/personal/franciscoorlando_robles_docentecoahuila_gob_mx/EbKSY5ul0HhKuz7j0X5do70B-q4XTSqBYdryGjUQJabUig?download=1"
+    }
+   ],
+   "fondo": "https://i.ibb.co/sFKkNrt/Image100.jpg"
+  },
+  {
+   "nombre": "Wayward Pines (2015)",
+   "anio": "2015",
+   "genero": "",
+   "poster": "https://artworks.thetvdb.com/banners/fanart/original/269750-2_t.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Wayward Pines (2015) - S01E01 - Donde el paraíso es el hogar",
+     "link": "https://archive.org/download/carros_202111/1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Wayward Pines (2015) - S01E02 - No hables de tu vida antes",
+     "link": "https://archive.org/download/carros_202111/2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Wayward Pines (2015) - S01E03 - Nuestro Pueblo, Nuestra Ley",
+     "link": "https://archive.org/download/carros_202111/3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Wayward Pines (2015) - S01E04 - Uno de nuestros agentes inmobiliarios senior ha elegido jubilarse",
+     "link": "https://archive.org/download/carros_202111/4.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Wayward Pines (2015) - S01E05 - La verdad",
+     "link": "https://archive.org/download/carros_202111/5.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Wayward Pines (2015) - S01E06 - Opciones",
+     "link": "https://archive.org/download/carros_202111/6.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Wayward Pines (2015) - S01E07 - Traición",
+     "link": "https://archive.org/download/carros_202111/7.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Wayward Pines (2015) - S01E08 - El lugar más amigable de la tierra",
+     "link": "https://archive.org/download/carros_202111/8.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Wayward Pines (2015) - S01E09 - Un ajuste de cuentas",
+     "link": "https://archive.org/download/carros_202111/9.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Wayward Pines (2015) - S01E10 - Ciclo",
+     "link": "https://archive.org/download/carros_202111/10.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Wayward Pines (2015) - S01E11 - Lineas enemigas",
+     "link": "https://archive.org/download/carros_202111/T1.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Wayward Pines (2015) - S01E12 - Cosecha de sangre",
+     "link": "https://archive.org/download/carros_202111/T2.mp4"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Wayward Pines (2015) - S01E13 - Érase una vez en Wayward Pines",
+     "link": "https://archive.org/download/carros_202111/T3.mp4"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "Wayward Pines (2015) - S01E14 - Estrategia de escape",
+     "link": "https://archive.org/download/carros_202111/T4.mp4"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "Wayward Pines (2015) - S01E15 - Suena la alarma",
+     "link": "https://archive.org/download/carros_202111/T5.mp4"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "Wayward Pines (2015) - S01E16 - Ciudad sobre una colina",
+     "link": "https://archive.org/download/carros_202111/T6.mp4"
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "Wayward Pines (2015) - S01E17 - El tiempo dirá",
+     "link": "https://archive.org/download/carros_202111/T7.mp4"
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "Wayward Pines (2015) - S01E18 - Pasar juicio",
+     "link": "https://archive.org/download/carros_202111/T8.mp4"
+    },
+    {
+     "t": 1,
+     "e": 19,
+     "titulo": "Wayward Pines (2015) - S01E19 - Preparación Walcott",
+     "link": "https://archive.org/download/carros_202111/T9.mp4"
+    },
+    {
+     "t": 1,
+     "e": 20,
+     "titulo": "Wayward Pines (2015) - S01E20 - Cuento antes de dormir",
+     "link": "https://archive.org/download/carros_202111/T10.mp4"
+    }
+   ],
+   "fondo": "https://artworks.thetvdb.com/banners/fanart/original/269750-2_t.jpg"
+  },
+  {
+   "nombre": "Mujeres Asesinas (2008)",
+   "anio": "2008",
+   "genero": "",
+   "poster": "https://i.ibb.co/dKzgs5c/port.png",
+   "plot": "",
+   "temporadas": [
+    1,
+    2,
+    3
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Mujeres Asesinas (2008) - S01E01",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E01.mp4"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Mujeres Asesinas (2008) - S01E02",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E02.mp4"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Mujeres Asesinas (2008) - S01E03",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E03.mp4"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Mujeres Asesinas (2008) - S01E04",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E04.mp4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Mujeres Asesinas (2008) - S01E05",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E05.mp4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Mujeres Asesinas (2008) - S01E06",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E06.mp4"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Mujeres Asesinas (2008) - S01E07",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E07.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Mujeres Asesinas (2008) - S01E08",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E08.mp4"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Mujeres Asesinas (2008) - S01E09",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E09.mp4"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Mujeres Asesinas (2008) - S01E10",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E10.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Mujeres Asesinas (2008) - S01E11",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E11.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Mujeres Asesinas (2008) - S01E12",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E12.mp4"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Mujeres Asesinas (2008) - S01E13",
+     "link": "https://archive.org/download/ma-s-01-e-08/MA%20S01E13.mp4"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Mujeres Asesinas (2008) - S02E01",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E01.mp4"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Mujeres Asesinas (2008) - S02E02",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E02.mp4"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Mujeres Asesinas (2008) - S02E03",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E03.mp4"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Mujeres Asesinas (2008) - S02E04",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E04.mp4"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Mujeres Asesinas (2008) - S02E05",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E05.mp4"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "Mujeres Asesinas (2008) - S02E06",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E06.mp4"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "Mujeres Asesinas (2008) - S02E07",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E07.mp4"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "Mujeres Asesinas (2008) - S02E08",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E08.mp4"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "Mujeres Asesinas (2008) - S02E09",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E09.mp4"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "Mujeres Asesinas (2008) - S02E10",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E10.mp4"
+    },
+    {
+     "t": 2,
+     "e": 11,
+     "titulo": "Mujeres Asesinas (2008) - S02E11",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E11.mp4"
+    },
+    {
+     "t": 2,
+     "e": 12,
+     "titulo": "Mujeres Asesinas (2008) - S02E12",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E12.mp4"
+    },
+    {
+     "t": 2,
+     "e": 13,
+     "titulo": "Mujeres Asesinas (2008) - S02E13",
+     "link": "https://archive.org/download/mujeres-asesinas-s-02-e-02/Mujeres%20Asesinas%20S02E13.mp4"
+    },
+    {
+     "t": 3,
+     "e": 1,
+     "titulo": "Mujeres Asesinas (2008) - S03E01",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x1_4994856049656725815.mp4"
+    },
+    {
+     "t": 3,
+     "e": 2,
+     "titulo": "Mujeres Asesinas (2008) - S03E02",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x2_4994856049656725816.mp4"
+    },
+    {
+     "t": 3,
+     "e": 3,
+     "titulo": "Mujeres Asesinas (2008) - S03E03",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x3_4997107849470411036.mp4"
+    },
+    {
+     "t": 3,
+     "e": 4,
+     "titulo": "Mujeres Asesinas (2008) - S03E04",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x4_4997107849470411041.mp4"
+    },
+    {
+     "t": 3,
+     "e": 5,
+     "titulo": "Mujeres Asesinas (2008) - S03E05",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x5_4999070091178934612.mp4"
+    },
+    {
+     "t": 3,
+     "e": 6,
+     "titulo": "Mujeres Asesinas (2008) - S03E06",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x6_4999070091178934613.mp4"
+    },
+    {
+     "t": 3,
+     "e": 7,
+     "titulo": "Mujeres Asesinas (2008) - S03E07",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x7_4999070091178934614.mp4"
+    },
+    {
+     "t": 3,
+     "e": 8,
+     "titulo": "Mujeres Asesinas (2008) - S03E08",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x8_4999070091178934656.mp4"
+    },
+    {
+     "t": 3,
+     "e": 9,
+     "titulo": "Mujeres Asesinas (2008) - S03E09",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x9_4999070091178934657.mp4"
+    },
+    {
+     "t": 3,
+     "e": 10,
+     "titulo": "Mujeres Asesinas (2008) - S03E10",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x10_5001400162476622231.mp4"
+    },
+    {
+     "t": 3,
+     "e": 11,
+     "titulo": "Mujeres Asesinas (2008) - S03E11",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x11_5001400162476622256.mp4"
+    },
+    {
+     "t": 3,
+     "e": 12,
+     "titulo": "Mujeres Asesinas (2008) - S03E12",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x12_5001400162476622274.mp4"
+    },
+    {
+     "t": 3,
+     "e": 13,
+     "titulo": "Mujeres Asesinas (2008) - S03E13",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x13_5001400162476622276.mp4"
+    },
+    {
+     "t": 3,
+     "e": 14,
+     "titulo": "Mujeres Asesinas (2008) - S03E14",
+     "link": "https://archive.org/download/3x-14-5001400162476622281/3x14_5001400162476622281.mp4"
+    }
+   ],
+   "fondo": "https://i.ibb.co/dKzgs5c/port.png"
+  },
+  {
+   "nombre": "Black Sails",
+   "anio": "",
+   "genero": "",
+   "poster": "https://artworks.thetvdb.com/banners/fanart/original/262407-10_t.jpg",
+   "plot": "",
+   "temporadas": [
+    1,
+    2
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Black Sails - S01E01",
+     "link": "https://dl.dropbox.com/s/29l42my6zze25fz/%40Serieslatino%20-%20BS%201x01%20720p.mkv"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Black Sails - S01E02",
+     "link": "https://dl.dropbox.com/s/2roold5q774l4bi/%40Serieslatino%20-%20BS%201x02%20720p.mkv"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Black Sails - S01E03",
+     "link": "https://dl.dropbox.com/s/p9jxixwynyvply3/%40Serieslatino%20-%20BS%201x03%20720p.mkv"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Black Sails - S01E04",
+     "link": "https://dl.dropbox.com/s/k26afb7bi9xntqm/%40Serieslatino%20-%20BS%201x04%20720p.mkv"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Black Sails - S01E05",
+     "link": "https://dl.dropbox.com/s/2gfnnf75bj16tlv/%40Serieslatino%20-%20BS%201x05%20720p.mkv"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Black Sails - S01E06",
+     "link": "https://dl.dropbox.com/s/wecnl7u1zvp2esy/%40Serieslatino%20-%20BS%201x06%20720p.mkv"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Black Sails - S01E07",
+     "link": "https://dl.dropbox.com/s/ap8nv5ihsj7brtc/%40Serieslatino%20-%20BS%201x07%20720p.mkv"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Black Sails - S01E08",
+     "link": "https://dl.dropbox.com/s/j7s6hhdyset62hd/%40Serieslatino%20-%20BS%201x08%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Black Sails - S02E01",
+     "link": "https://dl.dropbox.com/s/ohbln5kmkkfcxi1/%40Serieslatino%20-%20BS%202x01%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Black Sails - S02E02",
+     "link": "https://dl.dropbox.com/s/cf1hn39vqt3rc4n/%40Serieslatino%20-%20BS%202x02%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Black Sails - S02E03",
+     "link": "https://dl.dropbox.com/s/pvsj7wxsrm2i7k7/%40Serieslatino%20-%20BS%202x03%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Black Sails - S02E04",
+     "link": "https://dl.dropbox.com/s/6ud7w6go2mc2xoh/%40Serieslatino%20-%20BS%202x04%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Black Sails - S02E05",
+     "link": "https://dl.dropbox.com/s/3i4gtatz45vm170/%40Serieslatino%20-%20BS%202x05%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "Black Sails - S02E06",
+     "link": "https://dl.dropbox.com/s/syb4f4hs2v4uwzp/%40Serieslatino%20-%20BS%202x06%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "Black Sails - S02E07",
+     "link": "https://dl.dropbox.com/s/qlaskidnux94ytr/%40Serieslatino%20-%20BS%202x07%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "Black Sails - S02E08",
+     "link": "https://dl.dropbox.com/s/dxwbrkbsh4kci17/%40Serieslatino%20-%20BS%202x08%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "Black Sails - S02E09",
+     "link": "https://dl.dropbox.com/s/xarpkvxq2559clq/%40Serieslatino%20-%20BS%202x09%20720p.mkv"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "Black Sails - S02E10",
+     "link": "https://dl.dropbox.com/s/8qfh2oy77135ovk/%40Serieslatino%20-%20BS%202x10%20720p.mkv"
+    }
+   ],
+   "fondo": "https://artworks.thetvdb.com/banners/fanart/original/262407-10_t.jpg"
+  },
+  {
+   "nombre": "El Narrador de Cuentos",
+   "anio": "",
+   "genero": "",
+   "poster": "https://archive.org/download/narrador-poster/narrador%20poster.png",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "El Narrador de Cuentos - S01E01 - Hans el erizo",
+     "link": "https://archive.org/download/paloma-1/paloma/paloma%201.avi"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "El Narrador de Cuentos - S01E02 - Un gigante sin corazon",
+     "link": "https://archive.org/download/paloma-1/paloma/paloma%202.avi"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "El Narrador de Cuentos - S01E03 - Los tres cuervos",
+     "link": "https://archive.org/download/paloma-1/paloma/paloma%203.avi"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "El Narrador de Cuentos - S01E04 - La verdadera novia",
+     "link": "https://archive.org/download/paloma-1/paloma/paloma%204.avi"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "El Narrador de Cuentos - S01E05 - El soldado y la muerte",
+     "link": "https://archive.org/download/paloma-1/paloma/paloma%205.avi"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "El Narrador de Cuentos - S01E06 - Juan sin miedo",
+     "link": "https://archive.org/download/cuculi-07/CUCULI/CUCULI%2006.avi"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "El Narrador de Cuentos - S01E07 - Cuando me falto un cuento",
+     "link": "https://archive.org/download/cuculi-07/CUCULI/CUCULI%20%2007.avi"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "El Narrador de Cuentos - S01E08 - El niño afortunado",
+     "link": "https://archive.org/download/cuculi-07/CUCULI/CUCULI%2008.avi"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "El Narrador de Cuentos - S01E09 - La harapienta",
+     "link": "https://archive.org/download/cuculi-07/CUCULI/CUCULI%2009.avi"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "El Narrador de Cuentos - S01E10 - 01 Teseo y el minotauro",
+     "link": "https://archive.org/download/gorrion-3/carrito/gorrion%201.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "El Narrador de Cuentos - S01E11 - 02 Perseo y la gorgona",
+     "link": "https://archive.org/download/gorrion-3/carrito/gorrion%202.mp4"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "El Narrador de Cuentos - S01E12 - 03 Orfeo y Euridice",
+     "link": "https://archive.org/download/gorrion-3/carrito/gorrion%203.mp4"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "El Narrador de Cuentos - S01E13 - 04 Dedalo e Icaro",
+     "link": "https://archive.org/download/gorrion-3/carrito/gorrion%204.mp4"
+    }
+   ],
+   "fondo": "https://archive.org/download/narrador-poster/narrador%20poster.png"
+  },
+  {
+   "nombre": "Okupas",
+   "anio": "",
+   "genero": "",
+   "poster": "https://archive.org/download/okupas_202004/okupas.jpg",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Okupas - S01E01 - Los cinco mandamientos",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/01.mkv"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Okupas - S01E02 - Bienvenidos al tren",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/02.mkv"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Okupas - S01E03 - El ojo blindado",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/03.avi"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Okupas - S01E04 - El beso de judas",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/04.avi"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Okupas - S01E05 - El Mascapito",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/05.avi"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Okupas - S01E06 - Los mantenidos",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/06.avi"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Okupas - S01E07 - Paranoia",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/07.mp4"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Okupas - S01E08 - El pollo de Troya",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/08.avi"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Okupas - S01E09 - El guardián",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/09.avi"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Okupas - S01E10 - Miguel",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/10.mp4"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Okupas - S01E11 - Adios y buena suerte",
+     "link": "https://archive.org/download/03elojoblindado/Tuesday/11.avi"
+    }
+   ],
+   "fondo": "https://archive.org/download/okupas_202004/okupas.jpg"
   }
  ],
  "canales": [
