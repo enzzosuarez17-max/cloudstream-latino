@@ -9,7 +9,7 @@ El repo privado `enzzosuarez17-max/cloudstream-latino` tiene las listas M3U y lo
 | Servidor | `http://stalkertvlatinopanel.com:8080` |
 | Línea | usuario `visual04` / contraseña `visual04` |
 | **Películas** | **11.070** (59 categorías) |
-| **Series** | **2.803 series con 111.363 episodios** |
+| **Series** | **2.804 series con 111.575 episodios** |
 | **Canales en vivo** (aparte) | **1.137** |
 
 Patrón de links verificados:
@@ -21,7 +21,7 @@ En vivo:   http://stalkertvlatinopanel.com:8080/live/visual04/visual04/<stream_i
 
 Archivos en el repo:
 - `listas/PELIS-LATINO.m3u`: 11.070 películas con `tvg-logo` (portada).
-- `listas/SERIES-LATINO.m3u`: 111.363 episodios de 2.803 series, con nombres completos y `tvg-logo` de la serie.
+- `listas/SERIES-LATINO.m3u`: 111.575 episodios de 2.804 series, con nombres completos y `tvg-logo` de la serie. Incluye **Casados con hijos (2005) (Argentina)** completa (212 episodios de Telefe, enlaces a archive.org 480p), agregada el 15-dic-2026 además de las versiones (1987) (EE.UU.) y (2004) (Colombia).
 - `catalogos/stalker-latino.json`: películas, series con episodios y canales; cada película/serie incluye `poster` y `fondo` (backdrop de TMDB; si la fuente no tenía backdrop se usa el póster).
 
 Audio verificado en muestra (ffprobe):
