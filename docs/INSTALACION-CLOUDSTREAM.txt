@@ -26,7 +26,7 @@ plugin M3UPlaylistPlayerProvider acepta headers en el campo "M3U8 URL" con:
 
    URL|Authorization=Bearer <TU_TOKEN>
 
-Los 4 enlaces ya armados con tu token (SOLO peliculas y series) estan en:
+Los 5 enlaces ya armados con tu token (SOLO peliculas y series) estan en:
    C:\Users\Usuario\Downloads\ENLACES-PRIVADOS-CLOUDSTREAM.txt
 
 Pasos:
@@ -34,13 +34,25 @@ Pasos:
    2. Abrir los ajustes del plugin (Playlist Name / M3U8 URL / Add Playlist)
    3. Playlist Name:  Pelis Latino     | M3U8 URL: enlace de PELIS-LATINO.m3u + |Authorization=Bearer <token>
       Playlist Name:  Series Latino    | M3U8 URL: enlace de SERIES-LATINO.m3u + |Authorization=Bearer <token>
+      Playlist Name:  Netflix Latino   | M3U8 URL: enlace de NETFLIX-LATINO.m3u + |Authorization=Bearer <token>
       Playlist Name:  MP4 Zedflix      | M3U8 URL: enlace de MP4-PUBLICOS-ZEDFLIX.m3u + |Authorization=Bearer <token>
       Playlist Name:  MP4 HogarTV      | M3U8 URL: enlace de MP4-PUBLICOS-HOGARTV.m3u + |Authorization=Bearer <token>
    4. Despues de cada uno: Add Playlist
    5. Al final: Save & Restart App
+   6. Si ya tenias las listas viejas cargadas: toca el boton de recargar proveedor
+      (flecha circular arriba a la derecha) o Save & Restart App. Los enlaces no
+      cambiaron; ahora cada entrada trae su portada (tvg-logo).
 
 NO cargues las listas de canales de TV: quedaron aparte en la carpeta extras-tv/
 del repo y no hacen falta para peliculas y series.
+
+CALIDAD DE VIDEO (importante):
+   Cada pelicula/episodio apunta al unico archivo que entrega la fuente. El panel
+   no tiene variantes 480p/720p/1080p/4K por titulo; en una muestra los archivos
+   son 720p o 1080p (1920x800~1080, H.264, ~1-11 Mbps) y no hay 4K. La lista M3U
+   no recodifica ni cambia la calidad: CloudStream reproduce el archivo original.
+   Las portadas si estan en el 100% de las entradas; los fondos (backdrop) estan
+   guardados en los catalogos JSON de catalogos/.
 
 NO compartas esos enlaces: contienen tu token de GitHub.
 Las listas M3U normales (sin token) dan 404 porque el repo es privado.
@@ -48,11 +60,12 @@ Las listas M3U normales (sin token) dan 404 porque el repo es privado.
 --------------------------------------------------------------------------------
  3) QUE HAY EN EL REPO (PELICULAS Y SERIES)
 --------------------------------------------------------------------------------
-   listas/PELIS-LATINO.m3u           11.070 peliculas (59 categorias)
-   listas/SERIES-LATINO.m3u          111.363 episodios de 2.803 series (nombres completos)
-   listas/MP4-PUBLICOS-ZEDFLIX.m3u   1.224 peliculas MP4 publicas (sin cuenta)
-   listas/MP4-PUBLICOS-HOGARTV.m3u   160 peliculas MP4 publicas (sin cuenta)
-   catalogos/stalker-latino.json     catalogo completo con links directos
+   listas/PELIS-LATINO.m3u           11.070 peliculas (59 categorias, con portada)
+   listas/SERIES-LATINO.m3u          111.363 episodios / 2.803 series (portada + grupo por temporada)
+   listas/NETFLIX-LATINO.m3u         882 pelis + 618 series / 12.043 episodios Netflix (por temporada)
+   listas/MP4-PUBLICOS-ZEDFLIX.m3u   1.224 peliculas MP4 publicas (con portada)
+   listas/MP4-PUBLICOS-HOGARTV.m3u   160 peliculas MP4 publicas (con portada)
+   catalogos/stalker-latino.json     catalogo completo con links, poster y fondo
    catalogos/zedflix.json            catalogo API Zedflix (parcial en pelis; series completas)
    catalogos/hogartv.json            catalogo API HogarTV (parcial en pelis; series completas)
    catalogos/fuentes.json            indice de fuentes
@@ -64,5 +77,22 @@ de arriba con M3UPlaylistPlayerProvider.
 
 Las listas grandes tardan unos segundos en cargar (Series ~111 mil episodios).
 Usa la lupa dentro del proveedor para buscar una pelicula o serie.
+
+--------------------------------------------------------------------------------
+  5) OPCIONAL: NETFLIX / OTT (repos publicos aparte, sin tu token)
+--------------------------------------------------------------------------------
+   Repo AllForU (trae AllOtt: Netflix, Disney+, Prime Video, Hotstar):
+      https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/repo.json
+      Shortcode (si tu version lo acepta): all4u
+      Proveedor a instalar: AllOtt
+      Plugin directo v12:
+      https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/AllOtt-v12.cs3
+
+   Repo Cloudy-Latino (espanol latino; CloudyHub por servicio, pide TMDB API key):
+      https://github.com/Menorah/Cloudy-Latino/releases/download/cloudstream/repo.json
+
+   Calidad en AllOtt: elegi 720p o 1080p. No conviene forzar 4K si tu internet
+   no alcanza. No hay garantia de tener "TODAS" las de Netflix porque el
+   catalogo de Netflix cambia y mucho es DRM; AllOtt es una alternativa publica.
 
 ===============================================================================
