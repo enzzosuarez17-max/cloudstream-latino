@@ -9,7 +9,7 @@ El repo privado `enzzosuarez17-max/cloudstream-latino` tiene las listas M3U y lo
 | Servidor | `http://stalkertvlatinopanel.com:8080` |
 | Línea | usuario `visual04` / contraseña `visual04` |
 | **Películas** | **11.070** (59 categorías) |
-| **Series** | **2.805 series con 111.611 episodios** |
+| **Series** | **2.829 series con 112.176 episodios** |
 | **Canales en vivo** (aparte) | **1.137** |
 
 Patrón de links verificados:
@@ -21,7 +21,7 @@ En vivo:   http://stalkertvlatinopanel.com:8080/live/visual04/visual04/<stream_i
 
 Archivos en el repo:
 - `listas/PELIS-LATINO.m3u`: 11.070 películas con `tvg-logo` (portada).
-- `listas/SERIES-LATINO.m3u`: 111.611 episodios de 2.805 series, con nombres completos y `tvg-logo` de la serie. Incluye **Casados con hijos (2005) (Argentina)** completa (212 episodios de Telefe, enlaces a archive.org 480p), agregada el 15-dic-2026 además de las versiones (1987) (EE.UU.) y (2004) (Colombia). Además incluye **Peaky Blinders (2013)** completa en español latino (36 episodios, 6 temporadas; enlaces MP4 a Dropbox, h264 verificado con ffprobe: T1 1280x692, T2 1280x692, T3 1280x692, T4 1280x688, T5 1280x720, T6 1920x960, con pista de audio en español).
+- `listas/SERIES-LATINO.m3u`: 112.176 episodios de 2.829 series, con nombres completos y `tvg-logo` de la serie. Incluye **Casados con hijos (2005) (Argentina)** completa (212 episodios de Telefe, enlaces a archive.org 480p), agregada el 15-dic-2026 además de las versiones (1987) (EE.UU.) y (2004) (Colombia). Además incluye **Peaky Blinders (2013)** completa en español latino (36 episodios, 6 temporadas; enlaces MP4 a Dropbox, h264 verificado con ffprobe: T1 1280x692, T2 1280x692, T3 1280x692, T4 1280x688, T5 1280x720, T6 1920x960, con pista de audio en español). El 15-dic-2026 se sumaron 24 series verificadas del índice Matnos no duplicadas (566 episodios: Daria, El camino de la noche, Estación 11, Haunted, Landscapers, Lugares muertos, Narcos: Colombia, No grites, Tales of the Empire, Trailer Park Boys, Ciencia Traviesa, Cumbia Ninja, Dinosaurios, Física o Química, Jiban, La Casa de las Flores, El Rey de la colina, Robocop: Prime Directives, Rubí, Wayward Pines, Mujeres Asesinas, Black Sails, El Narrador de Cuentos y Okupas), con link vivo y audio en español verificado por muestra (ffprobe) o por ser producción/doblaje en español.
 - `catalogos/stalker-latino.json`: películas, series con episodios y canales; cada película/serie incluye `poster` y `fondo` (backdrop de TMDB; si la fuente no tenía backdrop se usa el póster).
 
 Audio verificado en muestra (ffprobe):
