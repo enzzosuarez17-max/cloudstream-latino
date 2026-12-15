@@ -1,0 +1,239 @@
+#EXTM3U
+# Playlist TV Argentina - deportes + señal abierta
+# Generada con enlaces verificados el 14-dic-2026 (noche)
+
+# ===DEPORTES - LIGA (por aca pasan los partidos)===
+#EXTINF:-1 tvg-name="TNT Sports Premium ArgentinaHD (1080p)" group-title="DEPORTES",TNT Sports Premium ArgentinaHD (1080p)
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-name="ESPN (Alt)" group-title="DEPORTES",ESPN (Alt)
+http://187.245.231.226:8000/play/a0tj/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 2" group-title="DEPORTES",ESPN 2
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/88.m3u8
+#EXTINF:-1 tvg-name="ESPN 2 (Alt)" group-title="DEPORTES",ESPN 2 (Alt)
+http://187.245.231.226:8000/play/a0tk/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 3 *" group-title="DEPORTES",ESPN 3 *
+http://187.245.231.226:8000/play/a0tf/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 4" group-title="DEPORTES",ESPN 4
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/91.m3u8
+#EXTINF:-1 tvg-name="ESPN 5" group-title="DEPORTES",ESPN 5
+http://187.245.231.226:8000/play/a0um/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 6" group-title="DEPORTES",ESPN 6
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/25.m3u8
+#EXTINF:-1 tvg-name="ESPN 7" group-title="DEPORTES",ESPN 7
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/26.m3u8
+#EXTINF:-1 tvg-name="ESPN Premium" group-title="DEPORTES",ESPN Premium
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+#EXTINF:-1 tvg-name="Fox Sports 3 *" group-title="DEPORTES",Fox Sports 3 *
+http://187.245.231.226:8000/play/a0lr/index.m3u8
+#EXTINF:-1 tvg-name="TyC Sports (1080p)" group-title="DEPORTES",TyC Sports (1080p)
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+
+# ===DEPORTES - OTROS===
+#EXTINF:-1 tvg-name="ESPN" group-title="DEPORTES",ESPN
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
+#EXTINF:-1 tvg-name="Golf Channel *" group-title="DEPORTES",Golf Channel *
+http://187.245.231.226:8000/play/a0mk/index.m3u8
+
+# ===TV ARGENTINA ABIERTA===
+#EXTINF:-1 tvg-name="A24" group-title="TV ARGENTINA ABIERTA",A24
+https://pbs.github.io/test-streams/pbs/test-pattern/pbs-bars-AVC-720p.m3u8
+#EXTINF:-1 tvg-name="TN" group-title="TV ARGENTINA ABIERTA",TN
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
+#EXTINF:-1 tvg-name="Telemax (Argentina) (1080p)" group-title="TV ARGENTINA ABIERTA",Telemax (Argentina) (1080p)
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+#EXTINF:-1 tvg-name="Canal 26 (Argentina) (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 26 (Argentina) (1080p)
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 tvg-name="El Trece (1080p)" group-title="TV ARGENTINA ABIERTA",El Trece (1080p)
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1 tvg-name="como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36" group-title="01 - Nacionales",America TV (720p)" group-title="TV ARGENTINA ABIERTA",como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36" group-title="01 - Nacionales",America TV (720p)
+https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+#EXTINF:-1 tvg-name="NET TV (1080p)" group-title="TV ARGENTINA ABIERTA",NET TV (1080p)
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="FIFA+ Hispanic America (720p)" group-title="TV ARGENTINA ABIERTA",FIFA+ Hispanic America (720p)
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+#EXTINF:-1 tvg-name="CGTN Español" group-title="TV ARGENTINA ABIERTA",CGTN Español
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:-1 tvg-name="USA Network Latin America (1080p)" group-title="TV ARGENTINA ABIERTA",USA Network Latin America (1080p)
+http://138.121.15.230:9002/USA/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel Latin America South" group-title="TV ARGENTINA ABIERTA",Star Channel Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
+#EXTINF:-1 tvg-name="TCM Latin America South (1080p)" group-title="TV ARGENTINA ABIERTA",TCM Latin America South (1080p)
+http://45.171.64.30:6060/play/a014/index.m3u8
+#EXTINF:-1 tvg-name="Studio Universal Latin America South" group-title="TV ARGENTINA ABIERTA",Studio Universal Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
+#EXTINF:-1 tvg-name="AXN Latin America South" group-title="TV ARGENTINA ABIERTA",AXN Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery Latin America South" group-title="TV ARGENTINA ABIERTA",Investigation Discovery Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
+#EXTINF:-1 tvg-name="A&E Latin America" group-title="TV ARGENTINA ABIERTA",A&E Latin America
+http://138.121.15.230:9002/A&E/index.m3u8
+#EXTINF:-1 tvg-name="Comedy Central Latin America (1080p)" group-title="TV ARGENTINA ABIERTA",Comedy Central Latin America (1080p)
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+#EXTINF:-1 tvg-name="Lifetime Latin America (1080p)" group-title="TV ARGENTINA ABIERTA",Lifetime Latin America (1080p)
+http://138.121.15.230:9002/LIFETIME/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel Latin America South" group-title="TV ARGENTINA ABIERTA",Discovery Channel Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+#EXTINF:-1 tvg-name="History Latin America South" group-title="TV ARGENTINA ABIERTA",History Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+#EXTINF:-1 tvg-name="Discovery Home & Health Latin America South" group-title="TV ARGENTINA ABIERTA",Discovery Home & Health Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:-1 tvg-name="AMC Series Latin America (1080p)" group-title="TV ARGENTINA ABIERTA",AMC Series Latin America (1080p)
+http://45.171.64.30:6060/play/a005/index.m3u8
+#EXTINF:-1 tvg-name="TV Publica Marcos Paz (720p)" group-title="TV ARGENTINA ABIERTA",TV Publica Marcos Paz (720p)
+https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
+#EXTINF:-1 tvg-name="RTN (Argentina) (720p) [Not 24/7]" group-title="TV ARGENTINA ABIERTA",RTN (Argentina) (720p) [Not 24/7]
+https://media.neuquen.gov.ar/rtn/television/media.m3u8
+#EXTINF:-1 tvg-name="TV Publica Fueguina (1080p)" group-title="TV ARGENTINA ABIERTA",TV Publica Fueguina (1080p)
+https://nd106.republicaservers.com/hls/c8094/index.m3u8
+
+# ===CANALES INFANTILES/ENTRETENIMIENTO===
+#EXTINF:-1 tvg-name="Discovery Turbo" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Discovery Turbo
+http://38.134.250.110:8000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Cartoonito *
+http://187.245.231.226:8000/play/a0lg/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Discovery Kids
+http://181.224.200.5:2277/play/a00o/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Disney Channel *
+http://187.245.231.226:8000/play/a0u2/index.m3u8
+#EXTINF:-1 tvg-name="Disney Jr. *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Disney Jr. *
+http://187.245.231.226:8000/play/a0lh/index.m3u8
+#EXTINF:-1 tvg-name="Nick Jr." group-title="CANALES INFANTILES/ENTRETENIMIENTO",Nick Jr.
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 tvg-name="Space" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Space
+http://45.171.64.30:6060/play/a04n/index.m3u8
+#EXTINF:-1 tvg-name="Sony Movies" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Sony Movies
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
+#EXTINF:-1 tvg-name="Warner Channel South" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Warner Channel South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
+#EXTINF:-1 tvg-name="Warner Panregional" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Warner Panregional
+https://cdnbarinas.tvzamora.com/warner/index.m3u8
+#EXTINF:-1 tvg-name="Sony Channel (Argentina) (1080p)" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Sony Channel (Argentina) (1080p)
+http://138.121.15.230:9002/SONY/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Cinemax
+https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery ID Panregional" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Discovery ID Panregional
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 tvg-name="FX *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",FX *
+http://187.245.231.226:8000/play/a0n4/index.m3u8
+#EXTINF:-1 tvg-name="E! Entertainment *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",E! Entertainment *
+http://187.245.231.226:8000/play/a0nz/index.m3u8
+#EXTINF:-1 tvg-name="TNT *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",TNT *
+http://187.245.231.226:8000/play/a0lv/index.m3u8
+#EXTINF:-1 tvg-name="TNT Series *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",TNT Series *
+http://187.245.231.226:8000/play/a0ln/index.m3u8
+#EXTINF:-1 tvg-name="TNT Novelas *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",TNT Novelas *
+http://187.245.231.226:8000/play/a0rv/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Panregional" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Discovery Panregional
+http://45.171.64.30:6060/play/a032/index.m3u8
+#EXTINF:-1 tvg-name="TLC *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",TLC *
+http://187.245.231.226:8000/play/a0o5/index.m3u8
+#EXTINF:-1 tvg-name="History 2" group-title="CANALES INFANTILES/ENTRETENIMIENTO",History 2
+http://138.121.15.230:9002/HISTORY-2/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Home & Health Panregional" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Discovery Home & Health Panregional
+https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
+#EXTINF:-1 tvg-name="El Gourmet South (1080p)" group-title="CANALES INFANTILES/ENTRETENIMIENTO",El Gourmet South (1080p)
+https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
+#EXTINF:-1 tvg-name="Metro TV (Argentina) (720p)" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Metro TV (Argentina) (720p)
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+#EXTINF:-1 tvg-name="Discovery Science" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Discovery Science
+https://cdnbarinas.tvzamora.com/dscience/index.m3u8
+#EXTINF:-1 tvg-name="Star TVE" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Star TVE
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
+#EXTINF:-1 tvg-name="HTV" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HTV
+http://45.171.64.30:6060/play/a012/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",Cinemax HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",Cinemax HD
+https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO HD
+https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
+#EXTINF:-1 tvg-name="como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="06 - Cine y series",HBO" group-title="CANALES INFANTILES/ENTRETENIMIENTO",como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="06 - Cine y series",HBO
+https://streaming.onnethn.com/HBO/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO Family" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HBO Family
+http://45.171.64.30:6060/play/a00k/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Family HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Family HD
+https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
+#EXTINF:-1 tvg-name="HBO 2" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HBO 2
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Pop" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Pop
+https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
+#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Xtreme" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Xtreme
+https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+#EXTINF:-1 tvg-name="Universal Premiere *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Universal Premiere *
+http://187.245.231.226:8000/play/a0oq/index.m3u8
+#EXTINF:-1 tvg-name="Universal Cinema *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Universal Cinema *
+http://187.245.231.226:8000/play/a0q5/index.m3u8
+#EXTINF:-1 tvg-name="Universal Comedy *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Universal Comedy *
+http://187.245.231.226:8000/play/a0ou/index.m3u8
+#EXTINF:-1 tvg-name="Universal Crime *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Universal Crime *
+http://187.245.231.226:8000/play/a0ot/index.m3u8
+#EXTINF:-1 tvg-name="Universal Reality *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Universal Reality *
+http://187.245.231.226:8000/play/a0os/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Theater" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Discovery Theater
+http://181.224.200.5:2277/play/a0bj/index.m3u8
+#EXTINF:-1 tvg-name="Discovery World" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Discovery World
+http://168.196.127.137:6001/play/a097/index.m3u8
+#EXTINF:-1 tvg-name="Star TVE HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Star TVE HD
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+#EXTINF:-1 tvg-name="Xtrema Cartoons" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Xtrema Cartoons
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:-1 tvg-name="Ciudad TV Resistencia (720p)" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Ciudad TV Resistencia (720p)
+https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
+
+# === FUENTE TVF90 (token fresco, regenerar si caduca) ===
+#EXTINF:-1 tvg-name="ESPN 4" group-title="Deportes TVF90",ESPN 4
+https://8.ftlly.com:443/espn4/mono.m3u8?token=c0f4696fa78bbbf4e528a354162009394a2e59e5-2c-1797302025-1797284025
+#EXTINF:-1 tvg-name="ESPN 5" group-title="Deportes TVF90",ESPN 5
+https://1.ftlly.com:443/espn5/mono.m3u8?token=198deabad43ecba771af469e3c86e7f96002be88-3a-1797302025-1797284025
+#EXTINF:-1 tvg-name="ESPN 6" group-title="Deportes TVF90",ESPN 6
+https://4.ftlly.com:443/espn6/mono.m3u8?token=54c0ebe7d756840ac2fcc05b179b23ec5b5b9a96-b3-1797302025-1797284025
+#EXTINF:-1 tvg-name="ESPN 7" group-title="Deportes TVF90",ESPN 7
+https://10.ftlly.com:443/espn7/mono.m3u8?token=022b5b76a064b6563b9976231d7b2829e133a0ab-9d-1797302025-1797284025
+#EXTINF:-1 tvg-name="ESPN Premium" group-title="Deportes TVF90",ESPN Premium
+https://2.ftlly.com:443/espnpremium/mono.m3u8?token=da30f2617cff41e3dc0b5dbb94e53938c45a81c5-cf-1797302025-1797284025
+#EXTINF:-1 tvg-name="ESPN Deportes" group-title="Deportes TVF90",ESPN Deportes
+https://12.ftlly.com:443/espndeportes/mono.m3u8?token=97d29e93133732464ec193565f93e824d3058fd4-2b-1797302026-1797284026
+#EXTINF:-1 tvg-name="Fox Sports" group-title="Deportes TVF90",Fox Sports
+https://11.ftlly.com:443/foxsports/mono.m3u8?token=05662ac47f99379c5e3ebd5c139b0955a0b09f31-c1-1797302026-1797284026
+#EXTINF:-1 tvg-name="Fox Sports 2" group-title="Deportes TVF90",Fox Sports 2
+https://5.ftlly.com:443/foxsports2/mono.m3u8?token=b030ff8b2233a426a4c9a501e046e27e4fed9940-ab-1797302027-1797284027
+#EXTINF:-1 tvg-name="Fox Sports 3" group-title="Deportes TVF90",Fox Sports 3
+https://7.ftlly.com:443/foxsports3/mono.m3u8?token=5eeb3761a8d46cc4f5301e001347708761f608b8-3e-1797302027-1797284027
+#EXTINF:-1 tvg-name="Fox Sports Premium" group-title="Deportes TVF90",Fox Sports Premium
+https://10.ftlly.com:443/foxsportspremium/mono.m3u8?token=1d67ed2a6b79e7b7411c72996d163e25d9c67d05-8f-1797302027-1797284027
+#EXTINF:-1 tvg-name="DSports" group-title="Deportes TVF90",DSports
+https://9.ftlly.com:443/dsports/mono.m3u8?token=975a9a8d61358108e67eef5d9e2827628416a5fb-46-1797302027-1797284027
+#EXTINF:-1 tvg-name="DSports 2" group-title="Deportes TVF90",DSports 2
+https://6.ftlly.com:443/dsports2/mono.m3u8?token=9d7c1f122809b7a67985ae28c05c396fdefab5d4-9b-1797302027-1797284027
+#EXTINF:-1 tvg-name="DSports Plus" group-title="Deportes TVF90",DSports Plus
+https://1.ftlly.com:443/dsportsplus/mono.m3u8?token=9d145451682e4df34e6ea492162e23f7bacb19d2-97-1797302028-1797284028
+#EXTINF:-1 tvg-name="Telemundo AR" group-title="Deportes TVF90",Telemundo AR
+https://2.ftlly.com:443/telemundo/mono.m3u8?token=cf85fe92b04a8219844e40c89dd8e3dd663e4633-34-1797302028-1797284028
+#EXTINF:-1 tvg-name="TUDN" group-title="Deportes TVF90",TUDN
+https://11.ftlly.com:443/tudn/mono.m3u8?token=543566c8db6dc27eb3ee979c27e1ba0994817679-6d-1797302028-1797284028
+#EXTINF:-1 tvg-name="Telefe" group-title="Deportes TVF90",Telefe
+https://8.ftlly.com:443/telefe/mono.m3u8?token=e93203435c6c7d3986af07d86676f7d8b3c3611b-d4-1797302028-1797284028
+#EXTINF:-1 tvg-name="America TV" group-title="Deportes TVF90",America TV
+https://7.ftlly.com:443/americatv/mono.m3u8?token=67ca9ae45d18c0537e4710724467749ae6a31964-c-1797302028-1797284028
+#EXTINF:-1 tvg-name="LaLiga Hypermotion" group-title="Deportes TVF90",LaLiga Hypermotion
+https://1.ftlly.com:443/hypermotion1/mono.m3u8?token=43d63b12da4ef27389e3aa9188888e7c2953c465-fe-1797302028-1797284028
+
+# === LPF PLAY (servicio pago AFA, FairPlay DRM: no reproducible) ===
+#EXTINF:-1 tvg-name="LPF Play 1" group-title="LPF Play (no reproducible)",LPF Play canal 1
+https://emitiendoenvivo.com/lpf/1.m3u8
+#EXTINF:-1 tvg-name="LPF Play 2" group-title="LPF Play (no reproducible)",LPF Play canal 2
+https://emitiendoenvivo.com/lpf/2.m3u8
+#EXTINF:-1 tvg-name="LPF Play 3" group-title="LPF Play (no reproducible)",LPF Play canal 3
+https://emitiendoenvivo.com/lpf/3.m3u8
+#EXTINF:-1 tvg-name="LPF Play 4" group-title="LPF Play (no reproducible)",LPF Play canal 4
+https://emitiendoenvivo.com/lpf/4.m3u8
+#EXTINF:-1 tvg-name="LPF Play 5" group-title="LPF Play (no reproducible)",LPF Play canal 5
+https://emitiendoenvivo.com/lpf/5.m3u8
+#EXTINF:-1 tvg-name="LPF Play 6" group-title="LPF Play (no reproducible)",LPF Play canal 6
+https://emitiendoenvivo.com/lpf/6.m3u8
+#EXTINF:-1 tvg-name="LPF Play 7" group-title="LPF Play (no reproducible)",LPF Play canal 7
+https://emitiendoenvivo.com/lpf/7.m3u8
+#EXTINF:-1 tvg-name="LPF Play 8" group-title="LPF Play (no reproducible)",LPF Play canal 8
+https://emitiendoenvivo.com/lpf/8.m3u8
+#EXTINF:-1 tvg-name="LPF Play 9" group-title="LPF Play (no reproducible)",LPF Play canal 9
+https://emitiendoenvivo.com/lpf/9.m3u8
+#EXTINF:-1 tvg-name="LPF Play 10" group-title="LPF Play (no reproducible)",LPF Play canal 10
+https://emitiendoenvivo.com/lpf/10.m3u8

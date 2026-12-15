@@ -1,0 +1,71 @@
+================================================================================
+ CLOUDSTREAM - INSTALACION RAPIDA (15-dic-2026)
+================================================================================
+
+El repo privado con todo listo es:
+   https://github.com/enzzosuarez17-max/cloudstream-latino
+
+--------------------------------------------------------------------------------
+ 1) REPOSITORIOS DE PLUGINS (Ajustes -> Extensiones -> Repositorios -> +)
+--------------------------------------------------------------------------------
+   https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/repo.json
+        (543 plugins: incluye M3UPlaylistPlayerProvider)
+   https://github.com/Menorah/Cloudy-Latino/releases/download/cloudstream/repo.json
+        (22 plugins en español latino: CinecalidadAM, Pelis182, PoseidonHD2, ...)
+   https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/repo.json
+        (94 plugins)
+
+OJO: en "Agregar repositorio" se pega la URL completa, NO el nombre del plugin.
+Los plugins aparecen en la pestaña de Extensiones/Proveedores y ahi se instalan.
+
+--------------------------------------------------------------------------------
+ 2) PLUGIN PARA LAS LISTAS: M3UPlaylistPlayerProvider
+--------------------------------------------------------------------------------
+El repo cloudstream-latino es PRIVADO. Para que CloudStream pueda leerlo, el
+plugin M3UPlaylistPlayerProvider acepta headers en el campo "M3U8 URL" con:
+
+   URL|Authorization=Bearer <TU_TOKEN>
+
+Ejemplo completo (con tu token) en el archivo local:
+   C:\Users\Usuario\Downloads\ENLACES-PRIVADOS-CLOUDSTREAM.txt
+
+Pasos:
+   1. Ajustes -> Extensiones -> instalar M3UPlaylistPlayerProvider
+   2. Abrir los ajustes del plugin (Playlist Name / M3U8 URL / Add Playlist)
+   3. Playlist Name:  Pelis Latino     | M3U8 URL: enlace de PELIS-LATINO.m3u + |Authorization=Bearer <token>
+      Playlist Name:  Series Latino    | M3U8 URL: enlace de SERIES-LATINO.m3u + |Authorization=Bearer <token>
+      Playlist Name:  Canales Latino   | M3U8 URL: enlace de CANALES-LATINO.m3u + |Authorization=Bearer <token>
+      Playlist Name:  MP4 Zedflix      | M3U8 URL: enlace de MP4-PUBLICOS-ZEDFLIX.m3u + |Authorization=Bearer <token>
+      Playlist Name:  TV Argentina     | M3U8 URL: enlace de TV-ARGENTINA-LPFPLAY.m3u + |Authorization=Bearer <token>
+   4. Despues de cada uno: Add Playlist
+   5. Al final: Save & Restart App
+
+NO compartas esos enlaces: contienen tu token de GitHub.
+Las listas M3U normales (sin token) dan 404 porque el repo es privado.
+
+--------------------------------------------------------------------------------
+ 3) QUE HAY EN EL REPO
+--------------------------------------------------------------------------------
+   listas/PELIS-LATINO.m3u           11.070 peliculas (59 categorias)
+   listas/SERIES-LATINO.m3u          111.363 episodios de 2.803 series
+   listas/CANALES-LATINO.m3u         1.137 canales en vivo
+   listas/MP4-PUBLICOS-ZEDFLIX.m3u   1.224 peliculas MP4 publicas (sin cuenta)
+   listas/MP4-PUBLICOS-HOGARTV.m3u   160 peliculas MP4 publicas (sin cuenta)
+   listas/TV-ARGENTINA-LPFPLAY.m3u   TV argentina + deportes (token tvf90 ~4 h)
+   catalogos/stalker-latino.json     catalogo completo con links directos
+   catalogos/zedflix.json            catalogo API Zedflix
+   catalogos/hogartv.json            catalogo API HogarTV
+   catalogos/fuentes.json            indice de fuentes
+
+Nota: XtreamIPTVProvider (del repo admknight) es solo para canales en vivo; NO da
+las peliculas ni las series del panel Xtream. Para el catalogo VOD usa las M3U
+de arriba con M3UPlaylistPlayerProvider.
+
+--------------------------------------------------------------------------------
+ 4) LISTAS DE TV PUBLICAS (por si queres sumar mas canales)
+--------------------------------------------------------------------------------
+   https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/main/argentina.m3u
+   https://iptv-org.github.io/iptv/countries/ar.m3u
+   https://iptv-org.github.io/iptv/index.m3u
+
+===============================================================================

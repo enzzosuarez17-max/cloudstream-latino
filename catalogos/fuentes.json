@@ -1,0 +1,90 @@
+{
+ "fuentes": [
+  {
+   "nombre": "Stalker Latino (panel Xtream)",
+   "archivo": "stalker-latino.json",
+   "servidor": "http://stalkertvlatinopanel.com:8080",
+   "usuario": "visual04",
+   "password": "visual04",
+   "contenido": "11.070 peliculas + 2.803 series (111.363 episodios) + 1.137 canales en vivo",
+   "idioma": "español latino",
+   "tipo": "xtream"
+  },
+  {
+   "nombre": "Zedflix (API)",
+   "archivo": "zedflix.json",
+   "api": "https://zedflix.visualnetsimon.com/api",
+   "login": {
+    "cedula": "0951234567",
+    "pin": "2468"
+   },
+   "contenido": "11.625 peliculas + 2.858 series",
+   "idioma": "español latino",
+   "tipo": "api-rest"
+  },
+  {
+   "nombre": "HogarTV (API)",
+   "archivo": "hogartv.json",
+   "api": "https://simon.tiendahogartv.com/api",
+   "login": {
+    "email": "trial_5a6aea24@hogartv.trial",
+    "password": "Clave1234"
+   },
+   "contenido": "11.537 peliculas + 2.721 series",
+   "idioma": "español latino",
+   "tipo": "api-rest"
+  },
+  {
+   "nombre": "AngulismoTV (web + app Android)",
+   "archivos_locales": [
+    "angulismotv-datos.json",
+    "angulismotv-canales.json",
+    "angulismotv-canales-app.json"
+   ],
+   "urls": [
+    "https://raw.githubusercontent.com/tadeoallende/repos-web/refs/heads/main/datos.json",
+    "https://raw.githubusercontent.com/tadeoallende/repos-web/refs/heads/main/canales.json",
+    "https://raw.githubusercontent.com/tadeoallende/repos-app/refs/heads/main/canales.json"
+   ],
+   "contenido": "42-166 canales de TV + agenda deportiva con links",
+   "idioma": "español latino",
+   "tipo": "json-app"
+  },
+  {
+   "nombre": "StreamXHD (Embed Live Sports)",
+   "archivos_locales": [
+    "streamxhd-eventos.json"
+   ],
+   "urls": [
+    "https://streamxhd.com/eventos.json"
+   ],
+   "contenido": "agenda de fútbol/NBA/NFL con canales",
+   "idioma": "español latino",
+   "tipo": "json-app"
+  },
+  {
+   "nombre": "Elitegol TV",
+   "archivos_locales": [
+    "elitegol-agenda.json"
+   ],
+   "urls": [
+    "https://elitegol.quest/wp-content/uploads/futbol-agenda/agenda.json"
+   ],
+   "contenido": "25 eventos con links por canal",
+   "idioma": "español latino",
+   "tipo": "json-app"
+  },
+  {
+   "nombre": "Listas M3U públicas (compatibles plugin M3U)",
+   "urls": [
+    "https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/main/argentina.m3u",
+    "https://raw.githubusercontent.com/camammoli/iptv/master/canales.m3u",
+    "https://iptv-org.github.io/iptv/countries/ar.m3u"
+   ],
+   "contenido": "270 / 118 / 224 canales argentinos",
+   "idioma": "español latino",
+   "tipo": "m3u"
+  }
+ ],
+ "generado": "2026-12-14"
+}
