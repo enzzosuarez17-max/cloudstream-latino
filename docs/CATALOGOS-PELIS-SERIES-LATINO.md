@@ -1,56 +1,45 @@
-# 🎬 CATÁLOGOS DE PELÍCULAS Y SERIES EN ESPAÑOL LATINO (14-dic-2026)
+# CATÁLOGOS DE PELÍCULAS Y SERIES EN ESPAÑOL LATINO (actualizado 15-dic-2026)
 
-Encontré **dos tipos de fuentes** con catálogos enormes, ambas con la metadata completa
-(título, año, póster, sinopsis, género) y **links que reproducen**.
+El repo privado `enzzosuarez17-max/cloudstream-latino` tiene las listas M3U y los catálogos JSON de películas y series (la TV quedó aparte en `extras-tv/`).
 
----
-
-## 1. Panel Xtream "Stalker Latino" — la joya ⭐
+## 1. Panel Xtream "Stalker Latino"
 
 | | |
 |---|---|
 | Servidor | `http://stalkertvlatinopanel.com:8080` |
-| Línea | usuario `visual04` / contraseña `visual04` (activa, vence 2027) |
-| **Películas** | **11.070** (60 categorías) |
+| Línea | usuario `visual04` / contraseña `visual04` |
+| **Películas** | **11.070** (59 categorías) |
 | **Series** | **2.803 series con 111.363 episodios** |
-| **Canales en vivo** | **1.137** (con prefijo por país: `Ar:`, `Mx:`, `Co:`, `Cl:`…) |
+| **Canales en vivo** (aparte) | **1.137** |
 
-### Categorías de películas (las de siempre de las plataformas)
-`ORIGINALES NETFLIX` (765) · `ORIGINALES PRIME VIDEO` (363) · `ORIGINALES DISNEY+` (319) ·
-`ORIGINALES HBO MAX` (218) · `CINE ESPAÑOL` (214) · `CINE ARGENTINO` (89) ·
-`CINE CHILENO` (88) · `ESTRENOS 2026` (445) · `DRAMA` (1.193) · `ACCIÓN` (1.093) ·
-`AVENTURA` (1.014) · `COMEDIA` (979) · `TERROR` (646) · `ANIMACIÓN` (378) · `CLÁSICOS RETRO` (261)…
-
-### Canales en vivo argentinos/latinos (ejemplos)
-`Ar: Telefe 1080p` · `Dep: ESPN Argentina` · `Dep: ESPN Premium` · `Dep: FOX Sports 1/2/3` ·
-`Dep: TyC Sports International` · `Dep: DSports / DSports 2 / DSports+` · `Dep: TNT Sports` ·
-`Cl: TV Chile, Canal 13, Chilevisión, CNN Chile` · `Mx: Azteca Uno/7, Nación Deportes` ·
-`Co: Señal Colombia, DSports Colombia` · más 100 más.
-
-### Links (patrón, verificados 200 OK)
+Patrón de links verificados:
 ```
 Película:  http://stalkertvlatinopanel.com:8080/movie/visual04/visual04/<stream_id>.<ext>
 Episodio:  http://stalkertvlatinopanel.com:8080/series/visual04/visual04/<episode_id>.<ext>
 En vivo:   http://stalkertvlatinopanel.com:8080/live/visual04/visual04/<stream_id>.m3u8
 ```
 
-### Audio verificado (ffprobe, muestra real)
-- `Cine Argentino – Linda (2024)`: **audio `spa`** + subtítulos spa ✔
-- `Cine Español – La reina joven`: **audio `spa`** ✔
-- `Originales Netflix – Catching Feelings`: audio `eng` + subtítulos spa ⚠️ (no todas las
-  originales de plataformas vienen dobladas; las de cine español/argentino sí).
+Archivos en el repo:
+- `listas/PELIS-LATINO.m3u`: 11.070 películas con `tvg-logo` (portada).
+- `listas/SERIES-LATINO.m3u`: 111.363 episodios de 2.803 series, con nombres completos y `tvg-logo` de la serie.
+- `catalogos/stalker-latino.json`: películas, series con episodios y canales; cada película/serie incluye `poster` y `fondo` (backdrop de TMDB; si la fuente no tenía backdrop se usa el póster).
 
----
+Audio verificado en muestra (ffprobe):
+- `Cine Argentino – Linda (2024)`: audio `spa` + subtítulos spa.
+- `Cine Español – La reina joven`: audio `spa`.
+- Algunas "originales de plataforma" vienen en audio original con subtítulos en español; no todas están dobladas.
+
+Calidad de video (muestra con ffprobe): los archivos son H.264 de 1280x720 o 1920x800~1080, con bitrates aproximados de 1 a 11 Mbps. El panel entrega un solo archivo por título (no hay variantes 480p/720p/1080p/4K por separado) y no se encontraron archivos 4K. La lista M3U no recodifica el video.
 
 ## 2. APIs de apps "estilo Sensa" (Zedflix / HogarTV)
 
 | | |
 |---|---|
-| Zedflix | `https://zedflix.visualnetsimon.com/api` — 11.625 pelis + 2.858 series |
-| HogarTV | `https://simon.tiendahogartv.com/api` — 11.537 pelis + 2.721 series |
-| Login | `{cedula:0951234567, pin:2468}` (trial de 15 días) / `{email, password}` |
+| Zedflix | `https://zedflix.visualnetsimon.com/api` |
+| HogarTV | `https://simon.tiendahogartv.com/api` |
+| Login | Zedflix `{cedula:0951234567, pin:2468}` / HogarTV `{email, password}` |
 
-### Endpoints (descubiertos y probados)
+Endpoints conocidos:
 ```
 POST /api/auth/login                       -> token
 GET  /api/movies?page=N                    -> catálogo (20 por página)
@@ -62,45 +51,29 @@ GET  /api/series/<id>/seasons/<n>          -> episodios de esa temporada
 GET  /api/series/<id>/seasons/<n>/episodes/<e>/stream -> link del episodio
 ```
 
-### Extra: MP4 públicos sin cuenta
-De esas APIs, ~20% de las películas tienen un MP4 **público y directo**:
-```
-http://contenido.aulaclases.com/peliculas/<Titulo> (<año>).mp4
-```
-En la muestra que bajé: **1.072 películas con link público directo** (sin necesidad de token),
-muchas de Netflix/Disney+/HBO/Prime en español.
+Catálogos guardados:
+- `catalogos/zedflix.json`: 6.032 películas (de 13.714 en la API) + 3.055 series (completas), con `poster` y `fondo`.
+- `catalogos/hogartv.json`: 580 películas (de 11.537 en la API) + 2.721 series (completas), con `poster` y `fondo`.
+- Las películas de estos catálogos son parciales porque las APIs limitaron las descargas; el catálogo completo de películas está en `stalker-latino.json` y `PELIS-LATINO.m3u`.
 
----
+### MP4 públicos sin cuenta
+De esas APIs, una parte de las películas tiene un MP4 público y directo en `http://contenido.aulaclases.com/peliculas/...`. Están armadas como listas M3U con portada:
+- `listas/MP4-PUBLICOS-ZEDFLIX.m3u`: 1.224 películas.
+- `listas/MP4-PUBLICOS-HOGARTV.m3u`: 160 películas.
 
-## 3. Archivos que te dejo en `C:\Users\Usuario\Downloads\`
+## 3. Cómo usarlo en CloudStream
 
-| Archivo | Qué es |
-|---|---|
-| `PELIS-LATINO.m3u` | **11.070 películas** listas para CloudStream |
-| `SERIES-LATINO.m3u` | **2.803 series / 111.363 episodios** (verificado: Jujutsu Kaisen T01E01, El Ministerio del Tiempo T03E03 → 200) |
-| `CANALES-LATINO.m3u` | **1.137 canales** en vivo |
-| `BUSCADOR-PELIS.py` | buscador de títulos por consola |
-| `json-pelis/` | todos los JSON originales (catálogos, categorías, series) |
+1. Repositorio de plugins: `https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/repo.json`
+2. Instalar **`[Tools] M3UPlaylistPlayerProvider`**.
+3. En sus ajustes pegar los 4 enlaces privados con token de `C:\Users\Usuario\Downloads\ENLACES-PRIVADOS-CLOUDSTREAM.txt` (Pelis Latino, Series Latino, MP4 Zedflix y MP4 HogarTV).
+4. **Add Playlist** en cada uno y al final **Save & Restart App**.
+5. Si ya estaban cargadas, tocar **recargar proveedor** (flecha circular) o **Save & Restart App** para ver las portadas nuevas.
 
-## 4. Cómo usarlo en CloudStream
+CloudStream no carga estos JSON como catálogo ni como repositorio: usa las listas M3U. Los JSON quedan como respaldo/consulta.
 
-1. Repo: `https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/repo.json`
-2. Instalar **`M3UPlaylistPlayerProvider`**
-3. Ajustes del plugin → pegar uno de estos archivos:
-   - `C:\Users\Usuario\Downloads\PELIS-LATINO.m3u` (películas)
-   - `C:\Users\Usuario\Downloads\SERIES-LATINO.m3u` (series)
-   - `C:\Users\Usuario\Downloads\CANALES-LATINO.m3u` (TV en vivo)
-4. Para buscar algo específico, usá el buscador:
-   ```
-   cd C:\Users\Usuario\Downloads
-   python BUSCADOR-PELIS.py "nombre de la peli"
-   ```
+## 4. Notas honestas
 
-## 5. Notas honestas
-
-1. Los links de pelis/series son **directos y estables** (no caducan como los de TV).
-2. La línea Xtream `visual04/visual04` es la que usa la app: es válida, pero si algún día la
-   cortan, el API de Zedflix/HogarTV sigue funcionando con el trial.
-3. No verifiqué el audio de las 11.000 pelis una por una: comprobé muestra y las categorías
-   español/argentino salen en español; algunas "originales de plataforma" vienen en original
-   con subtítulos.
+1. Los links de pelis/series del panel son directos y estables (no caducan como los de TV).
+2. La línea Xtream `visual04/visual04` es la que usa la app; si algún día se corta, Zedflix/HogarTV siguen disponibles con su login.
+3. No se verificó el audio de las 11.070 películas una por una; se comprobó una muestra y las categorías de cine argentino/español.
+4. `M3UPlaylistPlayerProvider` solo lee `tvg-logo`; no muestra un fondo separado. Los backdrops están en el campo `fondo` de los JSON.
