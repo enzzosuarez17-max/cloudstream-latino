@@ -62,7 +62,7 @@ Las listas M3U normales (sin token) dan 404 porque el repo es privado.
  3) QUE HAY EN EL REPO (PELICULAS Y SERIES)
 --------------------------------------------------------------------------------
    listas/PELIS-LATINO.m3u           11.070 peliculas (59 categorias, con portada)
-   listas/SERIES-LATINO.m3u          111.363 episodios / 2.803 series (portada + grupo por temporada)
+   listas/SERIES-LATINO.m3u          111.575 episodios / 2.804 series (portada + grupo por temporada)
    listas/NETFLIX-LATINO.m3u         882 pelis + 618 series / 12.043 episodios Netflix (por temporada)
    listas/NETFLIX-SERIES-LATINO.m3u  614 series / 12.043 episodios Netflix - SOLO series (por temporada)
    listas/MP4-PUBLICOS-ZEDFLIX.m3u   1.224 peliculas MP4 publicas (con portada)
