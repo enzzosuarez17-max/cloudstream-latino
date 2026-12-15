@@ -9,6 +9,7 @@ Listas **M3U** de **películas y series** en español latino para CloudStream, c
 | `listas/` | `PELIS-LATINO.m3u` | 11.070 películas (59 categorías) del panel Stalker Latino, todas con `tvg-logo` (portada) |
 | `listas/` | `SERIES-LATINO.m3u` | 111.363 episodios de 2.803 series, nombres completos y **organizados por serie y temporada** (9.300 grupos), todos con `tvg-logo` |
 | `listas/` | `NETFLIX-LATINO.m3u` | **Netflix**: 882 películas + 618 series / 12.043 episodios, organizado por temporada, con portada |
+| `listas/` | `NETFLIX-SERIES-LATINO.m3u` | **Netflix solo series**: 614 series / 12.043 episodios (sin películas), por temporada, con portada |
 | `listas/` | `MP4-PUBLICOS-ZEDFLIX.m3u` | 1.224 películas MP4 directas (sin cuenta), todas con `tvg-logo` |
 | `listas/` | `MP4-PUBLICOS-HOGARTV.m3u` | 160 películas MP4 directas (sin cuenta), todas con `tvg-logo` |
 | `catalogos/` | `stalker-latino.json` | 11.070 pelis + 2.803 series + 1.137 canales, con `link`, `poster` y `fondo` |
