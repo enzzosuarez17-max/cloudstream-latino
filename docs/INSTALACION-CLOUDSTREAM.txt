@@ -26,7 +26,7 @@ plugin M3UPlaylistPlayerProvider acepta headers en el campo "M3U8 URL" con:
 
    URL|Authorization=Bearer <TU_TOKEN>
 
-Los 5 enlaces ya armados con tu token (SOLO peliculas y series) estan en:
+Los 6 enlaces ya armados con tu token (SOLO peliculas y series) estan en:
    C:\Users\Usuario\Downloads\ENLACES-PRIVADOS-CLOUDSTREAM.txt
 
 Pasos:
@@ -35,6 +35,7 @@ Pasos:
    3. Playlist Name:  Pelis Latino     | M3U8 URL: enlace de PELIS-LATINO.m3u + |Authorization=Bearer <token>
       Playlist Name:  Series Latino    | M3U8 URL: enlace de SERIES-LATINO.m3u + |Authorization=Bearer <token>
       Playlist Name:  Netflix Latino   | M3U8 URL: enlace de NETFLIX-LATINO.m3u + |Authorization=Bearer <token>
+      Playlist Name:  Netflix Series   | M3U8 URL: enlace de NETFLIX-SERIES-LATINO.m3u + |Authorization=Bearer <token>
       Playlist Name:  MP4 Zedflix      | M3U8 URL: enlace de MP4-PUBLICOS-ZEDFLIX.m3u + |Authorization=Bearer <token>
       Playlist Name:  MP4 HogarTV      | M3U8 URL: enlace de MP4-PUBLICOS-HOGARTV.m3u + |Authorization=Bearer <token>
    4. Despues de cada uno: Add Playlist
@@ -63,6 +64,7 @@ Las listas M3U normales (sin token) dan 404 porque el repo es privado.
    listas/PELIS-LATINO.m3u           11.070 peliculas (59 categorias, con portada)
    listas/SERIES-LATINO.m3u          111.363 episodios / 2.803 series (portada + grupo por temporada)
    listas/NETFLIX-LATINO.m3u         882 pelis + 618 series / 12.043 episodios Netflix (por temporada)
+   listas/NETFLIX-SERIES-LATINO.m3u  614 series / 12.043 episodios Netflix - SOLO series (por temporada)
    listas/MP4-PUBLICOS-ZEDFLIX.m3u   1.224 peliculas MP4 publicas (con portada)
    listas/MP4-PUBLICOS-HOGARTV.m3u   160 peliculas MP4 publicas (con portada)
    catalogos/stalker-latino.json     catalogo completo con links, poster y fondo
