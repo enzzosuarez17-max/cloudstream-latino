@@ -7,12 +7,12 @@ Listas **M3U** de **películas y series** en español latino para CloudStream, c
 | Carpeta | Archivo | Contenido |
 |---|---|---|
 | `listas/` | `PELIS-LATINO.m3u` | 11.070 películas (59 categorías) del panel Stalker Latino, todas con `tvg-logo` (portada) |
-| `listas/` | `SERIES-LATINO.m3u` | 111.575 episodios de 2.804 series, nombres completos y **organizados por serie y temporada** (9.302 grupos), todos con `tvg-logo`. Incluye **Casados con hijos (2005) (Argentina)** completa (212 episodios: T1 137 + T2 75) y las versiones **(1987) (EE.UU.)** y **(2004) (Colombia)** desambiguadas |
+| `listas/` | `SERIES-LATINO.m3u` | 111.611 episodios de 2.805 series, nombres completos y **organizados por serie y temporada** (9.308 grupos), todos con `tvg-logo`. Incluye **Casados con hijos (2005) (Argentina)** completa (212 episodios: T1 137 + T2 75), las versiones **(1987) (EE.UU.)** y **(2004) (Colombia)** desambiguadas, y **Peaky Blinders (2013)** completa en español latino (36 episodios, 6 temporadas; h264 1280x692/720 a 1920x960, audio en español verificado) |
 | `listas/` | `NETFLIX-LATINO.m3u` | **Netflix**: 882 películas + 618 series / 12.043 episodios, organizado por temporada, con portada |
 | `listas/` | `NETFLIX-SERIES-LATINO.m3u` | **Netflix solo series**: 614 series / 12.043 episodios (sin películas), por temporada, con portada |
 | `listas/` | `MP4-PUBLICOS-ZEDFLIX.m3u` | 1.224 películas MP4 directas (sin cuenta), todas con `tvg-logo` |
 | `listas/` | `MP4-PUBLICOS-HOGARTV.m3u` | 160 películas MP4 directas (sin cuenta), todas con `tvg-logo` |
-| `catalogos/` | `stalker-latino.json` | 11.070 pelis + 2.804 series + 1.137 canales, con `link`, `poster` y `fondo` |
+| `catalogos/` | `stalker-latino.json` | 11.070 pelis + 2.805 series + 1.137 canales, con `link`, `poster` y `fondo` |
 | `catalogos/` | `zedflix.json` | 6.032 pelis + 3.055 series (catálogo API Zedflix) con `poster` y `fondo` |
 | `catalogos/` | `hogartv.json` | 580 pelis + 2.721 series (catálogo API HogarTV) con `poster` y `fondo` |
 | `catalogos/` | `fuentes.json` | Índice de las 7 fuentes |
@@ -47,6 +47,8 @@ Para ver las portadas nuevas con los mismos enlaces: en el inicio del proveedor 
 El plugin tarda unos segundos en cargar las listas grandes (series son ~111 mil episodios).
 
 **Casados con hijos**: hay tres versiones y ahora están rotuladas. Buscá "**Casados con hijos (2005) (Argentina)**" para ver la de Telefe (Guillermo Francella, Florencia Peña; 212 episodios, enlaces a archive.org). Las otras son **(1987) (EE.UU.)** (Al Bundy) y **(2004) (Colombia)** (Caracol).
+
+**Peaky Blinders (2013)**: completa en español latino (36 episodios, 6 temporadas, enlaces MP4 a Dropbox). Buscala adentro del proveedor Series Latino con la lupa; las temporadas 4 a 6 llevan el título del capítulo (ej.: "La horca", "Día negro").
 Para buscar algo puntual usá la lupa dentro del proveedor (ej.: "Dahmer", "Persiguiendo a Michael").
 
 No cargues las de `extras-tv/` si solo querés películas y series.
