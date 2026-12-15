@@ -22,7 +22,7 @@
 
 ## 3. Lista ya armada para CloudStream
 
-- `listas/TV-ARGENTINA-LPFPLAY.m3u` — **248 canales**: 224 enlaces estables
+- `extras-tv/TV-ARGENTINA-LPFPLAY.m3u` (aparte, opcional) — **248 canales**: 224 enlaces estables
   (deportes, TV abierta, infantiles/entretenimiento, locales/regionales/internacionales)
   + 24 enlaces tvf90 con token de ~4 h. Sin LPF Play (FairPlay DRM, no reproducible).
   Se carga con el plugin `M3UPlaylistPlayerProvider` usando el enlace privado con token.
