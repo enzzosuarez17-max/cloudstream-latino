@@ -7,8 +7,8 @@
  "actualizado": "2026-12-15",
  "totales": {
   "peliculas": 11070,
-  "series": 2804,
-  "episodios": 111575,
+  "series": 2805,
+  "episodios": 111611,
   "canales": 1137
  },
  "categorias_peliculas": [
@@ -819914,6 +819914,240 @@
     }
    ],
    "fondo": "https://image.tmdb.org/t/p/original/b4MWFEp2lSBgIo6byrRvqRXXz8e.jpg"
+  },
+  {
+   "nombre": "Peaky Blinders (2013)",
+   "anio": 2013,
+   "genero": "Drama, Crimen",
+   "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ikqlGaEt9lv9LEUX02LO9fNJ0x4.jpg",
+   "plot": "Birmingham, 1919. Thomas Shelby, veterano de la Primera Guerra Mundial, lidera a su familia en el negocio ilegal de las apuestas mientras busca ascender en el mundo del crimen de la ciudad.",
+   "temporadas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Peaky Blinders (2013) - S01E01",
+     "link": "https://dl.dropbox.com/scl/fi/nnnykgknbfzgn6x066216/1.mp4?rlkey=d997uul88yxkq0khbq5cgvhtk"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Peaky Blinders (2013) - S01E02",
+     "link": "https://dl.dropbox.com/scl/fi/e37hu9axvxiflxjza4tef/2.mp4?rlkey=0krkwsbwdta3odpok8aoawqzu"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Peaky Blinders (2013) - S01E03",
+     "link": "https://dl.dropbox.com/scl/fi/i3ln8vpsge5ezcdiuk5po/3.mp4?rlkey=bithweidw91xyee32uodtk57k"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Peaky Blinders (2013) - S01E04",
+     "link": "https://dl.dropbox.com/scl/fi/zmu5m57uhl99zdxdc5i9s/4.mp4?rlkey=srmk5oft8abkjwwvucdejodcw"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Peaky Blinders (2013) - S01E05",
+     "link": "https://dl.dropbox.com/scl/fi/v8xc5v1gs62unt7vcz07u/5.mp4?rlkey=4k6l9f2t4kup213fq86rqz2g4"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Peaky Blinders (2013) - S01E06",
+     "link": "https://dl.dropbox.com/scl/fi/l2v3insxkkur76gxoubhw/6.mp4?rlkey=2gxlxc3ahak9g3uapnv9t4pvi"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Peaky Blinders (2013) - S02E01",
+     "link": "https://dl.dropbox.com/scl/fi/ye8gwwbigc9g24ehhr9n0/1.mp4?rlkey=x27ral1lp3vttpmkk5tweah8q"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Peaky Blinders (2013) - S02E02",
+     "link": "https://dl.dropbox.com/scl/fi/jpq5b5ngjus705m5fvo9t/2.mp4?rlkey=a8h8s2dukghuorsdg7beav6e4"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Peaky Blinders (2013) - S02E03",
+     "link": "https://dl.dropbox.com/scl/fi/a815m7syks78j503pk1kz/3.mp4?rlkey=vl2g9ro412ixt2mw4956dxw7q"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Peaky Blinders (2013) - S02E04",
+     "link": "https://dl.dropbox.com/scl/fi/bv3aaqpe5yf4nsc5hkwjx/4.mp4?rlkey=fi3c1krg9yvc20yqv45ksk13r"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Peaky Blinders (2013) - S02E05",
+     "link": "https://dl.dropbox.com/scl/fi/x2qothr6kf2p5jbm6guka/5.mp4?rlkey=kw1ivch2i6cq7wg0cxphqho1m"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "Peaky Blinders (2013) - S02E06",
+     "link": "https://dl.dropbox.com/scl/fi/qt5qwplc91kqb3wmffoqy/6.mp4?rlkey=qfzimvho8do98hmihku3txnmt"
+    },
+    {
+     "t": 3,
+     "e": 1,
+     "titulo": "Peaky Blinders (2013) - S03E01",
+     "link": "https://dl.dropbox.com/scl/fi/0papy9cs86a41tckoblxv/1.mp4?rlkey=ovqh68z7qchl91jugc2uhoxmz"
+    },
+    {
+     "t": 3,
+     "e": 2,
+     "titulo": "Peaky Blinders (2013) - S03E02",
+     "link": "https://dl.dropbox.com/scl/fi/zgxvsb152x3xemiv2hs32/2.mp4?rlkey=tvqckrbkxq3s086b8a7dtir1i"
+    },
+    {
+     "t": 3,
+     "e": 3,
+     "titulo": "Peaky Blinders (2013) - S03E03",
+     "link": "https://dl.dropbox.com/scl/fi/x9wu03dkz3w8q5j40ozpf/3.mp4?rlkey=gxavaz9yze1lrclxg5sqjdyy7"
+    },
+    {
+     "t": 3,
+     "e": 4,
+     "titulo": "Peaky Blinders (2013) - S03E04",
+     "link": "https://dl.dropbox.com/scl/fi/2pwybbjpv387y861sbdh5/4.mp4?rlkey=nuvkl24gcn4ytuimt49j9ro6u"
+    },
+    {
+     "t": 3,
+     "e": 5,
+     "titulo": "Peaky Blinders (2013) - S03E05",
+     "link": "https://dl.dropbox.com/scl/fi/ttiroquz7a03ouipox2zw/5.mp4?rlkey=co0r1j1isbyhzj7eszw4boka1"
+    },
+    {
+     "t": 3,
+     "e": 6,
+     "titulo": "Peaky Blinders (2013) - S03E06",
+     "link": "https://dl.dropbox.com/scl/fi/mjmmhk6xms25ssc5emr0x/6.mp4?rlkey=d7mqb0hs61qx0pzbqwt5a674d"
+    },
+    {
+     "t": 4,
+     "e": 1,
+     "titulo": "Peaky Blinders (2013) - S04E01 - La horca",
+     "link": "https://dl.dropbox.com/scl/fi/dsqaqemylodu8dl29eohy/1.mp4?rlkey=fisyyukkr49afwi5b605ckacb"
+    },
+    {
+     "t": 4,
+     "e": 2,
+     "titulo": "Peaky Blinders (2013) - S04E02 - Paganos",
+     "link": "https://dl.dropbox.com/scl/fi/d2fd7obrzwnx79y9yfm4h/2.mp4?rlkey=8dgqy4paossa48mm267iorjlg"
+    },
+    {
+     "t": 4,
+     "e": 3,
+     "titulo": "Peaky Blinders (2013) - S04E03 - Mirlo",
+     "link": "https://dl.dropbox.com/scl/fi/8521co3i1xnaclp2154g5/3.mp4?rlkey=gby74aynto27f0azoq8glzobe"
+    },
+    {
+     "t": 4,
+     "e": 4,
+     "titulo": "Peaky Blinders (2013) - S04E04 - Peligrosa",
+     "link": "https://dl.dropbox.com/scl/fi/826dchyulxy3osywf4c7k/4.mp4?rlkey=pocefn004e7vhozbd5t8mu6t7"
+    },
+    {
+     "t": 4,
+     "e": 5,
+     "titulo": "Peaky Blinders (2013) - S04E05 - El duelo",
+     "link": "https://dl.dropbox.com/scl/fi/ccgx7tflyre8h10zw77bs/5.mp4?rlkey=4m2j8da6ca2ngptza0dupg1xq"
+    },
+    {
+     "t": 4,
+     "e": 6,
+     "titulo": "Peaky Blinders (2013) - S04E06 - La compañía",
+     "link": "https://dl.dropbox.com/scl/fi/khjo3kgppsqg3j1abcg24/6.mp4?rlkey=80vyck7uwx3864jr2t38on3ei"
+    },
+    {
+     "t": 5,
+     "e": 1,
+     "titulo": "Peaky Blinders (2013) - S05E01 - Martes negro",
+     "link": "https://dl.dropbox.com/scl/fi/6l3znk0motflry40kudac/1.mp4?rlkey=6y41qnea63hwm0h2a7whyr401"
+    },
+    {
+     "t": 5,
+     "e": 2,
+     "titulo": "Peaky Blinders (2013) - S05E02 - Gato negro",
+     "link": "https://dl.dropbox.com/scl/fi/5ptt396pklw4lin48fa4n/2.mp4?rlkey=u34v9zsmno558kpjkgke8u5gw"
+    },
+    {
+     "t": 5,
+     "e": 3,
+     "titulo": "Peaky Blinders (2013) - S05E03 - Estrategias",
+     "link": "https://dl.dropbox.com/scl/fi/77j8jvpa9tgyri91mpeyz/3.mp4?rlkey=cus6gt83ii9zneirh0cvc7tg0"
+    },
+    {
+     "t": 5,
+     "e": 4,
+     "titulo": "Peaky Blinders (2013) - S05E04 - El círculo",
+     "link": "https://dl.dropbox.com/scl/fi/a5h9xi0lx9mmpqpy2uvl1/4.mp4?rlkey=5ke85lbl1dwv8jc5437nmijow"
+    },
+    {
+     "t": 5,
+     "e": 5,
+     "titulo": "Peaky Blinders (2013) - S05E05 - Conmoción",
+     "link": "https://dl.dropbox.com/scl/fi/k8n1fuxqpqm4wuhh3qmst/5.mp4?rlkey=1no8v6w1pqrq7e3tf9r72ebk1"
+    },
+    {
+     "t": 5,
+     "e": 6,
+     "titulo": "Peaky Blinders (2013) - S05E06 - Sr. Jones",
+     "link": "https://dl.dropbox.com/scl/fi/b7fdxfz2mshfg2a95cdf9/6.mp4?rlkey=wyg3177cdlofpibd1v85ha0y6"
+    },
+    {
+     "t": 6,
+     "e": 1,
+     "titulo": "Peaky Blinders (2013) - S06E01 - Día negro",
+     "link": "https://dl.dropbox.com/scl/fi/av9lfhxnihflkb2iep2fq/1.mp4?rlkey=kjf1amgmnwiecoxnddvbo2a4b"
+    },
+    {
+     "t": 6,
+     "e": 2,
+     "titulo": "Peaky Blinders (2013) - S06E02 - Camisa negra",
+     "link": "https://dl.dropbox.com/scl/fi/2rjjglvjcof4eqznj87j8/2.mp4?rlkey=w3dcn19m1i58kqjm58pmn73vd"
+    },
+    {
+     "t": 6,
+     "e": 3,
+     "titulo": "Peaky Blinders (2013) - S06E03 - Oro",
+     "link": "https://dl.dropbox.com/scl/fi/7arcehhw3yb0rze7qshlf/3.mp4?rlkey=m6o0lfbo7f30cdctafqc51259"
+    },
+    {
+     "t": 6,
+     "e": 4,
+     "titulo": "Peaky Blinders (2013) - S06E04 - Zafiro",
+     "link": "https://dl.dropbox.com/scl/fi/tielnfdeggiwu3d2nes8q/4.mp4?rlkey=rjyc993bpcwledqrm595jxbz7"
+    },
+    {
+     "t": 6,
+     "e": 5,
+     "titulo": "Peaky Blinders (2013) - S06E05 - Camino al infierno",
+     "link": "https://dl.dropbox.com/scl/fi/y1m2mibvvhn9n58helo3o/5.mp4?rlkey=qnsvfae6zo720og9v7dvd4ict"
+    },
+    {
+     "t": 6,
+     "e": 6,
+     "titulo": "Peaky Blinders (2013) - S06E06 - Secreto bajo llave",
+     "link": "https://dl.dropbox.com/scl/fi/f6m107kfko5i87f38ehho/6.mp4?rlkey=7h0nsxqcwqcahnc4zcrtucjot"
+    }
+   ],
+   "fondo": "https://image.tmdb.org/t/p/original/ikqlGaEt9lv9LEUX02LO9fNJ0x4.jpg"
   }
  ],
  "canales": [
