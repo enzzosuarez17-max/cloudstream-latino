@@ -7,17 +7,19 @@ Listas **M3U** y catálogos **JSON** en español latino para CloudStream (pelíc
 | Carpeta | Archivo | Contenido |
 |---|---|---|
 | `listas/` | `PELIS-LATINO.m3u` | 11.070 películas (59 categorías) del panel Stalker Latino |
-| `listas/` | `SERIES-LATINO.m3u` | 111.363 episodios de 2.803 series |
+| `listas/` | `SERIES-LATINO.m3u` | 111.363 episodios de 2.803 series (nombres completos, sin recortes) |
 | `listas/` | `CANALES-LATINO.m3u` | 1.137 canales en vivo |
 | `listas/` | `MP4-PUBLICOS-ZEDFLIX.m3u` | 1.224 películas en MP4 directo (sin cuenta) |
 | `listas/` | `MP4-PUBLICOS-HOGARTV.m3u` | 160 películas en MP4 directo (sin cuenta) |
-| `listas/` | `TV-ARGENTINA-LPFPLAY.m3u` | TV argentina + deportes (enlaces tvf90 con token temporal) |
+| `listas/` | `TV-ARGENTINA-LPFPLAY.m3u` | 248 canales de TV argentina y deportes (224 estables + 24 tvf90 con token ~4 h; sin LPF) |
 | `catalogos/` | `stalker-latino.json` | 11.070 pelis + 2.803 series + 1.137 canales, cada uno con su link |
 | `catalogos/` | `zedflix.json` | 6.032 pelis + 3.055 series (catálogo API Zedflix) |
 | `catalogos/` | `hogartv.json` | 580 pelis + 2.721 series (catálogo API HogarTV) |
 | `catalogos/` | `fuentes.json` | Índice de las 7 fuentes |
 | `docs/` | `INSTALACION-CLOUDSTREAM.txt` | Guía de instalación paso a paso |
 | `docs/` | `CATALOGOS-PELIS-SERIES-LATINO.md` | Detalle de fuentes y endpoints |
+| `docs/` | `TV-ARGENTINA-CLOUDSTREAM.md` | Detalle de la lista de TV argentina |
+| `docs/` | `FUENTES-JSON-STREAMING.md` | Fuentes JSON y listas públicas |
 
 ## Cómo cargar las listas en CloudStream
 
@@ -38,6 +40,9 @@ Entonces, en el campo **M3U8 URL** hay que pegar la URL del archivo seguida de
 4. Escribir el **Playlist Name** y pegar en **M3U8 URL** el enlace con tu token (ver `ENLACES-PRIVADOS-CLOUDSTREAM.txt`, que está en tu PC, no en este repo).
 5. Tocar **Add Playlist** y al final **Save & Restart App**.
 
+El plugin tarda unos segundos en cargar las listas grandes (series son ~111 mil episodios).
+Para buscar algo puntual usá la lupa dentro del proveedor (ej.: "Dahmer", "Persiguiendo a Michael").
+
 Para películas/series por API (sin M3U) se puede usar `BUSCADOR-PELIS.py` en tu PC.
 
 ## Seguridad
@@ -46,7 +51,9 @@ Para películas/series por API (sin M3U) se puede usar `BUSCADOR-PELIS.py` en tu
 - El token queda guardado en los ajustes de CloudStream (solo en tu dispositivo).
 - Si cambias o revocás el token, los enlaces viejos dejan de funcionar; hay que regenerarlos.
 
-## Nota
+## Notas honestas
 
-Los catálogos JSON son la data completa de cada fuente (con links directos o IDs de API).
-CloudStream no lee JSON de catálogos directamente: usa las listas M3U de `listas/` con el plugin M3U.
+- Las 6 listas M3U están completas (no se cortaron títulos ni entradas).
+- Los catálogos JSON de Zedflix y HogarTV son **parciales** (6.032 de 13.714 pelis y 580 de 11.537 pelis) porque sus APIs limitaron las descargas; las series sí están completas. El catálogo completo de películas/series está en `stalker-latino.json` y en las listas M3U.
+- En `TV-ARGENTINA-LPFPLAY.m3u`, los 224 canales estables no caducan; los 24 enlaces tvf90 tienen token de ~4 h y pueden dejar de funcionar al tiempo.
+- CloudStream no lee JSON de catálogos directamente: usa las listas M3U de `listas/` con el plugin M3U.

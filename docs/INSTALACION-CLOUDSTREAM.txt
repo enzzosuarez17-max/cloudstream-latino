@@ -11,12 +11,12 @@ El repo privado con todo listo es:
    https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/repo.json
         (543 plugins: incluye M3UPlaylistPlayerProvider)
    https://github.com/Menorah/Cloudy-Latino/releases/download/cloudstream/repo.json
-        (22 plugins en español latino: CinecalidadAM, Pelis182, PoseidonHD2, ...)
+        (22 plugins en espanol latino: CinecalidadAM, Pelis182, PoseidonHD2, ...)
    https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/repo.json
         (94 plugins)
 
 OJO: en "Agregar repositorio" se pega la URL completa, NO el nombre del plugin.
-Los plugins aparecen en la pestaña de Extensiones/Proveedores y ahi se instalan.
+Los plugins aparecen en la pestana de Extensiones/Proveedores y ahi se instalan.
 
 --------------------------------------------------------------------------------
  2) PLUGIN PARA LAS LISTAS: M3UPlaylistPlayerProvider
@@ -26,7 +26,7 @@ plugin M3UPlaylistPlayerProvider acepta headers en el campo "M3U8 URL" con:
 
    URL|Authorization=Bearer <TU_TOKEN>
 
-Ejemplo completo (con tu token) en el archivo local:
+Los 6 enlaces ya armados con tu token estan en este archivo local (NO esta en el repo):
    C:\Users\Usuario\Downloads\ENLACES-PRIVADOS-CLOUDSTREAM.txt
 
 Pasos:
@@ -36,6 +36,7 @@ Pasos:
       Playlist Name:  Series Latino    | M3U8 URL: enlace de SERIES-LATINO.m3u + |Authorization=Bearer <token>
       Playlist Name:  Canales Latino   | M3U8 URL: enlace de CANALES-LATINO.m3u + |Authorization=Bearer <token>
       Playlist Name:  MP4 Zedflix      | M3U8 URL: enlace de MP4-PUBLICOS-ZEDFLIX.m3u + |Authorization=Bearer <token>
+      Playlist Name:  MP4 HogarTV      | M3U8 URL: enlace de MP4-PUBLICOS-HOGARTV.m3u + |Authorization=Bearer <token>
       Playlist Name:  TV Argentina     | M3U8 URL: enlace de TV-ARGENTINA-LPFPLAY.m3u + |Authorization=Bearer <token>
    4. Despues de cada uno: Add Playlist
    5. Al final: Save & Restart App
@@ -47,19 +48,25 @@ Las listas M3U normales (sin token) dan 404 porque el repo es privado.
  3) QUE HAY EN EL REPO
 --------------------------------------------------------------------------------
    listas/PELIS-LATINO.m3u           11.070 peliculas (59 categorias)
-   listas/SERIES-LATINO.m3u          111.363 episodios de 2.803 series
+   listas/SERIES-LATINO.m3u          111.363 episodios de 2.803 series (nombres completos)
    listas/CANALES-LATINO.m3u         1.137 canales en vivo
    listas/MP4-PUBLICOS-ZEDFLIX.m3u   1.224 peliculas MP4 publicas (sin cuenta)
    listas/MP4-PUBLICOS-HOGARTV.m3u   160 peliculas MP4 publicas (sin cuenta)
-   listas/TV-ARGENTINA-LPFPLAY.m3u   TV argentina + deportes (token tvf90 ~4 h)
+   listas/TV-ARGENTINA-LPFPLAY.m3u   248 canales de TV argentina y deportes (sin LPF)
    catalogos/stalker-latino.json     catalogo completo con links directos
-   catalogos/zedflix.json            catalogo API Zedflix
-   catalogos/hogartv.json            catalogo API HogarTV
+   catalogos/zedflix.json            catalogo API Zedflix (parcial en pelis; series completas)
+   catalogos/hogartv.json            catalogo API HogarTV (parcial en pelis; series completas)
    catalogos/fuentes.json            indice de fuentes
 
 Nota: XtreamIPTVProvider (del repo admknight) es solo para canales en vivo; NO da
 las peliculas ni las series del panel Xtream. Para el catalogo VOD usa las M3U
 de arriba con M3UPlaylistPlayerProvider.
+
+Las listas grandes tardan unos segundos en cargar (Series ~111 mil episodios).
+Usa la lupa dentro del proveedor para buscar una pelicula, serie o canal.
+
+Los 24 canales "Deportes TVF90" usan token de ~4 h; los otros 224 canales de TV
+argentina son estables y no caducan.
 
 --------------------------------------------------------------------------------
  4) LISTAS DE TV PUBLICAS (por si queres sumar mas canales)

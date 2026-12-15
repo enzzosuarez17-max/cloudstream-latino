@@ -1,10 +1,10 @@
 #EXTM3U
-# Playlist TV Argentina - deportes + señal abierta
-# Generada con enlaces verificados el 14-dic-2026 (noche)
+# Playlist TV Argentina - deportes, TV abierta, infantiles y canales locales
+# Generada el 15-dic-2026: 224 canales estables + 24 enlaces tvf90 (token ~4 h)
 
-# ===DEPORTES - LIGA (por aca pasan los partidos)===
-#EXTINF:-1 tvg-name="TNT Sports Premium ArgentinaHD (1080p)" group-title="DEPORTES",TNT Sports Premium ArgentinaHD (1080p)
-http://181.78.79.131:8000/play/a0q9
+# === DEPORTES ===
+#EXTINF:-1 tvg-name="ESPN" group-title="DEPORTES",ESPN
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
 #EXTINF:-1 tvg-name="ESPN (Alt)" group-title="DEPORTES",ESPN (Alt)
 http://187.245.231.226:8000/play/a0tj/index.m3u8
 #EXTINF:-1 tvg-name="ESPN 2" group-title="DEPORTES",ESPN 2
@@ -25,32 +25,28 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/26.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 tvg-name="Fox Sports 3 *" group-title="DEPORTES",Fox Sports 3 *
 http://187.245.231.226:8000/play/a0lr/index.m3u8
+#EXTINF:-1 tvg-name="FIFA+ Hispanic America (720p)" group-title="DEPORTES",FIFA+ Hispanic America (720p)
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
 #EXTINF:-1 tvg-name="TyC Sports (1080p)" group-title="DEPORTES",TyC Sports (1080p)
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-
-# ===DEPORTES - OTROS===
-#EXTINF:-1 tvg-name="ESPN" group-title="DEPORTES",ESPN
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
 #EXTINF:-1 tvg-name="Golf Channel *" group-title="DEPORTES",Golf Channel *
 http://187.245.231.226:8000/play/a0mk/index.m3u8
 
-# ===TV ARGENTINA ABIERTA===
-#EXTINF:-1 tvg-name="A24" group-title="TV ARGENTINA ABIERTA",A24
-https://pbs.github.io/test-streams/pbs/test-pattern/pbs-bars-AVC-720p.m3u8
+# === TV ARGENTINA ABIERTA ===
 #EXTINF:-1 tvg-name="TN" group-title="TV ARGENTINA ABIERTA",TN
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
 #EXTINF:-1 tvg-name="Telemax (Argentina) (1080p)" group-title="TV ARGENTINA ABIERTA",Telemax (Argentina) (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+#EXTINF:-1 tvg-name="Telefe Internacional (480i)" group-title="TV ARGENTINA ABIERTA",Telefe Internacional (480i)
+http://190.108.83.69:8000/play/a08l/index.m3u8
 #EXTINF:-1 tvg-name="Canal 26 (Argentina) (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 26 (Argentina) (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-name="El Trece (1080p)" group-title="TV ARGENTINA ABIERTA",El Trece (1080p)
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1 tvg-name="como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36" group-title="01 - Nacionales",America TV (720p)" group-title="TV ARGENTINA ABIERTA",como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36" group-title="01 - Nacionales",America TV (720p)
+#EXTINF:-1 tvg-name="America TV (720p)" group-title="TV ARGENTINA ABIERTA",America TV (720p)
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-name="NET TV (1080p)" group-title="TV ARGENTINA ABIERTA",NET TV (1080p)
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="FIFA+ Hispanic America (720p)" group-title="TV ARGENTINA ABIERTA",FIFA+ Hispanic America (720p)
-https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
 #EXTINF:-1 tvg-name="CGTN Español" group-title="TV ARGENTINA ABIERTA",CGTN Español
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1 tvg-name="USA Network Latin America (1080p)" group-title="TV ARGENTINA ABIERTA",USA Network Latin America (1080p)
@@ -79,14 +75,96 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-name="AMC Series Latin America (1080p)" group-title="TV ARGENTINA ABIERTA",AMC Series Latin America (1080p)
 http://45.171.64.30:6060/play/a005/index.m3u8
+#EXTINF:-1 tvg-name="Canal 21 TV (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 21 TV (1080p)
+https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 22 (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 22 (1080p)
+https://media.cdnvid.com/public/7c3g8h159tip.m3u8
+#EXTINF:-1 tvg-name="Canal 7 TV (720p)" group-title="TV ARGENTINA ABIERTA",Canal 7 TV (720p)
+https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 6 - Viento Recio Internacional" group-title="TV ARGENTINA ABIERTA",Canal 6 - Viento Recio Internacional
+https://tuvideoonline.com.ar:3184/live/ideasdelcielo2live.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Canal 4 Teleaire" group-title="TV ARGENTINA ABIERTA",Canal 4 Teleaire
+https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Publica Marcos Paz (720p)" group-title="TV ARGENTINA ABIERTA",TV Publica Marcos Paz (720p)
 https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
+#EXTINF:-1 tvg-name="Cabanillas TV Canal 55 — Libertad, Merlo" group-title="TV ARGENTINA ABIERTA",Cabanillas TV Canal 55 — Libertad, Merlo
+https://video.udwn.net:19360/tvnovahd/tvnovahd.m3u8
+#EXTINF:-1 tvg-name="Canal 5 Tigre — General Pacheco" group-title="TV ARGENTINA ABIERTA",Canal 5 Tigre — General Pacheco
+https://videostream.shockmedia.com.ar:19360/cincotv/cincotv.m3u8
+#EXTINF:-1 tvg-name="Canal 2 Mar del Plata (720p)" group-title="TV ARGENTINA ABIERTA",Canal 2 Mar del Plata (720p)
+https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
+#EXTINF:-1 tvg-name="Canal 2 Misiones (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 2 Misiones (1080p)
+https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
+#EXTINF:-1 tvg-name="Itel TV Canal 2" group-title="TV ARGENTINA ABIERTA",Itel TV Canal 2
+https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
+#EXTINF:-1 tvg-name="Telpin TV Canal 2 HD (1080p)" group-title="TV ARGENTINA ABIERTA",Telpin TV Canal 2 HD (1080p)
+https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
+#EXTINF:-1 tvg-name="Canal 3 Arroyito (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 3 Arroyito (1080p)
+https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
+#EXTINF:-1 tvg-name="Canal 3 La Pampa (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 3 La Pampa (1080p)
+https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 3 Las Heras (720p)" group-title="TV ARGENTINA ABIERTA",Canal 3 Las Heras (720p)
+https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 3 Tacural" group-title="TV ARGENTINA ABIERTA",Canal 3 Tacural
+http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Canal 4 Jujuy (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 4 Jujuy (1080p)
+https://5cd577a3dd8ec.streamlock.net/CAMARAS/live4/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Canal 4 Posadas (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 4 Posadas (1080p)
+https://iptv.ixfo.com.ar:30443/live-HD/C4POS/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Canal 4 San Juan (576p)" group-title="TV ARGENTINA ABIERTA",Canal 4 San Juan (576p)
+https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 4 Villa Dolores" group-title="TV ARGENTINA ABIERTA",Canal 4 Villa Dolores
+https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 5 Del Pueblo [Not 24/7]" group-title="TV ARGENTINA ABIERTA",Canal 5 Del Pueblo [Not 24/7]
+https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 5 Santa Fe (240p)" group-title="TV ARGENTINA ABIERTA",Canal 5 Santa Fe (240p)
+https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 6 Posadas (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 6 Posadas (1080p)
+https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 7 Jujuy (720p)" group-title="TV ARGENTINA ABIERTA",Canal 7 Jujuy (720p)
+https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 7 Neuquen (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 7 Neuquen (1080p)
+https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 7 Salta (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 7 Salta (1080p)
+https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
+#EXTINF:-1 tvg-name="Canal 8 Mar del Plata (720p) [Not 24/7]" group-title="TV ARGENTINA ABIERTA",Canal 8 Mar del Plata (720p) [Not 24/7]
+https://canal8mdq.unpocodeawita.workers.dev
+#EXTINF:-1 tvg-name="Canal 11 de la Costa (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 11 de la Costa (1080p)
+https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
+#EXTINF:-1 tvg-name="Canal 11 Machagai (1080i)" group-title="TV ARGENTINA ABIERTA",Canal 11 Machagai (1080i)
+https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8
+#EXTINF:-1 tvg-name="Lapacho TV Canal 11" group-title="TV ARGENTINA ABIERTA",Lapacho TV Canal 11
+https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Canal 12 Venado Tuerto (1080i)" group-title="TV ARGENTINA ABIERTA",Canal 12 Venado Tuerto (1080i)
+https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8
+#EXTINF:-1 tvg-name="Canal 13 La Rioja (480p)" group-title="TV ARGENTINA ABIERTA",Canal 13 La Rioja (480p)
+http://arcast.net:1935/mp/mp/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 20 Villa Maria (1080p)" group-title="TV ARGENTINA ABIERTA",Canal 20 Villa Maria (1080p)
+https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 34 San Juan" group-title="TV ARGENTINA ABIERTA",Canal 34 San Juan
+https://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Canal 50 Morteros" group-title="TV ARGENTINA ABIERTA",Canal 50 Morteros
+https://online.coopmorteros.coop/canal50/vivo.m3u8
+#EXTINF:-1 tvg-name="TV Canal 72" group-title="TV ARGENTINA ABIERTA",TV Canal 72
+https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 79 La Costa (240p)" group-title="TV ARGENTINA ABIERTA",Canal 79 La Costa (240p)
+https://streamconex.com:19360/lacosta/lacosta.m3u8
+#EXTINF:-1 tvg-name="Canal 79 Mar del Plata" group-title="TV ARGENTINA ABIERTA",Canal 79 Mar del Plata
+https://streamconex.com:19360/mardelplata/mardelplata.m3u8
+#EXTINF:-1 tvg-name="Canal 79 Puan (240p)" group-title="TV ARGENTINA ABIERTA",Canal 79 Puan (240p)
+https://streamconex.com:19360/puan/puan.m3u8
+#EXTINF:-1 tvg-name="Canal 79 Villa Maza" group-title="TV ARGENTINA ABIERTA",Canal 79 Villa Maza
+https://streamconex.com:19360/villamaza/villamaza.m3u8
+#EXTINF:-1 tvg-name="Canal 99 Miramar" group-title="TV ARGENTINA ABIERTA",Canal 99 Miramar
+https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 #EXTINF:-1 tvg-name="RTN (Argentina) (720p) [Not 24/7]" group-title="TV ARGENTINA ABIERTA",RTN (Argentina) (720p) [Not 24/7]
 https://media.neuquen.gov.ar/rtn/television/media.m3u8
 #EXTINF:-1 tvg-name="TV Publica Fueguina (1080p)" group-title="TV ARGENTINA ABIERTA",TV Publica Fueguina (1080p)
 https://nd106.republicaservers.com/hls/c8094/index.m3u8
 
-# ===CANALES INFANTILES/ENTRETENIMIENTO===
+# === CANALES INFANTILES/ENTRETENIMIENTO ===
+#EXTINF:-1 tvg-name="MusicTop (1080p)" group-title="CANALES INFANTILES/ENTRETENIMIENTO",MusicTop (1080p)
+https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 #EXTINF:-1 tvg-name="Discovery Turbo" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Discovery Turbo
 http://38.134.250.110:8000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-name="Cartoonito *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Cartoonito *
@@ -141,21 +219,21 @@ https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
 #EXTINF:-1 tvg-name="HTV" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HTV
 http://45.171.64.30:6060/play/a012/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",Cinemax HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",Cinemax HD
+#EXTINF:-1 tvg-name="Cinemax HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Cinemax HD
 https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO HD
+#EXTINF:-1 tvg-name="HBO HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HBO HD
 https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
-#EXTINF:-1 tvg-name="como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="06 - Cine y series",HBO" group-title="CANALES INFANTILES/ENTRETENIMIENTO",como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="06 - Cine y series",HBO
+#EXTINF:-1 tvg-name="HBO" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1 tvg-name="HBO Family" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HBO Family
 http://45.171.64.30:6060/play/a00k/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Family HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Family HD
+#EXTINF:-1 tvg-name="HBO Family HD" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HBO Family HD
 https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
 #EXTINF:-1 tvg-name="HBO 2" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HBO 2
 http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Pop" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Pop
+#EXTINF:-1 tvg-name="HBO Pop" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HBO Pop
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Xtreme" group-title="CANALES INFANTILES/ENTRETENIMIENTO",like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="06 - Cine y series",HBO Xtreme
+#EXTINF:-1 tvg-name="HBO Xtreme" group-title="CANALES INFANTILES/ENTRETENIMIENTO",HBO Xtreme
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 #EXTINF:-1 tvg-name="Universal Premiere *" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Universal Premiere *
 http://187.245.231.226:8000/play/a0oq/index.m3u8
@@ -175,65 +253,257 @@ http://168.196.127.137:6001/play/a097/index.m3u8
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 #EXTINF:-1 tvg-name="Xtrema Cartoons" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Xtrema Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#EXTINF:-1 tvg-name="Ciudad TV Resistencia (720p)" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Ciudad TV Resistencia (720p)
-https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
+#EXTINF:-1 tvg-name="Neo Net Music" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Neo Net Music
+https://panel.host-live.com:19360/8096/8096.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Multivision Federal" group-title="CANALES INFANTILES/ENTRETENIMIENTO",Multivision Federal
+https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
 
-# === FUENTE TVF90 (token fresco, regenerar si caduca) ===
-#EXTINF:-1 tvg-name="ESPN 4" group-title="Deportes TVF90",ESPN 4
-https://8.ftlly.com:443/espn4/mono.m3u8?token=c0f4696fa78bbbf4e528a354162009394a2e59e5-2c-1797302025-1797284025
-#EXTINF:-1 tvg-name="ESPN 5" group-title="Deportes TVF90",ESPN 5
-https://1.ftlly.com:443/espn5/mono.m3u8?token=198deabad43ecba771af469e3c86e7f96002be88-3a-1797302025-1797284025
-#EXTINF:-1 tvg-name="ESPN 6" group-title="Deportes TVF90",ESPN 6
-https://4.ftlly.com:443/espn6/mono.m3u8?token=54c0ebe7d756840ac2fcc05b179b23ec5b5b9a96-b3-1797302025-1797284025
-#EXTINF:-1 tvg-name="ESPN 7" group-title="Deportes TVF90",ESPN 7
-https://10.ftlly.com:443/espn7/mono.m3u8?token=022b5b76a064b6563b9976231d7b2829e133a0ab-9d-1797302025-1797284025
-#EXTINF:-1 tvg-name="ESPN Premium" group-title="Deportes TVF90",ESPN Premium
-https://2.ftlly.com:443/espnpremium/mono.m3u8?token=da30f2617cff41e3dc0b5dbb94e53938c45a81c5-cf-1797302025-1797284025
-#EXTINF:-1 tvg-name="ESPN Deportes" group-title="Deportes TVF90",ESPN Deportes
-https://12.ftlly.com:443/espndeportes/mono.m3u8?token=97d29e93133732464ec193565f93e824d3058fd4-2b-1797302026-1797284026
-#EXTINF:-1 tvg-name="Fox Sports" group-title="Deportes TVF90",Fox Sports
-https://11.ftlly.com:443/foxsports/mono.m3u8?token=05662ac47f99379c5e3ebd5c139b0955a0b09f31-c1-1797302026-1797284026
-#EXTINF:-1 tvg-name="Fox Sports 2" group-title="Deportes TVF90",Fox Sports 2
-https://5.ftlly.com:443/foxsports2/mono.m3u8?token=b030ff8b2233a426a4c9a501e046e27e4fed9940-ab-1797302027-1797284027
-#EXTINF:-1 tvg-name="Fox Sports 3" group-title="Deportes TVF90",Fox Sports 3
-https://7.ftlly.com:443/foxsports3/mono.m3u8?token=5eeb3761a8d46cc4f5301e001347708761f608b8-3e-1797302027-1797284027
-#EXTINF:-1 tvg-name="Fox Sports Premium" group-title="Deportes TVF90",Fox Sports Premium
-https://10.ftlly.com:443/foxsportspremium/mono.m3u8?token=1d67ed2a6b79e7b7411c72996d163e25d9c67d05-8f-1797302027-1797284027
-#EXTINF:-1 tvg-name="DSports" group-title="Deportes TVF90",DSports
-https://9.ftlly.com:443/dsports/mono.m3u8?token=975a9a8d61358108e67eef5d9e2827628416a5fb-46-1797302027-1797284027
-#EXTINF:-1 tvg-name="DSports 2" group-title="Deportes TVF90",DSports 2
-https://6.ftlly.com:443/dsports2/mono.m3u8?token=9d7c1f122809b7a67985ae28c05c396fdefab5d4-9b-1797302027-1797284027
-#EXTINF:-1 tvg-name="DSports Plus" group-title="Deportes TVF90",DSports Plus
-https://1.ftlly.com:443/dsportsplus/mono.m3u8?token=9d145451682e4df34e6ea492162e23f7bacb19d2-97-1797302028-1797284028
-#EXTINF:-1 tvg-name="Telemundo AR" group-title="Deportes TVF90",Telemundo AR
-https://2.ftlly.com:443/telemundo/mono.m3u8?token=cf85fe92b04a8219844e40c89dd8e3dd663e4633-34-1797302028-1797284028
-#EXTINF:-1 tvg-name="TUDN" group-title="Deportes TVF90",TUDN
-https://11.ftlly.com:443/tudn/mono.m3u8?token=543566c8db6dc27eb3ee979c27e1ba0994817679-6d-1797302028-1797284028
-#EXTINF:-1 tvg-name="Telefe" group-title="Deportes TVF90",Telefe
-https://8.ftlly.com:443/telefe/mono.m3u8?token=e93203435c6c7d3986af07d86676f7d8b3c3611b-d4-1797302028-1797284028
-#EXTINF:-1 tvg-name="America TV" group-title="Deportes TVF90",America TV
-https://7.ftlly.com:443/americatv/mono.m3u8?token=67ca9ae45d18c0537e4710724467749ae6a31964-c-1797302028-1797284028
-#EXTINF:-1 tvg-name="LaLiga Hypermotion" group-title="Deportes TVF90",LaLiga Hypermotion
-https://1.ftlly.com:443/hypermotion1/mono.m3u8?token=43d63b12da4ef27389e3aa9188888e7c2953c465-fe-1797302028-1797284028
+# === OTROS CANALES (LOCALES, REGIONALES E INTERNACIONALES) ===
+#EXTINF:-1 tvg-name="MovieFlix" group-title="OTROS CANALES",MovieFlix
+https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/e8067c73258cca33e7472c6bd0718ec0ee7bc053/aviso-multicanarg/index.m3u8
+#EXTINF:-1 tvg-name="Latina TV" group-title="OTROS CANALES",Latina TV
+https://stream-gtlc.telecentro.net.ar/hls/latinatvhls/main.m3u8
+#EXTINF:-1 tvg-name="Tierramia TV" group-title="OTROS CANALES",Tierramia TV
+https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8
+#EXTINF:-1 tvg-name="+Perfil" group-title="OTROS CANALES",+Perfil
+https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Colimdo TV" group-title="OTROS CANALES",Colimdo TV
+https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8
+#EXTINF:-1 tvg-name="Teletrak TV" group-title="OTROS CANALES",Teletrak TV
+https://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Garage TV" group-title="OTROS CANALES",Garage TV
+https://stream1.sersat.com/hls/garagetv.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Magic Kids" group-title="OTROS CANALES",Magic Kids
+https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+#EXTINF:-1 tvg-name="Retro Mágico" group-title="OTROS CANALES",Retro Mágico
+https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
+#EXTINF:-1 tvg-name="Locomotion TV" group-title="OTROS CANALES",Locomotion TV
+https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
+#EXTINF:-1 tvg-name="ANIMAX" group-title="OTROS CANALES",ANIMAX
+https://serenotv.com/canal-locomotion.m3u8
+#EXTINF:-1 tvg-name="Anime Zone TV" group-title="OTROS CANALES",Anime Zone TV
+http://animezonetv.net/hls/stream.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Primired (1080p) [Not 24/7]" group-title="OTROS CANALES",Primired (1080p) [Not 24/7]
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Tooncast (1080p)" group-title="OTROS CANALES",Tooncast (1080p)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+#EXTINF:-1 tvg-name="Plim Plim (1080p)" group-title="OTROS CANALES",Plim Plim (1080p)
+http://45.70.168.162:1503/play/a02a/index.m3u8
+#EXTINF:-1 tvg-name="Adult Swim *" group-title="OTROS CANALES",Adult Swim *
+http://187.245.231.226:8000/play/a0tc/index.m3u8
+#EXTINF:-1 tvg-name="Telesur" group-title="OTROS CANALES",Telesur
+http://181.78.211.244:8005/play/a0cc/index.m3u8
+#EXTINF:-1 tvg-name="Telesur HD" group-title="OTROS CANALES",Telesur HD
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+#EXTINF:-1 tvg-name="CNN en Español" group-title="OTROS CANALES",CNN en Español
+https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="ABC TV Paraguay" group-title="OTROS CANALES",ABC TV Paraguay
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
+#EXTINF:-1 tvg-name="France 24 Español" group-title="OTROS CANALES",France 24 Español
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-name="CNN International" group-title="OTROS CANALES",CNN International
+http://168.228.44.241:9997/play/a073/index.m3u8
+#EXTINF:-1 tvg-name="DW Español" group-title="OTROS CANALES",DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-name="BBC News *" group-title="OTROS CANALES",BBC News *
+http://187.245.231.226:8000/play/a0rw/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal South" group-title="OTROS CANALES",Cinecanal South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
+#EXTINF:-1 tvg-name="Kanal D Drama" group-title="OTROS CANALES",Kanal D Drama
+http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+#EXTINF:-1 tvg-name="Film & Arts *" group-title="OTROS CANALES",Film & Arts *
+http://187.245.231.226:8000/play/a0l6/index.m3u8
+#EXTINF:-1 tvg-name="Pasiones *" group-title="OTROS CANALES",Pasiones *
+http://187.245.231.226:8000/play/a0q2/index.m3u8
+#EXTINF:-1 tvg-name="Eurochannel *" group-title="OTROS CANALES",Eurochannel *
+http://187.245.231.226:8000/play/a0n6/index.m3u8
+#EXTINF:-1 tvg-name="HOLA! TV *" group-title="OTROS CANALES",HOLA! TV *
+http://187.245.231.226:8000/play/a0om/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic *" group-title="OTROS CANALES",National Geographic *
+http://187.245.231.226:8000/play/a0lp/index.m3u8
+#EXTINF:-1 tvg-name="Argentinisima Satelital (540p)" group-title="OTROS CANALES",Argentinisima Satelital (540p)
+https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 tvg-name="Food Network" group-title="OTROS CANALES",Food Network
+http://168.196.127.137:6001/play/a09v/index.m3u8
+#EXTINF:-1 tvg-name="Canal Orbe 21 (1080p)" group-title="OTROS CANALES",Canal Orbe 21 (1080p)
+https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
+#EXTINF:-1 tvg-name="24/7 Canal de Noticias (360p)" group-title="OTROS CANALES",24/7 Canal de Noticias (360p)
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+#EXTINF:-1 tvg-name="AlternaTV (720p) [Not 24/7]" group-title="OTROS CANALES",AlternaTV (720p) [Not 24/7]
+https://tv.alterna.ar/web/live.m3u8
+#EXTINF:-1 tvg-name="Beats Radio (480p)" group-title="OTROS CANALES",Beats Radio (480p)
+https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
+#EXTINF:-1 tvg-name="Canal Santa Maria (360p)" group-title="OTROS CANALES",Canal Santa Maria (360p)
+https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
+#EXTINF:-1 tvg-name="Chacra TV (1080p)" group-title="OTROS CANALES",Chacra TV (1080p)
+https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
+#EXTINF:-1 tvg-name="Cumbia Mix (720p)" group-title="OTROS CANALES",Cumbia Mix (720p)
+https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
+#EXTINF:-1 tvg-name="Kpop Mix (720p)" group-title="OTROS CANALES",Kpop Mix (720p)
+https://cloud.tvomix.com/KPOPMIX/index.m3u8
+#EXTINF:-1 tvg-name="La 100 (1080p)" group-title="OTROS CANALES",La 100 (1080p)
+https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
+#EXTINF:-1 tvg-name="LAMIL35 TV (720p)" group-title="OTROS CANALES",LAMIL35 TV (720p)
+https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
+#EXTINF:-1 tvg-name="Mercurio Noticias" group-title="OTROS CANALES",Mercurio Noticias
+https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
+#EXTINF:-1 tvg-name="Neox TV [Not 24/7]" group-title="OTROS CANALES",Neox TV [Not 24/7]
+https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
+#EXTINF:-1 tvg-name="Panc TV (720p) [Not 24/7]" group-title="OTROS CANALES",Panc TV (720p) [Not 24/7]
+https://panctv.ddns.net/hls/ar/live.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Power Max Radio TV (720p)" group-title="OTROS CANALES",Power Max Radio TV (720p)
+https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
+#EXTINF:-1 tvg-name="PowerHD (720p)" group-title="OTROS CANALES",PowerHD (720p)
+https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
+#EXTINF:-1 tvg-name="Quantica TV" group-title="OTROS CANALES",Quantica TV
+https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
+#EXTINF:-1 tvg-name="Radio Conexion Web TV (720p)" group-title="OTROS CANALES",Radio Conexion Web TV (720p)
+https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
+#EXTINF:-1 tvg-name="Radio Realpolitik (720p)" group-title="OTROS CANALES",Radio Realpolitik (720p)
+https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
+#EXTINF:-1 tvg-name="Solive TV" group-title="OTROS CANALES",Solive TV
+https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8
+#EXTINF:-1 tvg-name="TELE 6 (1080p)" group-title="OTROS CANALES",TELE 6 (1080p)
+https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8
+#EXTINF:-1 tvg-name="TIV Television (720p)" group-title="OTROS CANALES",TIV Television (720p)
+https://videohd.live:19360/8008/8008.m3u8
+#EXTINF:-1 tvg-name="Unife TV (720p)" group-title="OTROS CANALES",Unife TV (720p)
+https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
+#EXTINF:-1 tvg-name="Urban Mix (720p)" group-title="OTROS CANALES",Urban Mix (720p)
+https://cloud.tvomix.com/URBANMIX/index.m3u8
+#EXTINF:-1 tvg-name="VIVE TV (1080p)" group-title="OTROS CANALES",VIVE TV (1080p)
+https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
+#EXTINF:-1 tvg-name="Xtrema Accion" group-title="OTROS CANALES",Xtrema Accion
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:-1 tvg-name="Xtrema Cine Clasico" group-title="OTROS CANALES",Xtrema Cine Clasico
+https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
+#EXTINF:-1 tvg-name="Xtrema Terror" group-title="OTROS CANALES",Xtrema Terror
+https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
+#EXTINF:-1 tvg-name="Señal Urbana" group-title="OTROS CANALES",Señal Urbana
+https://stmv1.voxtvhd.com.br/urbanamas/urbanamas/playlist.m3u8
+#EXTINF:-1 tvg-name="La Vitrola Tv HD TV5" group-title="OTROS CANALES",La Vitrola Tv HD TV5
+https://stmvideo6.livecastv.com/vitrola4/vitrola4/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Retroclub" group-title="OTROS CANALES",Retroclub
+https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="ZN Noticias" group-title="OTROS CANALES",ZN Noticias
+https://stmv3.voxtvhd.com.br/znnoticias/znnoticias/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Inminente TV" group-title="OTROS CANALES",Inminente TV
+https://tuvideoonline.com.ar:3673/live/ideasdelcielolive.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Ingenio FM" group-title="OTROS CANALES",Ingenio FM
+https://videostream.shockmedia.com.ar:19360/ingeniofm/ingeniofm.m3u8
+#EXTINF:-1 tvg-name="OKfm 105.7" group-title="OTROS CANALES",OKfm 105.7
+https://streamlov.alsolnet.com/okfm/live/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Canal Provincial (360p)" group-title="OTROS CANALES",Canal Provincial (360p)
+https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
+#EXTINF:-1 tvg-name="Sicardi TV (720p)" group-title="OTROS CANALES",Sicardi TV (720p)
+https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
+#EXTINF:-1 tvg-name="Telecreativa" group-title="OTROS CANALES",Telecreativa
+https://panel.host-live.com:19360/8012/8012.m3u8
+#EXTINF:-1 tvg-name="ABTV Bariloche" group-title="OTROS CANALES",ABTV Bariloche
+https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
+#EXTINF:-1 tvg-name="Aire de Santa Fe (1080p)" group-title="OTROS CANALES",Aire de Santa Fe (1080p)
+https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
+#EXTINF:-1 tvg-name="BVC" group-title="OTROS CANALES",BVC
+https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
+#EXTINF:-1 tvg-name="Cable Imagen Armstrong (540p) [Not 24/7]" group-title="OTROS CANALES",Cable Imagen Armstrong (540p) [Not 24/7]
+https://stream.arcast.com.ar/casse/casse/playlist.m3u8
+#EXTINF:-1 tvg-name="Cadena103.TV (720p)" group-title="OTROS CANALES",Cadena103.TV (720p)
+https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal Showsport (720p)" group-title="OTROS CANALES",Canal Showsport (720p)
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#EXTINF:-1 tvg-name="Canal TDC" group-title="OTROS CANALES",Canal TDC
+https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
+#EXTINF:-1 tvg-name="Canal Universidad" group-title="OTROS CANALES",Canal Universidad
+https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
+#EXTINF:-1 tvg-name="Catamarca TV (720p)" group-title="OTROS CANALES",Catamarca TV (720p)
+https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
+#EXTINF:-1 tvg-name="Celta TV (240p)" group-title="OTROS CANALES",Celta TV (240p)
+https://vivo.solumedia.com:19360/celta/celta.m3u8
+#EXTINF:-1 tvg-name="Chamame TV" group-title="OTROS CANALES",Chamame TV
+https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
+#EXTINF:-1 tvg-name="Correa Radiovision (720p)" group-title="OTROS CANALES",Correa Radiovision (720p)
+https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
+#EXTINF:-1 tvg-name="Cosmos Tv" group-title="OTROS CANALES",Cosmos Tv
+https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
+#EXTINF:-1 tvg-name="Eco TV (1080p)" group-title="OTROS CANALES",Eco TV (1080p)
+https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Litus TV (720p) [Not 24/7]" group-title="OTROS CANALES",Litus TV (720p) [Not 24/7]
+https://edge.enhdtv.com/litustv/index.m3u8
+#EXTINF:-1 tvg-name="Mas FM (720p)" group-title="OTROS CANALES",Mas FM (720p)
+https://vivo.solumedia.com:19360/masfm/masfm.m3u8
+#EXTINF:-1 tvg-name="Misiones Cuatro" group-title="OTROS CANALES",Misiones Cuatro
+https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio TV Neuquen (720p) [Not 24/7]" group-title="OTROS CANALES",Radio TV Neuquen (720p) [Not 24/7]
+https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
+#EXTINF:-1 tvg-name="Radiocanal (1080p)" group-title="OTROS CANALES",Radiocanal (1080p)
+http://204.199.3.2/.m3u8
+#EXTINF:-1 tvg-name="Santa Fe Canal (1080p)" group-title="OTROS CANALES",Santa Fe Canal (1080p)
+https://canalsantaferts.argtelemax.workers.dev
+#EXTINF:-1 tvg-name="Uniteve (720p) [Not 24/7]" group-title="OTROS CANALES",Uniteve (720p) [Not 24/7]
+https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
+#EXTINF:-1 tvg-name="Villa Mantero TV" group-title="OTROS CANALES",Villa Mantero TV
+https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
+#EXTINF:-1 tvg-name="Medios Provincia" group-title="OTROS CANALES",Medios Provincia
+https://stream.arcast.net:4443/mp/mp/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Somos La Pampa" group-title="OTROS CANALES",Somos La Pampa
+https://stream.arcast.com.ar/somosnoticias/somosnoticias/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="TeleJunin" group-title="OTROS CANALES",TeleJunin
+https://videostream.shockmedia.com.ar:19360/telejunin/telejunin.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="UNIRIO" group-title="OTROS CANALES",UNIRIO
+https://audiov-srv2.rec.unrc.edu.ar/hls/stream.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Chaco TV" group-title="OTROS CANALES",Chaco TV
+https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="El 10 TV Salta" group-title="OTROS CANALES",El 10 TV Salta
+https://el10tvstream.digitalnoa.com.ar/memfs/accd8bcb-61b0-416b-bf02-0245cb8267f6_output_0.m3u8?session=HQnDkiiefYtyyMntKPEH8d&PlaylistM3UCL
+#EXTINF:-1 tvg-name="FM Universo" group-title="OTROS CANALES",FM Universo
+https://183.giatvcdn.com/giatv/giatv-universotv/universotv/chunks.m3u8?PlaylistM3UCL
 
-# === LPF PLAY (servicio pago AFA, FairPlay DRM: no reproducible) ===
-#EXTINF:-1 tvg-name="LPF Play 1" group-title="LPF Play (no reproducible)",LPF Play canal 1
-https://emitiendoenvivo.com/lpf/1.m3u8
-#EXTINF:-1 tvg-name="LPF Play 2" group-title="LPF Play (no reproducible)",LPF Play canal 2
-https://emitiendoenvivo.com/lpf/2.m3u8
-#EXTINF:-1 tvg-name="LPF Play 3" group-title="LPF Play (no reproducible)",LPF Play canal 3
-https://emitiendoenvivo.com/lpf/3.m3u8
-#EXTINF:-1 tvg-name="LPF Play 4" group-title="LPF Play (no reproducible)",LPF Play canal 4
-https://emitiendoenvivo.com/lpf/4.m3u8
-#EXTINF:-1 tvg-name="LPF Play 5" group-title="LPF Play (no reproducible)",LPF Play canal 5
-https://emitiendoenvivo.com/lpf/5.m3u8
-#EXTINF:-1 tvg-name="LPF Play 6" group-title="LPF Play (no reproducible)",LPF Play canal 6
-https://emitiendoenvivo.com/lpf/6.m3u8
-#EXTINF:-1 tvg-name="LPF Play 7" group-title="LPF Play (no reproducible)",LPF Play canal 7
-https://emitiendoenvivo.com/lpf/7.m3u8
-#EXTINF:-1 tvg-name="LPF Play 8" group-title="LPF Play (no reproducible)",LPF Play canal 8
-https://emitiendoenvivo.com/lpf/8.m3u8
-#EXTINF:-1 tvg-name="LPF Play 9" group-title="LPF Play (no reproducible)",LPF Play canal 9
-https://emitiendoenvivo.com/lpf/9.m3u8
-#EXTINF:-1 tvg-name="LPF Play 10" group-title="LPF Play (no reproducible)",LPF Play canal 10
-https://emitiendoenvivo.com/lpf/10.m3u8
+# === DEPORTES TVF90 (token fresco ~4 h; regenerar con REGENERAR-ENLACES-DEPORTES.py) ===
+#EXTINF:-1 tvg-name="TyC Sports" group-title="DEPORTES",TyC Sports
+https://12.ftlly.com:443/tycsports/mono.m3u8?token=bae5687cc33d509d34cdd95fa8e5dfb3f6f02fe1-f6-1797360786-1797342786
+#EXTINF:-1 tvg-name="TNT Sports (Argentina)" group-title="DEPORTES",TNT Sports (Argentina)
+https://5.ftlly.com:443/tntsports/mono.m3u8?token=0ae37bd78556f5f858d41d0b0066e4416f5b8a46-cf-1797360786-1797342786
+#EXTINF:-1 tvg-name="TNT Sports Chile" group-title="DEPORTES",TNT Sports Chile
+https://11.ftlly.com:443/tntsportschile/mono.m3u8?token=567a8f73a1ce19a70cbf53d42ec731b07136a143-ca-1797360786-1797342786
+#EXTINF:-1 tvg-name="ESPN" group-title="DEPORTES",ESPN
+https://5.ftlly.com:443/espn/mono.m3u8?token=1cdfd0bbb8522415415e81f6eeddfd006f6aee6e-8b-1797360786-1797342786
+#EXTINF:-1 tvg-name="ESPN 2" group-title="DEPORTES",ESPN 2
+https://7.ftlly.com:443/espn2/mono.m3u8?token=8c1cc1094b19fc92ed9ff37ee8891458b753db98-49-1797360787-1797342787
+#EXTINF:-1 tvg-name="ESPN 3" group-title="DEPORTES",ESPN 3
+https://1.ftlly.com:443/espn3/mono.m3u8?token=38dd3d10a089fc2e982fa4068a824c7106b032ae-30-1797360786-1797342786
+#EXTINF:-1 tvg-name="ESPN 4" group-title="DEPORTES",ESPN 4
+https://10.ftlly.com:443/espn4/mono.m3u8?token=e19ee4c336b67d9142ceddc923bcd269670e1e86-a3-1797360788-1797342788
+#EXTINF:-1 tvg-name="ESPN 5" group-title="DEPORTES",ESPN 5
+https://1.ftlly.com:443/espn5/mono.m3u8?token=2c2c2380936c8d27d05564304631a144e03da6f8-80-1797360788-1797342788
+#EXTINF:-1 tvg-name="ESPN 6" group-title="DEPORTES",ESPN 6
+https://14.ftlly.com:443/espn6/mono.m3u8?token=f30696d293b40c32363b2acb159555de76d79034-87-1797360788-1797342788
+#EXTINF:-1 tvg-name="ESPN 7" group-title="DEPORTES",ESPN 7
+https://13.ftlly.com:443/espn7/mono.m3u8?token=a425372f5c2a30ea78092326e82c58b795afc0e9-47-1797360788-1797342788
+#EXTINF:-1 tvg-name="ESPN Premium" group-title="DEPORTES",ESPN Premium
+https://9.ftlly.com:443/espnpremium/mono.m3u8?token=cd61d3fe558cc9de10fccc194b80cd240310b298-20-1797360788-1797342788
+#EXTINF:-1 tvg-name="ESPN Deportes" group-title="DEPORTES",ESPN Deportes
+https://10.ftlly.com:443/espndeportes/mono.m3u8?token=b6898d53bc8bd787d888ab4d4335af6162744c1f-4-1797360788-1797342788
+#EXTINF:-1 tvg-name="Fox Sports" group-title="DEPORTES",Fox Sports
+https://12.ftlly.com:443/foxsports/mono.m3u8?token=224e486335aa07c089f1930edd3a21784a76fe59-2-1797360789-1797342789
+#EXTINF:-1 tvg-name="Fox Sports 2" group-title="DEPORTES",Fox Sports 2
+https://6.ftlly.com:443/foxsports2/mono.m3u8?token=d190cda56bd29594b5646c21e87e35c94f439b23-ed-1797360789-1797342789
+#EXTINF:-1 tvg-name="Fox Sports 3" group-title="DEPORTES",Fox Sports 3
+https://12.ftlly.com:443/foxsports3/mono.m3u8?token=3edbe0815a4bd979a7a2dccf4dfdbb2effa19cc7-ea-1797360789-1797342789
+#EXTINF:-1 tvg-name="Fox Sports Premium" group-title="DEPORTES",Fox Sports Premium
+https://1.ftlly.com:443/foxsportspremium/mono.m3u8?token=f20dd433c4e629737d80b36c3c3937209e4a6f33-c1-1797360789-1797342789
+#EXTINF:-1 tvg-name="DSports" group-title="DEPORTES",DSports
+https://11.ftlly.com:443/dsports/mono.m3u8?token=fe81e57a4baee296529065499aa60a892719380f-f2-1797360789-1797342789
+#EXTINF:-1 tvg-name="DSports 2" group-title="DEPORTES",DSports 2
+https://1.ftlly.com:443/dsports2/mono.m3u8?token=e51cc7ddb2ab01c44138e0effb57337bb10bf86b-62-1797360789-1797342789
+#EXTINF:-1 tvg-name="DSports Plus" group-title="DEPORTES",DSports Plus
+https://5.ftlly.com:443/dsportsplus/mono.m3u8?token=3c4e2a8633e98db53bdc710355283382f537b853-2d-1797360790-1797342790
+#EXTINF:-1 tvg-name="Telemundo AR" group-title="DEPORTES",Telemundo AR
+https://14.ftlly.com:443/telemundo/mono.m3u8?token=a2351ad67da29475130f7a27e4560af0c89284a9-4c-1797360790-1797342790
+#EXTINF:-1 tvg-name="TUDN" group-title="DEPORTES",TUDN
+https://8.ftlly.com:443/tudn/mono.m3u8?token=cfc417f9f9ab50cac1657afb98b9e78eef4633cc-75-1797360790-1797342790
+#EXTINF:-1 tvg-name="Telefe" group-title="DEPORTES",Telefe
+https://13.ftlly.com:443/telefe/mono.m3u8?token=c774d0d5ec236d0cc64f9fb4472c0b47198b39dd-44-1797360790-1797342790
+#EXTINF:-1 tvg-name="America TV" group-title="DEPORTES",America TV
+https://9.ftlly.com:443/americatv/mono.m3u8?token=318a61a19d4328dbb2a0444a41d7dd00b8c936cd-32-1797360790-1797342790
+#EXTINF:-1 tvg-name="LaLiga Hypermotion" group-title="DEPORTES",LaLiga Hypermotion
+https://8.ftlly.com:443/hypermotion1/mono.m3u8?token=18a700280cc402f0caa6b4e7e05b1db46bc59ff8-28-1797360791-1797342791

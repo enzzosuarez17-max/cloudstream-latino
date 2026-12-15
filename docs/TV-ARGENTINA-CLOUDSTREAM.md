@@ -1,54 +1,39 @@
-# 🇦🇷 TV DIGITAL ARGENTINA + PACK FÚTBOL EN CLOUDSTREAM
+# TV ARGENTINA + DEPORTES EN CLOUDSTREAM
 
-## LISTA PÚBLICA VERIFICADA (224 canales)
-```
-https://iptv-org.github.io/iptv/countries/ar.m3u
-```
+## Archivo
 
-## QUÉ INCLUYE (verificado uno por uno)
+`listas/TV-ARGENTINA-LPFPLAY.m3u` — **248 canales** en total:
 
-### Pack fútbol completo
-| Canal | Calidad |
-|---|---|
-| TyC Sports | 1080p |
-| TNT Sports (Argentina) | — |
-| TNT Sports Premium Argentina | 1080p HD |
-| ESPN (Latinoamérica Argentina) | — |
-| ESPN 2 Latinoamérica Argentina | — |
-| ESPN 3 Latinoamérica Argentina | — |
-| ESPN Premium | 1080p |
-| Fox Sports | 1080p / HD |
-| DeporTV | 1080p |
-| FIFA+ Hispanic America | 720p |
+| Grupo | Canales | Origen |
+|---|---:|---|
+| DEPORTES | 38 | 14 estables (DarkCristian) + 24 con token tvf90 (~4 h) |
+| TV ARGENTINA ABIERTA | 64 | enlaces estables (DarkCristian) |
+| CANALES INFANTILES/ENTRETENIMIENTO | 47 | enlaces estables (DarkCristian) |
+| OTROS CANALES (LOCALES, REGIONALES E INTERNACIONALES) | 99 | enlaces estables (DarkCristian) |
 
-### TV digital argentina (abierta)
-El Trece (1080p) · Telefe (1080p) · Telefe Buenos Aires (1080p) ·
-América TV (720p) · Canal 26 (1080p) · A24 (1080p) ·
-TV Pública · Canal 9 (Link, Litoral, Resistencia, Río Cuarto) ·
-Canal 13 (Jujuy, La Rioja, San Luis) · C5N · Crónica
+Incluye TyC Sports, TNT Sports, ESPN 1-7 + Premium, Fox Sports, DSports, Telefe,
+El Trece, América TV, TV Pública, Canal 26, A24, C5N, TN, canales infantiles,
+señales locales/regionales y canales internacionales en español.
 
-### Canales locales/regionales
-Canal 2 Ushuaia · Canal 2 Gualeguay · Canal 2 Misiones · Canal 2 Mar del Plata ·
-Canal 3 Arroyito · Canal 3 La Pampa · Canal 3 Pinamar · ABTV Bariloche ·
-Cadena 103 · Bravo TV · Canal 79 (varias localidades) ... y más
+**No incluye LPF Play**: su señal usa DRM FairPlay y no es reproducible en CloudStream.
+Los partidos de Primera se ven por TyC Sports y TNT Sports Premium, que sí están en la lista.
 
-### Internacionales (latinoamérica)
-Disney Channel · Disney Jr · Cartoon Network · Nickelodeon · Discovery ·
-History · AXN · AMC · FX · TNT Series · Comedy Central · E! · Lifetime · MTV
+## Cómo usarla
 
-## ⚠️ LPF PLAY
-LPF Play (el streaming oficial de la Liga Profesional) **no está en esta lista**
-porque es un servicio pago aparte. Pero los partidos de Primera División se
-emiten por **TyC Sports** y **TNT Sports Premium**, que SÍ están incluidos.
+1. Tener instalado el plugin `M3UPlaylistPlayerProvider`.
+2. En sus ajustes, pegar el enlace privado de `TV-ARGENTINA-LPFPLAY.m3u`
+   (con `|Authorization=Bearer <token>`, ver `ENLACES-PRIVADOS-CLOUDSTREAM.txt` en tu PC).
+3. Playlist Name: `TV Argentina` → **Add Playlist** → **Save & Restart App**.
 
-## INSTALACIÓN
+## Importante sobre los tokens tvf90
 
-1. Repo (del mega-repo):
-   https://raw.githubusercontent.com/admknight/CloudstreamExtensions/master/repo.json
+Los 24 canales del grupo "Deportes TVF90" usan enlaces `*.ftlly.com` con token que dura
+aproximadamente 4 horas. Cuando caduquen, esos 24 canales pueden dejar de cargar;
+los otros 224 canales estables siguen funcionando igual. Al 15-dic-2026 se generó y
+verificó la lista completa.
 
-2. Instalar plugin: `M3UPlaylistPlayerProvider` (o `IPTV`)
+## Otras listas públicas (opcionales)
 
-3. En ajustes del plugin, pegar:
-   https://iptv-org.github.io/iptv/countries/ar.m3u
-
-4. Listo → aparecen los 224 canales en la sección TV en vivo
+- `https://raw.githubusercontent.com/DarkCristian/IPTV-Argentina-MPV/main/argentina.m3u` (270 entradas)
+- `https://iptv-org.github.io/iptv/countries/ar.m3u` (Argentina, iptv-org)
+- `https://iptv-org.github.io/iptv/index.m3u` (mundial, iptv-org)
