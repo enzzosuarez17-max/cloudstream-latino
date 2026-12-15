@@ -20,7 +20,7 @@ Todas las entradas tienen `tvg-logo` (portada del título o de la serie). Los ep
 
 1. Se juntan las películas `ORIGINALES NETFLIX` de `PELIS-LATINO.m3u`, `MP4-PUBLICOS-ZEDFLIX.m3u` y `MP4-PUBLICOS-HOGARTV.m3u`, sin repetir títulos.
 2. Se toman las series con categoría `ORIGINALES NETFLIX` de `zedflix.json` y `hogartv.json` (650 nombres únicos).
-3. Se busca cada nombre entre las series del panel Stalker (2.805; agregados Casados con hijos (2005) (Argentina) y Peaky Blinders (2013)). **618 tienen episodios con link directo**; 32 nombres quedaron afuera porque nuestras fuentes no tienen un episodio reproducible (no se inventaron links).
+3. Se busca cada nombre entre las series del panel Stalker (2.829; agregados Casados con hijos (2005) (Argentina), Peaky Blinders (2013) y 24 series verificadas de Matnos). **618 tienen episodios con link directo**; 32 nombres quedaron afuera porque nuestras fuentes no tienen un episodio reproducible (no se inventaron links).
 4. Se genera el M3U con `tvg-logo` y `group-title` por temporada.
 
 Generador: `C:\Users\Usuario\AppData\Local\Temp\opencode\lpf\build_netflix_m3u.py`. El detalle de los 32 títulos sin link está en `C:\Users\Usuario\Downloads\netflix_series_match.json`.
