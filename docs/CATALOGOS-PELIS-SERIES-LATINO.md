@@ -52,8 +52,8 @@ GET  /api/series/<id>/seasons/<n>/episodes/<e>/stream -> link del episodio
 ```
 
 Catálogos guardados:
-- `catalogos/zedflix.json`: 6.032 películas (de 13.714 en la API) + 3.055 series (completas), con `poster` y `fondo`.
-- `catalogos/hogartv.json`: 580 películas (de 11.537 en la API) + 2.721 series (completas), con `poster` y `fondo`.
+- `catalogos/zedflix.json`: **9.884 películas (100% del catálogo, antes 6.032 de 13.714) + 2.745 series (completas)**, con `poster`, `fondo`, sinopsis, género, año y rating.
+- `catalogos/hogartv.json`: 580 películas (de 11.537 en la API) + 2.721 series (completas), con `poster` y `fondo`. La cuenta de prueba caducó el 15-dic-2026, por eso quedó parcial; el catálogo completo está en Zedflix.
 - Las películas de estos catálogos son parciales porque las APIs limitaron las descargas; el catálogo completo de películas está en `stalker-latino.json` y `PELIS-LATINO.m3u`.
 
 ### MP4 públicos sin cuenta
@@ -75,6 +75,9 @@ CloudStream no carga estos JSON como catálogo ni como repositorio: usa las list
 - `catalogos/plugin/LatinoCatalog.cs3`: plugin para CloudStream que muestra Series → Temporadas → Episodios con nombre, sinopsis, imagen y puntaje, y Películas con póster/fondo/sinopsis.
 - `catalogos/plugin/series.json`, `peliculas.json` y `e/00.json`…`e/63.json`: catálogo compacto (50,9 MB) con 2.840 series / 112.247 episodios y 11.148 películas (110.246 episodios con sinopsis, 110.892 con imagen, 64.780 con puntaje).
 - Instalación: copiar el `.cs3` a `/sdcard/Cloudstream3/plugins/` y reiniciar CloudStream; luego en los ajustes del plugin pegar el token de GitHub (se guarda solo en el dispositivo, SharedPreferences `LatinoCatalogPrefs`).
+
+### Flujo TV (BlueStacks)
+La app `com.android.mgandroid` de BlueStacks (Flujo TV) quedó **sin servidor**: su único backend (`adfereredadasww.ai`) no resuelve en DNS, así que no se puede sacar contenido de ahí. Lo mismo pasa con el dominio alternativo del APK. Se deja constancia para no reintentar sin motivo.
 
 ## 4. Notas honestas
 

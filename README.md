@@ -13,7 +13,7 @@ Listas **M3U** de **películas y series** en español latino para CloudStream, c
 | `listas/` | `MP4-PUBLICOS-ZEDFLIX.m3u` | 1.224 películas MP4 directas (sin cuenta), todas con `tvg-logo` |
 | `listas/` | `MP4-PUBLICOS-HOGARTV.m3u` | 160 películas MP4 directas (sin cuenta), todas con `tvg-logo` |
 | `catalogos/` | `stalker-latino.json` | 11.148 pelis + 2.840 series + 1.137 canales, con `link`, `poster` y `fondo` |
-| `catalogos/` | `zedflix.json` | 6.032 pelis + 3.055 series (catálogo API Zedflix) con `poster` y `fondo` |
+| `catalogos/` | `zedflix.json` | **9.884 pelis + 2.745 series** (catálogo API completo de Zedflix) con `poster`, `fondo` y sinopsis |
 | `catalogos/` | `hogartv.json` | 580 pelis + 2.721 series (catálogo API HogarTV) con `poster` y `fondo` |
 | `catalogos/` | `fuentes.json` | Índice de las 7 fuentes |
 | `docs/` | `INSTALACION-CLOUDSTREAM.txt` | Guía de instalación paso a paso (solo pelis y series) |
