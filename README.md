@@ -7,7 +7,7 @@ Listas **M3U** de **películas y series** en español latino para CloudStream, c
 | Carpeta | Archivo | Contenido |
 |---|---|---|
 | `listas/` | `PELIS-LATINO.m3u` | 11.148 películas (11.070 en 59 categorías del panel Stalker Latino + 78 extra verificado de PS3FLIX/archive.org), todas con `tvg-logo` (portada) |
-| `listas/` | `SERIES-LATINO.m3u` | 112.377 episodios de 2.840 series. nombres completos y **organizados por serie y temporada** (9.364 grupos). todos con `tvg-logo`. Incluye **Casados con hijos (2005) (Argentina)** completa (212 episodios: T1 137 + T2 75), las versiones **(1987) (EE.UU.)** y **(2004) (Colombia)** desambiguadas, y **Peaky Blinders (2013)** completa en español latino (36 episodios, 6 temporadas; h264 1280x692/720 a 1920x960, audio en español verificado). Además incluye 24 series verificadas del índice Matnos no duplicadas (566 episodios en español latino; p. ej. Daria, Narcos: Colombia, Física o Química, Ciencia Traviesa, Okupas y Mujeres Asesinas) y 11 series completas verificadas de PS3FLIX (381 episodios: How I Met Your Mother, El buen doctor, Andi Mack, Santa Clarita Diet, Oscuro deseo, Nicky Jam: El ganador, iCarly (2021), Locke & Key, Guau que amigo, What If...? y Hawkeye: Ojo de Halcón). Los Simpson quedaron solo con episodios de 480p o más (632 episodios en 30 temporadas; se quitaron las temporadas 8, 10, 15–19 y 21 por estar en 352–384p, y 2 capítulos de la T9) |
+| `listas/` | `SERIES-LATINO.m3u` | 112.247 episodios de 2.840 series. nombres completos y **organizados por serie y temporada** (9.364 grupos). todos con `tvg-logo`. Incluye **Casados con hijos (2005) (Argentina)** completa (212 episodios: T1 137 + T2 75), las versiones **(1987) (EE.UU.)** y **(2004) (Colombia)** desambiguadas, y **Peaky Blinders (2013)** completa en español latino (36 episodios, 6 temporadas; h264 1280x692/720 a 1920x960, audio en español verificado). Además incluye 24 series verificadas del índice Matnos no duplicadas (566 episodios en español latino; p. ej. Daria, Narcos: Colombia, Física o Química, Ciencia Traviesa, Okupas y Mujeres Asesinas) y 11 series completas verificadas de PS3FLIX (381 episodios: How I Met Your Mother, El buen doctor, Andi Mack, Santa Clarita Diet, Oscuro deseo, Nicky Jam: El ganador, iCarly (2021), Locke & Key, Guau que amigo, What If...? y Hawkeye: Ojo de Halcón). Los Simpson quedaron solo con episodios de 480p o más (502 episodios en 24 temporadas: T1–T7 y T22–T38; se quitaron las temporadas 8 a 21 por estar en 240–384p o ~300 kbps) |
 | `listas/` | `NETFLIX-LATINO.m3u` | **Netflix**: 882 películas + 618 series / 12.043 episodios, organizado por temporada, con portada |
 | `listas/` | `NETFLIX-SERIES-LATINO.m3u` | **Netflix solo series**: 614 series / 12.043 episodios (sin películas), por temporada, con portada |
 | `listas/` | `MP4-PUBLICOS-ZEDFLIX.m3u` | 1.224 películas MP4 directas (sin cuenta), todas con `tvg-logo` |
@@ -21,6 +21,8 @@ Listas **M3U** de **películas y series** en español latino para CloudStream, c
 | `docs/` | `CATALOGOS-PELIS-SERIES-LATINO.md` | Detalle de fuentes y endpoints |
 | `docs/` | `FUENTES-JSON-STREAMING.md` | Fuentes JSON y listas públicas |
 | `docs/` | `REPOSITORIOS-PUBLICOS-NETFLIX.md` | Repos públicos opcionales para Netflix/OTT (AllForU, Cloudy-Latino) |
+| `catalogos/plugin/` | `LatinoCatalog.cs3` | **Plugin propio** para CloudStream: muestra Series → Temporadas → Episodios con nombre, sinopsis, imagen y puntaje; también Películas. Con token de GitHub en sus ajustes |
+| `catalogos/plugin/` | `series.json`, `peliculas.json`, `e/00.json`…`e/63.json` | Catálogo compacto que lee el plugin (2.840 series / 112.247 episodios y 11.148 películas; 50,9 MB). Lo sirve este repo privado con tu token |
 | `extras-tv/` | — | **TV aparte (opcional, no forma parte de las listas de pelis/series)**: `CANALES-LATINO.m3u`, `TV-ARGENTINA-LPFPLAY.m3u` y su doc |
 
 ## Cómo cargar las listas en CloudStream
@@ -55,11 +57,23 @@ No cargues las de `extras-tv/` si solo querés películas y series.
 
 Para películas/series por API (sin M3U) se puede usar `BUSCADOR-PELIS.py` en tu PC.
 
+## Plugin propio "Catálogo Latino" (series organizadas por temporada, con nombre y sinopsis)
+
+El plugin `M3UPlaylistPlayerProvider` muestra cada episodio como una tarjeta suelta, sin agrupar por serie/temporada ni mostrar sinopsis. Para eso está el plugin propio **`LatinoCatalog`** (`catalogos/plugin/LatinoCatalog.cs3`):
+
+1. Copiar `LatinoCatalog.cs3` a la carpeta `/sdcard/Cloudstream3/plugins/` del dispositivo (en MuMu Player ya quedó instalado) y reiniciar CloudStream. Si tu versión lo permite, también se puede abrir el `.cs3` para instalarlo desde el administrador de archivos.
+2. En CloudStream: Ajustes → Extensiones/Plugins → **Catálogo Latino** → abrir sus ajustes → pegar el **token de GitHub** y tocar **Guardar**. El token se guarda solo en ese dispositivo (`LatinoCatalogPrefs`), no va dentro del plugin.
+3. En el inicio, elegir el proveedor **Catálogo Latino** (Series / Películas). Al abrir una serie aparecen sus **temporadas** y, dentro, cada **episodio con nombre, sinopsis, imagen y puntaje**; al abrir una película, su póster, fondo, sinopsis y géneros.
+4. El catálogo que lee el plugin está en `catalogos/plugin/` de este repo y se descarga con el token (por eso el repo sigue siendo privado). Son 2.840 series / 112.247 episodios y 11.148 películas; **110.246 episodios tienen sinopsis** (el resto no venía con sinopsis en el panel), **110.892 tienen imagen** y 64.780 tienen puntaje.
+5. Los enlaces de reproducción son los mismos del panel Stalker Latino que usan las listas M3U; el plugin no cambia la calidad ni recodifica el video.
+
+Las listas M3U siguen funcionando igual; el plugin es adicional y es el recomendado para ver series por temporada con su información.
+
 ## Portadas y fondos
 
 - **Portadas (`tvg-logo`)**: las 5 listas M3U tienen portada en el 100% de sus entradas. En CloudStream se ven en las tarjetas y en la imagen destacada del inicio.
 - **Fondos (`fondo`)**: todos los JSON de `catalogos/` traen `poster` y `fondo` (backdrop) para cada película y serie. Si la fuente no tenía backdrop, `fondo` usa el póster como respaldo para que ningún título quede sin imagen.
-- **Límite del plugin**: `M3UPlaylistPlayerProvider` (v22) solo lee `tvg-logo` de un M3U; no lee un atributo de fondo aparte. Por eso en CloudStream se muestra la portada como imagen de la tarjeta y del inicio, pero no un fanart horizontal separado por título. Los fondos quedan guardados en los JSON para consulta o para un plugin propio que los use.
+- **Límite del plugin**: `M3UPlaylistPlayerProvider` (v22) solo lee `tvg-logo` de un M3U; no lee un atributo de fondo aparte. Por eso en CloudStream se muestra la portada como imagen de la tarjeta y del inicio, pero no un fanart horizontal separado por título. Los fondos quedan guardados en los JSON; el plugin propio **Catálogo Latino** sí usa el póster y el fondo de `catalogos/plugin/` (no los lee de la M3U).
 
 ## Seguridad
 
@@ -75,4 +89,4 @@ Para películas/series por API (sin M3U) se puede usar `BUSCADOR-PELIS.py` en tu
 - Los catálogos JSON de Zedflix y HogarTV son **parciales** en películas (6.032 de 13.714 y 580 de 11.537) porque sus APIs limitaron las descargas; las series sí están completas. El catálogo completo de películas/series está en `stalker-latino.json` y en las listas M3U.
 - En `stalker-latino.json`, 720 películas y 6 series no tenían `backdrop_path` en la fuente y usan su póster como `fondo`; en `zedflix.json`/`hogartv.json` pasa lo mismo con algunos pocos títulos sin `backdrop_url`.
 - `extras-tv/` queda aparte como archivo opcional; no se usa para las listas de películas y series.
-- CloudStream no lee JSON de catálogos directamente: usa las listas M3U de `listas/` con el plugin M3U.
+- CloudStream no lee los JSON de catálogos por sí solo: con el plugin M3U se usan las listas de `listas/`; con el plugin propio `LatinoCatalog` se usa el catálogo compacto de `catalogos/plugin/`.
