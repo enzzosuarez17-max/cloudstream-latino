@@ -7,8 +7,8 @@
  "actualizado": "2026-12-15",
  "totales": {
   "peliculas": 11070,
-  "series": 2829,
-  "episodios": 112176,
+  "series": 2840,
+  "episodios": 112557,
   "canales": 1137
  },
  "categorias_peliculas": [
@@ -824126,6 +824126,2620 @@
     }
    ],
    "fondo": "https://archive.org/download/okupas_202004/okupas.jpg"
+  },
+  {
+   "nombre": "Andi Mack (2017)",
+   "anio": "2017",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/241/604000.jpg",
+   "plot": "Andi Mack is a contemporary, coming-of-age story about a relatable girl who's trying to determine where she fits in and the many amazing ways she can live her life. Andi has been raised to live on the safe side, but on her 13th birthday, a revelation jumpstarts her path of self-discovery. At every twist and turn, she's anchored by a loving albeit complicated family and her loyal best friends, Cyrus and Buffy. Along the way, she learns that sometimes the unexpected is what truly makes life great.",
+   "temporadas": [
+    1,
+    2
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Andi Mack (2017) - S01E01",
+     "link": "http://archive.org/download/nueve_20190820/1.mp4",
+     "desc": "Andi's world turns upside down when her older sister, Bex, returns home on her 13th birthday and / Andi Mack has been raised to live on the safe side, but on her 13th birthday a revelation jumpstarts her path to self-discovery. At every twist and turn, she's anchored by her loving albeit complicated family and her loyal best friends, Cyrus and Buffy. Andi's life is further complicated by the arrival of her older sister, Bex, who has a secret that changes both their lives forever. As she determin"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Andi Mack (2017) - S01E02 - Fuera de la caja",
+     "link": "http://archive.org/download/nueve_20190820/2.mp4",
+     "desc": "Andi decides to keep the news about Bex a secret."
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Andi Mack (2017) - S01E03 - Shhh!",
+     "link": "http://archive.org/download/nueve_20190820/3.mp4",
+     "desc": "Against Celia's wishes, Bex convinces Andi to stay up late to watch a scary movie; and when Andi falls asleep in class the next day, she receives detention and then misses the Space Otters game. Meanwhile, Buffy joins the track team and is determined to win."
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Andi Mack (2017) - S01E04 - Bailando en la oscuridad",
+     "link": "http://archive.org/download/nueve_20190820/4.mp4",
+     "desc": "Ham takes Celia on a weekend getaway, so Bex emboldens Andi to host her first-ever dance party at the house – and then Amber shows up, dampening Andi's big night. Buffy meets Marty, a guy from the school track team."
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Andi Mack (2017) - S01E05 - No se trata de ti",
+     "link": "http://archive.org/download/nueve_20190820/5.mp4",
+     "desc": "Ham works to convince Bex to contact Bowie and tell him the truth; Andi's frustration boils over when she discovers that Buffy has secretly been confiding in Bex instead of her. Meanwhile, Cyrus double-dates with Jonah Beck, Amber and her friend Iris."
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Andi Mack (2017) - S01E06 - Ella dijo ella dijo",
+     "link": "http://archive.org/download/nueve_20190820/6.mp4",
+     "desc": "Buffy and Cyrus convince Andi to tell Jonah the truth about Amber, but it leads to Andi feeling humiliated. Bex lets Andi stay home from school and they get an unexpected visitor."
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Andi Mack (2017) - S01E07 - Influencia paterna",
+     "link": "http://archive.org/download/nueve_20190820/7.mp4",
+     "desc": "Celia forces Andi to go to school instead of going on a fun adventure; Andi learns something important about Jonah and Amber."
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Andi Mack (2017) - S01E08 - Condiciones bochornosas",
+     "link": "http://archive.org/download/nueve_20190820/8.mp4",
+     "desc": "Andi yearns for time to herself after catching someone snooping through her laptop; Cyrus is challenged by a text from Jonah Beck and enlists Buffy's help."
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Andi Mack (2017) - S01E09 - Se esta convirtiendo en ti",
+     "link": "http://archive.org/download/nueve_20190820/9.mp4",
+     "desc": "When Jonah asks Andi for help picking out a birthday gift for his girlfriend, Amber, Andi enlists the help of Bex. "
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Andi Mack (2017) - S01E10 - Hogar lejos del hogar",
+     "link": "http://archive.org/download/nueve_20190820/10.mp4",
+     "desc": "Andi and Bex struggle to get comfortable with their new living arrangement; Cyrus thinks Iris has dumped him so he enlists Buffy to fill in as his date. "
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Andi Mack (2017) - S01E11 - żLo éramos?",
+     "link": "http://archive.org/download/nueve_20190820/11.mp4",
+     "desc": "Bex encourages Andi to stand up for herself and challenge an unreasonable new dress code, so Andi, Buffy and Cyrus practice their newfound empowerment and start a protest."
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Andi Mack (2017) - S01E12 - La mejor sorpresa",
+     "link": "http://archive.org/download/nueve_20190820/12.mp4",
+     "desc": "Amber fails to defend Jonah Beck when her friends mock his Space Otters team, causing Jonah to turn to Andi. Meanwhile, Andi is convinced Bex and Bowie are destined to be together."
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Andi Mack (2017) - S02E01 - Ey żQuién quiere pizza?",
+     "link": "http://archive.org/download/dies_20190820/1.mp4",
+     "desc": "Andi encourages Bowie to plan a future with Bex; Cyrus introduces his girlfriend, Iris, to Andi and Buffy; Jonah invites Andi to the Space Otters' party. "
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Andi Mack (2017) - S02E02 - Ańo Nuevo Chino",
+     "link": "http://archive.org/download/dies_20190820/2.mp4",
+     "desc": "Andi invites Jonah to her Chinese New Year celebration, which gets awkward when Celia's sister, Aunt Mei, visits; Buffy signs up for the boys' basketball team tryouts. "
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Andi Mack (2017) - S02E03 - Amigos así",
+     "link": "http://archive.org/download/dies_20190820/3.mp4",
+     "desc": "Andi tries to convince her friends to find a new hangout spot to avoid Amber; Buffy tries out for the boys' basketball team. "
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Andi Mack (2017) - S02E04 - Mamá",
+     "link": "http://archive.org/download/dies_20190820/4.mp4",
+     "desc": "Andi learns more about her past on the anniversary of the day Bex left home; Jonah attempts to teach Cyrus how to skateboard. "
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Andi Mack (2017) - S02E05 - La serpión",
+     "link": "http://archive.org/download/dies_20190820/5.mp4",
+     "desc": "Andi invites Amber over for a sleepover; Buffy becomes frustrated when the basketball team captain TJ excludes her from gameplay. "
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "Andi Mack (2017) - S02E06 - Quiero tomarte del brazalete",
+     "link": "http://archive.org/download/dies_20190820/6.mp4",
+     "desc": "Andi takes a stand when students are divided into two groups, and one group receives preferential treatment at her school. Andi also learns AndiShack is in jeopardy."
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "Andi Mack (2017) - S02E07 - Caigo en tus brazos",
+     "link": "http://archive.org/download/dies_20190820/7.mp4",
+     "desc": "Andi and Jonah go on a double date with Buffy and Marty to an arcade; meanwhile, Cyrus decides to shoot a movie with Bex's encouragement."
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "Andi Mack (2017) - S02E08 - La cabańa se extrańa",
+     "link": "http://archive.org/download/dies_20190820/8.mp4",
+     "desc": "When Andi and Celia spend more time together, Bex feels jealous; Buffy agrees to tutor TJ if he agrees to pass her the ball on the court."
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "Andi Mack (2017) - S02E09 - Eres lo único que quiero",
+     "link": "http://archive.org/download/dies_20190820/9.mp4",
+     "desc": "Andi questions her relationship with Jonah; after a discouraging talk with Amber, Andi enlists Buffy and Cyrus to investigate."
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "Andi Mack (2017) - S02E10 - Un día desenredado",
+     "link": "http://archive.org/download/dies_20190820/10.mp4",
+     "desc": "Andi and Bex plan a surprise party for Bowie's birthday; Jonah joins Andi, Cyrus and Buffy on their annual trip to the Renaissance Faire."
+    },
+    {
+     "t": 2,
+     "e": 11,
+     "titulo": "Andi Mack (2017) - S02E11 - Minigolfito",
+     "link": "http://archive.org/download/dies_20190820/11.mp4",
+     "desc": "Andi and Bex discover that Bowie may be seeing someone; Cyrus is selected to make a video for the school, but realizes he may be better behind the camera."
+    },
+    {
+     "t": 2,
+     "e": 12,
+     "titulo": "Andi Mack (2017) - S02E12 - Jamás lo fuimos",
+     "link": "http://archive.org/download/dies_20190820/12.mp4",
+     "desc": "Andi becomes confused when Jonah stops wearing the bracelet and tells her he does not like labels; Buffy finally gets what she has been hoping for at her basketball game."
+    },
+    {
+     "t": 2,
+     "e": 13,
+     "titulo": "Andi Mack (2017) - S02E13 - y 14 El Bar Magnifitzvah de Cyrus",
+     "link": "http://archive.org/download/dies_20190820/13.mp4",
+     "desc": "Andi and her friends and family join in the celebration of Cyrus' bar mitzvah, which is full of landmark events for more than just Cyrus."
+    },
+    {
+     "t": 2,
+     "e": 15,
+     "titulo": "Andi Mack (2017) - S02E15 - Fue mejor haber evitado un desastre",
+     "link": "http://archive.org/download/dies_20190820/15.mp4",
+     "desc": "Andi, Buffy and Cyrus try to make the most of their time together by attempting to recreate their \"perfect day.\" Bowie teaches Jonah how to play the guitar."
+    },
+    {
+     "t": 2,
+     "e": 16,
+     "titulo": "Andi Mack (2017) - S02E16 - Dia perfecto 2 punto 0",
+     "link": "http://archive.org/download/dies_20190820/16.mp4",
+     "desc": "When the power goes out in Shadyside, a day of fun and games sheds light on unexpected revelations."
+    },
+    {
+     "t": 2,
+     "e": 17,
+     "titulo": "Andi Mack (2017) - S02E17 - Verdad o verdad",
+     "link": "http://archive.org/download/dies_20190820/17.mp4",
+     "desc": "Andi and Walker realize how much they have in common when they spend the day together. Buffy steps up to lead the team in T.J.'s place when he is sidelined."
+    },
+    {
+     "t": 2,
+     "e": 18,
+     "titulo": "Andi Mack (2017) - S02E18 - Un recuerdo por walker",
+     "link": "http://archive.org/download/dies_20190820/18.mp4",
+     "desc": "A special craft project goes missing when Andi agrees to let Miranda's daughter spend the day at AndiShack. Jonah confides in Buffy and Cyrus."
+    },
+    {
+     "t": 2,
+     "e": 19,
+     "titulo": "Andi Mack (2017) - S02E19 - Incriminación La cabańa de Andi",
+     "link": "http://archive.org/download/dies_20190820/19.mp4",
+     "desc": "Jonah finds a way to tell Andi how much he truly likes being around her. Meanwhile, Walker continues to make a positive impression on Andi and her friends."
+    },
+    {
+     "t": 2,
+     "e": 20,
+     "titulo": "Andi Mack (2017) - S02E20 - La elección de Andi",
+     "link": "http://archive.org/download/dies_20190820/20.mp4",
+     "desc": "Andi, Cyrus and Jonah put together a farewell gift for Buffy before her last day in Shadyside."
+    },
+    {
+     "t": 2,
+     "e": 21,
+     "titulo": "Andi Mack (2017) - S02E21 - Por última vez",
+     "link": "http://archive.org/download/dies_20190820/21.mp4",
+     "desc": "Andi and Cyrus miss Buffy and can't reach her after her move. Andi receives a handmade gift from Walker that upsets Jonah."
+    },
+    {
+     "t": 2,
+     "e": 22,
+     "titulo": "Andi Mack (2017) - S02E22 - Buffy en una botella",
+     "link": "http://archive.org/download/dies_20190820/22.mp4",
+     "desc": "Ham reveals surprising news to Andi and Bex. Jonah tries out for a regional league Ultimate team."
+    },
+    {
+     "t": 2,
+     "e": 23,
+     "titulo": "Andi Mack (2017) - S02E23 - Mantener una tapa sobre eso",
+     "link": "http://archive.org/download/dies_20190820/23.mp4",
+     "desc": "Andi bumps into Walker at an art fair; Walker meets Jonah for the first time; Bowie's relationship with Miranda hits a snag."
+    },
+    {
+     "t": 2,
+     "e": 24,
+     "titulo": "Andi Mack (2017) - S02E24 - Comprado perdido o robado",
+     "link": "http://archive.org/download/dies_20190820/24.mp4",
+     "desc": "Andi learns some sad news while on her first date with Jonah; Bex and Celia prepare for the grand opening of their business."
+    },
+    {
+     "t": 2,
+     "e": 25,
+     "titulo": "Andi Mack (2017) - S02E25 - Estamos en Nube 10",
+     "link": "http://archive.org/download/dies_20190820/25.mp4",
+     "desc": "Andi and Bex plan a special dinner for Bowie, but unexpected company drops in to crash the party."
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/241/604000.jpg"
+  },
+  {
+   "nombre": "El buen doctor (2017)",
+   "anio": "2017",
+   "genero": "",
+   "poster": "",
+   "plot": "",
+   "temporadas": [
+    1,
+    2,
+    3
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "El buen doctor (2017) - S01E01 - Comida quemada",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/1.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 1"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "El buen doctor (2017) - S01E02 - Monte Rushmore",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/2.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 2"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "El buen doctor (2017) - S01E03 - Oliver",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/3.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 3"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "El buen doctor (2017) - S01E04 - Tuberías",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/4.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "El buen doctor (2017) - S01E05 - Uno coma tres por ciento",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/5.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 5"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "El buen doctor (2017) - S01E06 - De mentira no",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/6.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 6"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "El buen doctor (2017) - S01E07 - 22 pasos",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/7.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 7"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "El buen doctor (2017) - S01E08 - Manzana",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/8.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 8"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "El buen doctor (2017) - S01E09 - Intangibles",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/9.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 9"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "El buen doctor (2017) - S01E10 - Sacrificio",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/10.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 10"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "El buen doctor (2017) - S01E11 - Islas: Primera parte",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/11.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 11"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "El buen doctor (2017) - S01E12 - Islas: Segunda parte",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/12.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 12"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "El buen doctor (2017) - S01E13 - Siete razones",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/13.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 13"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "El buen doctor (2017) - S01E14 - Ella",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/14.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 14"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "El buen doctor (2017) - S01E15 - De corazón",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/15.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 15"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "El buen doctor (2017) - S01E16 - Dolor",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/16.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 16"
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "El buen doctor (2017) - S01E17 - Sonrisa",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/17.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 17"
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "El buen doctor (2017) - S01E18 - Más",
+     "link": "http://archive.org/download/ley88751_zoqqa_18/subid0_p4r4_stre4ming_a85/18.mp4",
+     "desc": "El buen doctor (2017) - temporada 1, episodio 18"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "El buen doctor (2017) - S02E01 - Hola",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/1.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 1"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "El buen doctor (2017) - S02E02 - Tierra media",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/2.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 2"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "El buen doctor (2017) - S02E03 - 36 Horas",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/3.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 3"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "El buen doctor (2017) - S02E04 - Paro duro",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/4.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 4"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "El buen doctor (2017) - S02E05 - Zanahorias",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/5.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 5"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "El buen doctor (2017) - S02E06 - Dos capas (o no dos capas)",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/6.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 6"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "El buen doctor (2017) - S02E07 - Hubert",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/7.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 7"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "El buen doctor (2017) - S02E08 - Historias",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/8.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 8"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "El buen doctor (2017) - S02E09 - Empatía",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/9.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 9"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "El buen doctor (2017) - S02E10 - Cuarentena",
+     "link": "http://archive.org/download/hcr83403_zoqqa_16c/subid0_p4r4_stre4ming_a85/10.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 10"
+    },
+    {
+     "t": 2,
+     "e": 11,
+     "titulo": "El buen doctor (2017) - S02E11 - Cuarentena Parte Dos",
+     "link": "http://archive.org/download/0_20200310_20200310_1932/1.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 11"
+    },
+    {
+     "t": 2,
+     "e": 12,
+     "titulo": "El buen doctor (2017) - S02E12 - Consecuencias",
+     "link": "http://archive.org/download/0_20200310_20200310_1932/2.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 12"
+    },
+    {
+     "t": 2,
+     "e": 13,
+     "titulo": "El buen doctor (2017) - S02E13 - Xin",
+     "link": "http://archive.org/download/0_20200310_20200310_1932/3.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 13"
+    },
+    {
+     "t": 2,
+     "e": 14,
+     "titulo": "El buen doctor (2017) - S02E14 - Caras",
+     "link": "http://archive.org/download/0_20200310_20200310_1932/4.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 14"
+    },
+    {
+     "t": 2,
+     "e": 15,
+     "titulo": "El buen doctor (2017) - S02E15 - Riesgo y Recompensa ( )",
+     "link": "http://archive.org/download/0_20200310_20200310_1932/5.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 15"
+    },
+    {
+     "t": 2,
+     "e": 16,
+     "titulo": "El buen doctor (2017) - S02E16 - Creer",
+     "link": "http://archive.org/download/0_20200310_20200310_1932/6.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 16"
+    },
+    {
+     "t": 2,
+     "e": 17,
+     "titulo": "El buen doctor (2017) - S02E17 - Desglose",
+     "link": "http://archive.org/download/0_20200310_20200310_1932/7.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 17"
+    },
+    {
+     "t": 2,
+     "e": 18,
+     "titulo": "El buen doctor (2017) - S02E18 - Trampolín",
+     "link": "http://archive.org/download/0_20200310_20200310_1932/8.mp4",
+     "desc": "El buen doctor (2017) - temporada 2, episodio 18"
+    },
+    {
+     "t": 3,
+     "e": 1,
+     "titulo": "El buen doctor (2017) - S03E01 - Desastre",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/1.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 1"
+    },
+    {
+     "t": 3,
+     "e": 2,
+     "titulo": "El buen doctor (2017) - S03E02 - Deudas",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/2.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 2"
+    },
+    {
+     "t": 3,
+     "e": 3,
+     "titulo": "El buen doctor (2017) - S03E03 - Claire",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/3.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 3"
+    },
+    {
+     "t": 3,
+     "e": 4,
+     "titulo": "El buen doctor (2017) - S03E04 - Toma mi mano",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/4.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 4"
+    },
+    {
+     "t": 3,
+     "e": 5,
+     "titulo": "El buen doctor (2017) - S03E05 - Primer caso segunda base",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/5.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 5"
+    },
+    {
+     "t": 3,
+     "e": 6,
+     "titulo": "El buen doctor (2017) - S03E06 - Ángulo de 45 grados",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/6.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 6"
+    },
+    {
+     "t": 3,
+     "e": 7,
+     "titulo": "El buen doctor (2017) - S03E07 - SFAD",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/7.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 7"
+    },
+    {
+     "t": 3,
+     "e": 8,
+     "titulo": "El buen doctor (2017) - S03E08 - Disparo de luna",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/8.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 8"
+    },
+    {
+     "t": 3,
+     "e": 9,
+     "titulo": "El buen doctor (2017) - S03E09 - Incompleto",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/9.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 9"
+    },
+    {
+     "t": 3,
+     "e": 10,
+     "titulo": "El buen doctor (2017) - S03E10 - Amigos y familia",
+     "link": "http://archive.org/download/0_20200310_20200310_2044/10.mp4",
+     "desc": "El buen doctor (2017) - temporada 3, episodio 10"
+    }
+   ],
+   "fondo": ""
+  },
+  {
+   "nombre": "Guau que amigo",
+   "anio": "",
+   "genero": "",
+   "poster": "",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Guau que amigo - S01E01",
+     "link": "http://archive.org/download/3_20200327_202003/1.mp4",
+     "desc": "Guau que amigo - temporada 1, episodio 1"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Guau que amigo - S01E02",
+     "link": "http://archive.org/download/3_20200327_202003/2.mp4",
+     "desc": "Guau que amigo - temporada 1, episodio 2"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Guau que amigo - S01E03",
+     "link": "http://archive.org/download/3_20200327_202003/3.mp4",
+     "desc": "Guau que amigo - temporada 1, episodio 3"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Guau que amigo - S01E04",
+     "link": "http://archive.org/download/3_20200327_202003/4.mp4",
+     "desc": "Guau que amigo - temporada 1, episodio 4"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Guau que amigo - S01E05",
+     "link": "http://archive.org/download/3_20200327_202003/5.mp4",
+     "desc": "Guau que amigo - temporada 1, episodio 5"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Guau que amigo - S01E06",
+     "link": "http://archive.org/download/3_20200327_202003/6.mp4",
+     "desc": "Guau que amigo - temporada 1, episodio 6"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Guau que amigo - S01E07",
+     "link": "http://archive.org/download/3_20200327_202003/7.mp4",
+     "desc": "Guau que amigo - temporada 1, episodio 7"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Guau que amigo - S01E08",
+     "link": "http://archive.org/download/3_20200327_202003/8.mp4",
+     "desc": "Guau que amigo - temporada 1, episodio 8"
+    }
+   ],
+   "fondo": ""
+  },
+  {
+   "nombre": "Hawkeye: Ojo de Halcón (2021)",
+   "anio": "2021",
+   "genero": "",
+   "poster": "",
+   "plot": "",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Hawkeye: Ojo de Halcón (2021) - S01E01",
+     "link": "https://archive.org/download/cacahu/h1.mp4",
+     "desc": "Hawkeye: Ojo de Halcón (2021) - temporada 1, episodio 1"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Hawkeye: Ojo de Halcón (2021) - S01E02",
+     "link": "https://archive.org/download/cacahu/h2.mp4",
+     "desc": "Hawkeye: Ojo de Halcón (2021) - temporada 1, episodio 2"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Hawkeye: Ojo de Halcón (2021) - S01E03",
+     "link": "https://archive.org/download/cacahu/h3.mp4",
+     "desc": "Hawkeye: Ojo de Halcón (2021) - temporada 1, episodio 3"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Hawkeye: Ojo de Halcón (2021) - S01E04",
+     "link": "https://archive.org/download/cacahu/h4.mp4",
+     "desc": "Hawkeye: Ojo de Halcón (2021) - temporada 1, episodio 4"
+    }
+   ],
+   "fondo": ""
+  },
+  {
+   "nombre": "How I Met Your Mother (2005)",
+   "anio": "2005",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/0/2451.jpg",
+   "plot": "How I Met Your Mother is a comedy about Ted and how he fell in love. It all starts when Ted's best friend, Marshall drops the bombshell that he's going to propose to his long-time girlfriend, Lilya kindergarten teacher. At that moment, Ted realizes that he had better get a move on if he too hopes to find true love. Helping him in his quest is Barney a friend with endless, sometimes outrageous opinions, a penchant for suits and a foolproof way to meet women. When Ted meets Robin he's sure it's love at first sight, but destiny may have something else in store.",
+   "temporadas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "How I Met Your Mother (2005) - S01E01 - Piloto",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/1.mkv"
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "How I Met Your Mother (2005) - S01E02 - Jirafa pºrpura",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/2.mkv"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "How I Met Your Mother (2005) - S01E03 - Dulce sabor de la libertad",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/3.mkv"
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "How I Met Your Mother (2005) - S01E04 - Vuelta de la camisa",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/4.mkv"
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "How I Met Your Mother (2005) - S01E05 - Muy bien",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/5.mkv"
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "How I Met Your Mother (2005) - S01E06 - Calabaza guarra",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/6.mkv"
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "How I Met Your Mother (2005) - S01E07 - Matchmaker",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/7.mkv"
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "How I Met Your Mother (2005) - S01E08 - El duelo",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/8.mkv"
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "How I Met Your Mother (2005) - S01E09 - Vientre lleno de TurquÚa",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/9.mkv"
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "How I Met Your Mother (2005) - S01E10 - El incidente de la piþa",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/10.mkv"
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "How I Met Your Mother (2005) - S01E11 - La limusina",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/11.mkv"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "How I Met Your Mother (2005) - S01E12 - La boda",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/12.mkv"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "How I Met Your Mother (2005) - S01E13 - Drumroll por favor",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/13.mkv"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "How I Met Your Mother (2005) - S01E14 - Zip Zip Zip",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/14.mkv"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "How I Met Your Mother (2005) - S01E15 - Noche de juegos",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/15.mkv"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "How I Met Your Mother (2005) - S01E16 - Magdalena",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/16.mkv"
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "How I Met Your Mother (2005) - S01E17 - La vida entre los gorilas",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/17.mkv"
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "How I Met Your Mother (2005) - S01E18 - Nada bueno sucede despuÕs de las 2 AM",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/18.mkv"
+    },
+    {
+     "t": 1,
+     "e": 19,
+     "titulo": "How I Met Your Mother (2005) - S01E19 - MarÚa la Paralegal",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/19.mkv"
+    },
+    {
+     "t": 1,
+     "e": 20,
+     "titulo": "How I Met Your Mother (2005) - S01E20 - Mejor baile de graduaciµn",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/20.mkv"
+    },
+    {
+     "t": 1,
+     "e": 21,
+     "titulo": "How I Met Your Mother (2005) - S01E21 - Leche",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/21.mkv"
+    },
+    {
+     "t": 1,
+     "e": 22,
+     "titulo": "How I Met Your Mother (2005) - S01E22 - Vamos",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/22.mkv"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "How I Met Your Mother (2005) - S02E01 - ¢Dµnde estÃbamos?",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/23.mp4"
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "How I Met Your Mother (2005) - S02E02 - El escorpiµn y el sapo",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/24.mp4"
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "How I Met Your Mother (2005) - S02E03 - Brunch",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/25.mp4"
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "How I Met Your Mother (2005) - S02E04 - Ted Mosby Arquitecto",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/26.mp4"
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "How I Met Your Mother (2005) - S02E05 - La pareja mÃs grande del mundo",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/27.mp4"
+    },
+    {
+     "t": 2,
+     "e": 6,
+     "titulo": "How I Met Your Mother (2005) - S02E06 - Aldrin Justice",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/28.mp4"
+    },
+    {
+     "t": 2,
+     "e": 7,
+     "titulo": "How I Met Your Mother (2005) - S02E07 - Swarley",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/29.mp4"
+    },
+    {
+     "t": 2,
+     "e": 8,
+     "titulo": "How I Met Your Mother (2005) - S02E08 - Ciudad AtlÃntica",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/30.mp4"
+    },
+    {
+     "t": 2,
+     "e": 9,
+     "titulo": "How I Met Your Mother (2005) - S02E09 - Apuesta Slap",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/31.mp4"
+    },
+    {
+     "t": 2,
+     "e": 10,
+     "titulo": "How I Met Your Mother (2005) - S02E10 - Resistencia individual",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/32.mp4"
+    },
+    {
+     "t": 2,
+     "e": 11,
+     "titulo": "How I Met Your Mother (2005) - S02E11 - Cµmo Lily robµ la Navidad",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/33.mp4"
+    },
+    {
+     "t": 2,
+     "e": 12,
+     "titulo": "How I Met Your Mother (2005) - S02E12 - Primera vez en Nueva York",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/34.mp4"
+    },
+    {
+     "t": 2,
+     "e": 13,
+     "titulo": "How I Met Your Mother (2005) - S02E13 - Columnas",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/35.mp4"
+    },
+    {
+     "t": 2,
+     "e": 14,
+     "titulo": "How I Met Your Mother (2005) - S02E14 - Monday Night Football",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/36.mp4"
+    },
+    {
+     "t": 2,
+     "e": 15,
+     "titulo": "How I Met Your Mother (2005) - S02E15 - Centavo de la suerte",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/37.mp4"
+    },
+    {
+     "t": 2,
+     "e": 16,
+     "titulo": "How I Met Your Mother (2005) - S02E16 - Cosas",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/38.mp4"
+    },
+    {
+     "t": 2,
+     "e": 17,
+     "titulo": "How I Met Your Mother (2005) - S02E17 - Adiµs orgulloso",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/39.mp4"
+    },
+    {
+     "t": 2,
+     "e": 18,
+     "titulo": "How I Met Your Mother (2005) - S02E18 - DÚa de la mudanza",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/40.mp4"
+    },
+    {
+     "t": 2,
+     "e": 19,
+     "titulo": "How I Met Your Mother (2005) - S02E19 - Despedida de soltero",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/41.mp4"
+    },
+    {
+     "t": 2,
+     "e": 20,
+     "titulo": "How I Met Your Mother (2005) - S02E20 - Confrontaciµn",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/42.mp4"
+    },
+    {
+     "t": 2,
+     "e": 21,
+     "titulo": "How I Met Your Mother (2005) - S02E21 - Algo prestado",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/43.mp4"
+    },
+    {
+     "t": 2,
+     "e": 22,
+     "titulo": "How I Met Your Mother (2005) - S02E22 - Algo azul",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/44.mp4"
+    },
+    {
+     "t": 3,
+     "e": 1,
+     "titulo": "How I Met Your Mother (2005) - S03E01 - Espera",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/45.mp4"
+    },
+    {
+     "t": 3,
+     "e": 2,
+     "titulo": "How I Met Your Mother (2005) - S03E02 - No somos de aquÚ",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/46.mp4"
+    },
+    {
+     "t": 3,
+     "e": 3,
+     "titulo": "How I Met Your Mother (2005) - S03E03 - Tercera rueda",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/47.mp4"
+    },
+    {
+     "t": 3,
+     "e": 4,
+     "titulo": "How I Met Your Mother (2005) - S03E04 - Niþos pequeþos",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/48.mp4"
+    },
+    {
+     "t": 3,
+     "e": 5,
+     "titulo": "How I Met Your Mother (2005) - S03E05 - Cµmo conocÚ a todos los demÃs",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/49.mp4"
+    },
+    {
+     "t": 3,
+     "e": 6,
+     "titulo": "How I Met Your Mother (2005) - S03E06 - No soy ese tipo",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/50.mp4"
+    },
+    {
+     "t": 3,
+     "e": 7,
+     "titulo": "How I Met Your Mother (2005) - S03E07 - Dowisetrepla",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/51.mp4"
+    },
+    {
+     "t": 3,
+     "e": 8,
+     "titulo": "How I Met Your Mother (2005) - S03E08 - Alerta de Spoiler",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/52.mp4"
+    },
+    {
+     "t": 3,
+     "e": 9,
+     "titulo": "How I Met Your Mother (2005) - S03E09 - Slapsgiving",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/53.mp4"
+    },
+    {
+     "t": 3,
+     "e": 10,
+     "titulo": "How I Met Your Mother (2005) - S03E10 - Los yips",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/54.mp4"
+    },
+    {
+     "t": 3,
+     "e": 11,
+     "titulo": "How I Met Your Mother (2005) - S03E11 - La regla del platino",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/55.mp4"
+    },
+    {
+     "t": 3,
+     "e": 12,
+     "titulo": "How I Met Your Mother (2005) - S03E12 - Maþana no",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/56.mp4"
+    },
+    {
+     "t": 3,
+     "e": 13,
+     "titulo": "How I Met Your Mother (2005) - S03E13 - Diez sesiones",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/57.mp4"
+    },
+    {
+     "t": 3,
+     "e": 14,
+     "titulo": "How I Met Your Mother (2005) - S03E14 - El soporte",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/58.mp4"
+    },
+    {
+     "t": 3,
+     "e": 15,
+     "titulo": "How I Met Your Mother (2005) - S03E15 - La cadena de los gritos",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/59.mp4"
+    },
+    {
+     "t": 3,
+     "e": 16,
+     "titulo": "How I Met Your Mother (2005) - S03E16 - Castillos de arena en la arena",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/60.mp4"
+    },
+    {
+     "t": 3,
+     "e": 17,
+     "titulo": "How I Met Your Mother (2005) - S03E17 - La cabra",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/61.mp4"
+    },
+    {
+     "t": 3,
+     "e": 18,
+     "titulo": "How I Met Your Mother (2005) - S03E18 - Rebote hermano",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/62.mp4"
+    },
+    {
+     "t": 3,
+     "e": 19,
+     "titulo": "How I Met Your Mother (2005) - S03E19 - Todo debe irse",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/63.mp4"
+    },
+    {
+     "t": 3,
+     "e": 20,
+     "titulo": "How I Met Your Mother (2005) - S03E20 - Milagros",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/64.mp4"
+    },
+    {
+     "t": 4,
+     "e": 1,
+     "titulo": "How I Met Your Mother (2005) - S04E01 - ¢Te conozco?",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/65.mp4"
+    },
+    {
+     "t": 4,
+     "e": 2,
+     "titulo": "How I Met Your Mother (2005) - S04E02 - La mejor hamburguesa de Nueva York",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/66.mp4"
+    },
+    {
+     "t": 4,
+     "e": 3,
+     "titulo": "How I Met Your Mother (2005) - S04E03 - I Heart NJ",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/67.mp4"
+    },
+    {
+     "t": 4,
+     "e": 4,
+     "titulo": "How I Met Your Mother (2005) - S04E04 - Intervenciµn",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/68.mp4"
+    },
+    {
+     "t": 4,
+     "e": 5,
+     "titulo": "How I Met Your Mother (2005) - S04E05 - Isla del refugio",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/69.mp4"
+    },
+    {
+     "t": 4,
+     "e": 6,
+     "titulo": "How I Met Your Mother (2005) - S04E06 - Feliz para siempre",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/70.mp4"
+    },
+    {
+     "t": 4,
+     "e": 7,
+     "titulo": "How I Met Your Mother (2005) - S04E07 - No es un dÚa del padre",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/71.mp4"
+    },
+    {
+     "t": 4,
+     "e": 8,
+     "titulo": "How I Met Your Mother (2005) - S04E08 - ÀWoooo!",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/72.mp4"
+    },
+    {
+     "t": 4,
+     "e": 9,
+     "titulo": "How I Met Your Mother (2005) - S04E09 - El hombre desnudo",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/73.mp4"
+    },
+    {
+     "t": 4,
+     "e": 10,
+     "titulo": "How I Met Your Mother (2005) - S04E10 - La pelea",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/74.mp4"
+    },
+    {
+     "t": 4,
+     "e": 11,
+     "titulo": "How I Met Your Mother (2005) - S04E11 - Little Minnesota",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/75.mp4"
+    },
+    {
+     "t": 4,
+     "e": 12,
+     "titulo": "How I Met Your Mother (2005) - S04E12 - Beneficios",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/76.mp4"
+    },
+    {
+     "t": 4,
+     "e": 13,
+     "titulo": "How I Met Your Mother (2005) - S04E13 - Tres dÚas de nieve",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/77.mp4"
+    },
+    {
+     "t": 4,
+     "e": 14,
+     "titulo": "How I Met Your Mother (2005) - S04E14 - El Possimpible",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/78.mp4"
+    },
+    {
+     "t": 4,
+     "e": 15,
+     "titulo": "How I Met Your Mother (2005) - S04E15 - Los Stinsons",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/79.mp4"
+    },
+    {
+     "t": 4,
+     "e": 16,
+     "titulo": "How I Met Your Mother (2005) - S04E16 - Lo siento hermano",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/80.mp4"
+    },
+    {
+     "t": 4,
+     "e": 17,
+     "titulo": "How I Met Your Mother (2005) - S04E17 - El porche delantero",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/81.mp4"
+    },
+    {
+     "t": 4,
+     "e": 18,
+     "titulo": "How I Met Your Mother (2005) - S04E18 - Viejo rey Clancy",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/82.mp4"
+    },
+    {
+     "t": 4,
+     "e": 19,
+     "titulo": "How I Met Your Mother (2005) - S04E19 - Murtaught",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/83.mp4"
+    },
+    {
+     "t": 4,
+     "e": 20,
+     "titulo": "How I Met Your Mother (2005) - S04E20 - Diseþos Mosbius",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/84.mp4"
+    },
+    {
+     "t": 4,
+     "e": 21,
+     "titulo": "How I Met Your Mother (2005) - S04E21 - La regla de los tres dÚas",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/85.mp4"
+    },
+    {
+     "t": 4,
+     "e": 22,
+     "titulo": "How I Met Your Mother (2005) - S04E22 - Lugar exacto momento exacto",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/86.mp4"
+    },
+    {
+     "t": 4,
+     "e": 23,
+     "titulo": "How I Met Your Mother (2005) - S04E23 - Tan rÃpido como pueda",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/87.mp4"
+    },
+    {
+     "t": 4,
+     "e": 24,
+     "titulo": "How I Met Your Mother (2005) - S04E24 - El salto",
+     "link": "http://archive.org/download/01_20200429_20200429_2219/88.mp4"
+    },
+    {
+     "t": 5,
+     "e": 1,
+     "titulo": "How I Met Your Mother (2005) - S05E01 - Definiciones",
+     "link": "http://archive.org/download/01_20200501/89.mp4"
+    },
+    {
+     "t": 5,
+     "e": 2,
+     "titulo": "How I Met Your Mother (2005) - S05E02 - Cita doble",
+     "link": "http://archive.org/download/01_20200501/90.mp4"
+    },
+    {
+     "t": 5,
+     "e": 3,
+     "titulo": "How I Met Your Mother (2005) - S05E03 - Robin 101",
+     "link": "http://archive.org/download/01_20200501/91.mp4"
+    },
+    {
+     "t": 5,
+     "e": 4,
+     "titulo": "How I Met Your Mother (2005) - S05E04 - El posadero sin sexo",
+     "link": "http://archive.org/download/01_20200501/92.mp4"
+    },
+    {
+     "t": 5,
+     "e": 5,
+     "titulo": "How I Met Your Mother (2005) - S05E05 - CiudadanÚa de duelo",
+     "link": "http://archive.org/download/01_20200501/93.mp4"
+    },
+    {
+     "t": 5,
+     "e": 6,
+     "titulo": "How I Met Your Mother (2005) - S05E06 - Gaita",
+     "link": "http://archive.org/download/01_20200501/94.mp4"
+    },
+    {
+     "t": 5,
+     "e": 7,
+     "titulo": "How I Met Your Mother (2005) - S05E07 - El parche Ãspero",
+     "link": "http://archive.org/download/01_20200501/95.mp4"
+    },
+    {
+     "t": 5,
+     "e": 8,
+     "titulo": "How I Met Your Mother (2005) - S05E08 - El libro de jugadas",
+     "link": "http://archive.org/download/01_20200501/96.mp4"
+    },
+    {
+     "t": 5,
+     "e": 9,
+     "titulo": "How I Met Your Mother (2005) - S05E09 - Slapsgiving 2 La venganza de la bofetada",
+     "link": "http://archive.org/download/01_20200501/97.mp4"
+    },
+    {
+     "t": 5,
+     "e": 10,
+     "titulo": "How I Met Your Mother (2005) - S05E10 - La ventana",
+     "link": "http://archive.org/download/01_20200501/98.mp4"
+    },
+    {
+     "t": 5,
+     "e": 11,
+     "titulo": "How I Met Your Mother (2005) - S05E11 - El ºltimo cigarrillo jamÃs",
+     "link": "http://archive.org/download/01_20200501/99.mp4"
+    },
+    {
+     "t": 5,
+     "e": 12,
+     "titulo": "How I Met Your Mother (2005) - S05E12 - Chicas versus trajes",
+     "link": "http://archive.org/download/01_20200501/100.mp4"
+    },
+    {
+     "t": 5,
+     "e": 13,
+     "titulo": "How I Met Your Mother (2005) - S05E13 - Jenkins",
+     "link": "http://archive.org/download/01_20200501/101.mp4"
+    },
+    {
+     "t": 5,
+     "e": 14,
+     "titulo": "How I Met Your Mother (2005) - S05E14 - La semana perfecta",
+     "link": "http://archive.org/download/01_20200501/102.mp4"
+    },
+    {
+     "t": 5,
+     "e": 15,
+     "titulo": "How I Met Your Mother (2005) - S05E15 - Conejo o pato",
+     "link": "http://archive.org/download/01_20200501/103.mp4"
+    },
+    {
+     "t": 5,
+     "e": 16,
+     "titulo": "How I Met Your Mother (2005) - S05E16 - Enganchado",
+     "link": "http://archive.org/download/01_20200501/104.mp4"
+    },
+    {
+     "t": 5,
+     "e": 17,
+     "titulo": "How I Met Your Mother (2005) - S05E17 - Por supuesto",
+     "link": "http://archive.org/download/01_20200501/105.mp4"
+    },
+    {
+     "t": 5,
+     "e": 18,
+     "titulo": "How I Met Your Mother (2005) - S05E18 - Decir queso",
+     "link": "http://archive.org/download/01_20200501/106.mp4"
+    },
+    {
+     "t": 5,
+     "e": 19,
+     "titulo": "How I Met Your Mother (2005) - S05E19 - Zoo o falso",
+     "link": "http://archive.org/download/01_20200501/107.mp4"
+    },
+    {
+     "t": 5,
+     "e": 20,
+     "titulo": "How I Met Your Mother (2005) - S05E20 - Demoledores caseros",
+     "link": "http://archive.org/download/01_20200501/108.mp4"
+    },
+    {
+     "t": 5,
+     "e": 21,
+     "titulo": "How I Met Your Mother (2005) - S05E21 - Camas dobles",
+     "link": "http://archive.org/download/01_20200501/109.mp4"
+    },
+    {
+     "t": 5,
+     "e": 22,
+     "titulo": "How I Met Your Mother (2005) - S05E22 - Robots contra luchadores",
+     "link": "http://archive.org/download/01_20200501/110.mp4"
+    },
+    {
+     "t": 5,
+     "e": 23,
+     "titulo": "How I Met Your Mother (2005) - S05E23 - La novia de la boda",
+     "link": "http://archive.org/download/01_20200501/111.mp4"
+    },
+    {
+     "t": 5,
+     "e": 24,
+     "titulo": "How I Met Your Mother (2005) - S05E24 - Doppelgangers",
+     "link": "http://archive.org/download/01_20200501/112.mp4"
+    },
+    {
+     "t": 6,
+     "e": 1,
+     "titulo": "How I Met Your Mother (2005) - S06E01 - Grandes dÚas",
+     "link": "http://archive.org/download/01_20200501/113.mp4"
+    },
+    {
+     "t": 6,
+     "e": 2,
+     "titulo": "How I Met Your Mother (2005) - S06E02 - Limpiando la casa",
+     "link": "http://archive.org/download/01_20200501/114.mp4"
+    },
+    {
+     "t": 6,
+     "e": 3,
+     "titulo": "How I Met Your Mother (2005) - S06E03 - Inconcluso",
+     "link": "http://archive.org/download/01_20200501/115.mp4"
+    },
+    {
+     "t": 6,
+     "e": 4,
+     "titulo": "How I Met Your Mother (2005) - S06E04 - Guerras del metro",
+     "link": "http://archive.org/download/01_20200501/116.mp4"
+    },
+    {
+     "t": 6,
+     "e": 5,
+     "titulo": "How I Met Your Mother (2005) - S06E05 - Arquitecto de la destrucciµn",
+     "link": "http://archive.org/download/01_20200501/117.mp4"
+    },
+    {
+     "t": 6,
+     "e": 6,
+     "titulo": "How I Met Your Mother (2005) - S06E06 - Lenguaje infantil",
+     "link": "http://archive.org/download/01_20200501/118.mp4"
+    },
+    {
+     "t": 6,
+     "e": 7,
+     "titulo": "How I Met Your Mother (2005) - S06E07 - Enlatado Randy",
+     "link": "http://archive.org/download/01_20200501/119.mp4"
+    },
+    {
+     "t": 6,
+     "e": 8,
+     "titulo": "How I Met Your Mother (2005) - S06E08 - Historia Natural",
+     "link": "http://archive.org/download/01_20200501/120.mp4"
+    },
+    {
+     "t": 6,
+     "e": 9,
+     "titulo": "How I Met Your Mother (2005) - S06E09 - Brillantina",
+     "link": "http://archive.org/download/01_20200501/121.mp4"
+    },
+    {
+     "t": 6,
+     "e": 10,
+     "titulo": "How I Met Your Mother (2005) - S06E10 - Blitzgiving",
+     "link": "http://archive.org/download/01_20200501/122.mp4"
+    },
+    {
+     "t": 6,
+     "e": 11,
+     "titulo": "How I Met Your Mother (2005) - S06E11 - La teorÚa de la sirena",
+     "link": "http://archive.org/download/01_20200501/123.mp4"
+    },
+    {
+     "t": 6,
+     "e": 12,
+     "titulo": "How I Met Your Mother (2005) - S06E12 - Falso positivo",
+     "link": "http://archive.org/download/01_20200501/124.mp4"
+    },
+    {
+     "t": 6,
+     "e": 13,
+     "titulo": "How I Met Your Mother (2005) - S06E13 - Malas noticias",
+     "link": "http://archive.org/download/01_20200501/125.mp4"
+    },
+    {
+     "t": 6,
+     "e": 14,
+     "titulo": "How I Met Your Mother (2005) - S06E14 - Ultimas palabras",
+     "link": "http://archive.org/download/01_20200501/126.mp4"
+    },
+    {
+     "t": 6,
+     "e": 15,
+     "titulo": "How I Met Your Mother (2005) - S06E15 - Oh cariþo",
+     "link": "http://archive.org/download/01_20200501/127.mp4"
+    },
+    {
+     "t": 6,
+     "e": 16,
+     "titulo": "How I Met Your Mother (2005) - S06E16 - DÚa de la desesperaciµn",
+     "link": "http://archive.org/download/01_20200501/128.mp4"
+    },
+    {
+     "t": 6,
+     "e": 17,
+     "titulo": "How I Met Your Mother (2005) - S06E17 - Isla de la basura",
+     "link": "http://archive.org/download/01_20200501/129.mp4"
+    },
+    {
+     "t": 6,
+     "e": 18,
+     "titulo": "How I Met Your Mother (2005) - S06E18 - Un cambio de corazµn",
+     "link": "http://archive.org/download/01_20200501/130.mp4"
+    },
+    {
+     "t": 6,
+     "e": 19,
+     "titulo": "How I Met Your Mother (2005) - S06E19 - Legendaddy",
+     "link": "http://archive.org/download/01_20200501/131.mp4"
+    },
+    {
+     "t": 6,
+     "e": 20,
+     "titulo": "How I Met Your Mother (2005) - S06E20 - El explosivo de albµndigas",
+     "link": "http://archive.org/download/01_20200501/132.mp4"
+    },
+    {
+     "t": 6,
+     "e": 21,
+     "titulo": "How I Met Your Mother (2005) - S06E21 - Sin esperanza",
+     "link": "http://archive.org/download/01_20200501/133.mp4"
+    },
+    {
+     "t": 6,
+     "e": 22,
+     "titulo": "How I Met Your Mother (2005) - S06E22 - El cµctel perfecto",
+     "link": "http://archive.org/download/01_20200501/134.mp4"
+    },
+    {
+     "t": 6,
+     "e": 23,
+     "titulo": "How I Met Your Mother (2005) - S06E23 - Hitos",
+     "link": "http://archive.org/download/01_20200501/135.mp4"
+    },
+    {
+     "t": 6,
+     "e": 24,
+     "titulo": "How I Met Your Mother (2005) - S06E24 - DesafÚo aceptado",
+     "link": "http://archive.org/download/01_20200501/136.mp4"
+    },
+    {
+     "t": 7,
+     "e": 1,
+     "titulo": "How I Met Your Mother (2005) - S07E01 - El mejor hombre",
+     "link": "http://archive.org/download/01_20200501/137.mp4"
+    },
+    {
+     "t": 7,
+     "e": 2,
+     "titulo": "How I Met Your Mother (2005) - S07E02 - La verdad desnuda",
+     "link": "http://archive.org/download/01_20200501_202005/138.mp4"
+    },
+    {
+     "t": 7,
+     "e": 3,
+     "titulo": "How I Met Your Mother (2005) - S07E03 - Corbata Ducky",
+     "link": "http://archive.org/download/01_20200501_202005/139.mp4"
+    },
+    {
+     "t": 7,
+     "e": 4,
+     "titulo": "How I Met Your Mother (2005) - S07E04 - La crisis de los misiles de Stinson",
+     "link": "http://archive.org/download/01_20200501_202005/140.mp4"
+    },
+    {
+     "t": 7,
+     "e": 5,
+     "titulo": "How I Met Your Mother (2005) - S07E05 - Viaje de estudios",
+     "link": "http://archive.org/download/01_20200501_202005/141.mp4"
+    },
+    {
+     "t": 7,
+     "e": 6,
+     "titulo": "How I Met Your Mother (2005) - S07E06 - Misterio vs. Historia",
+     "link": "http://archive.org/download/01_20200501_202005/142.mp4"
+    },
+    {
+     "t": 7,
+     "e": 7,
+     "titulo": "How I Met Your Mother (2005) - S07E07 - Noretta",
+     "link": "http://archive.org/download/01_20200501_202005/143.mp4"
+    },
+    {
+     "t": 7,
+     "e": 8,
+     "titulo": "How I Met Your Mother (2005) - S07E08 - El regreso de la calabaza cachonda",
+     "link": "http://archive.org/download/01_20200501_202005/144.mp4"
+    },
+    {
+     "t": 7,
+     "e": 9,
+     "titulo": "How I Met Your Mother (2005) - S07E09 - Desastre evitado",
+     "link": "http://archive.org/download/01_20200501_202005/145.mp4"
+    },
+    {
+     "t": 7,
+     "e": 10,
+     "titulo": "How I Met Your Mother (2005) - S07E10 - Tick Tick Tick",
+     "link": "http://archive.org/download/01_20200501_202005/146.mp4"
+    },
+    {
+     "t": 7,
+     "e": 11,
+     "titulo": "How I Met Your Mother (2005) - S07E11 - La muchacha del rebote",
+     "link": "http://archive.org/download/01_20200501_202005/147.mp4"
+    },
+    {
+     "t": 7,
+     "e": 12,
+     "titulo": "How I Met Your Mother (2005) - S07E12 - SinfonÚa de iluminaciµn",
+     "link": "http://archive.org/download/01_20200501_202005/148.mp4"
+    },
+    {
+     "t": 7,
+     "e": 13,
+     "titulo": "How I Met Your Mother (2005) - S07E13 - Portµn",
+     "link": "http://archive.org/download/01_20200501_202005/149.mp4"
+    },
+    {
+     "t": 7,
+     "e": 14,
+     "titulo": "How I Met Your Mother (2005) - S07E14 - 46 minutos",
+     "link": "http://archive.org/download/01_20200501_202005/150.mp4"
+    },
+    {
+     "t": 7,
+     "e": 15,
+     "titulo": "How I Met Your Mother (2005) - S07E15 - El apicultor ardiente",
+     "link": "http://archive.org/download/01_20200501_202005/151.mp4"
+    },
+    {
+     "t": 7,
+     "e": 16,
+     "titulo": "How I Met Your Mother (2005) - S07E16 - El tren borracho",
+     "link": "http://archive.org/download/01_20200501_202005/152.mp4"
+    },
+    {
+     "t": 7,
+     "e": 17,
+     "titulo": "How I Met Your Mother (2005) - S07E17 - Sin presiµn",
+     "link": "http://archive.org/download/01_20200501_202005/153.mp4"
+    },
+    {
+     "t": 7,
+     "e": 18,
+     "titulo": "How I Met Your Mother (2005) - S07E18 - Karma",
+     "link": "http://archive.org/download/01_20200501_202005/154.mp4"
+    },
+    {
+     "t": 7,
+     "e": 19,
+     "titulo": "How I Met Your Mother (2005) - S07E19 - El Broath",
+     "link": "http://archive.org/download/01_20200501_202005/155.mp4"
+    },
+    {
+     "t": 7,
+     "e": 20,
+     "titulo": "How I Met Your Mother (2005) - S07E20 - Tiempo de trilogÚa",
+     "link": "http://archive.org/download/01_20200501_202005/156.mp4"
+    },
+    {
+     "t": 7,
+     "e": 21,
+     "titulo": "How I Met Your Mother (2005) - S07E21 - Ahora estamos a mano",
+     "link": "http://archive.org/download/01_20200501_202005/157.mp4"
+    },
+    {
+     "t": 7,
+     "e": 22,
+     "titulo": "How I Met Your Mother (2005) - S07E22 - Good Crazy",
+     "link": "http://archive.org/download/01_20200501_202005/158.mp4"
+    },
+    {
+     "t": 7,
+     "e": 23,
+     "titulo": "How I Met Your Mother (2005) - S07E23 - El cµdigo del mago parte I",
+     "link": "http://archive.org/download/01_20200501_202005/159.mp4"
+    },
+    {
+     "t": 7,
+     "e": 24,
+     "titulo": "How I Met Your Mother (2005) - S07E24 - El cµdigo del mago parte II",
+     "link": "http://archive.org/download/01_20200501_202005/160.mp4"
+    },
+    {
+     "t": 8,
+     "e": 1,
+     "titulo": "How I Met Your Mother (2005) - S08E01 - Farhampton",
+     "link": "http://archive.org/download/01_20200501_202005/161.mp4"
+    },
+    {
+     "t": 8,
+     "e": 2,
+     "titulo": "How I Met Your Mother (2005) - S08E02 - El Pre Nup",
+     "link": "http://archive.org/download/01_20200501_202005/162.mp4"
+    },
+    {
+     "t": 8,
+     "e": 3,
+     "titulo": "How I Met Your Mother (2005) - S08E03 - Niþeras",
+     "link": "http://archive.org/download/01_20200501_202005/163.mp4"
+    },
+    {
+     "t": 8,
+     "e": 4,
+     "titulo": "How I Met Your Mother (2005) - S08E04 - ¢QuiÕn quiere ser padrino?",
+     "link": "http://archive.org/download/01_20200501_202005/164.mp4"
+    },
+    {
+     "t": 8,
+     "e": 5,
+     "titulo": "How I Met Your Mother (2005) - S08E05 - El otoþo de las rupturas",
+     "link": "http://archive.org/download/01_20200501_202005/165.mp4"
+    },
+    {
+     "t": 8,
+     "e": 6,
+     "titulo": "How I Met Your Mother (2005) - S08E06 - Splitsville",
+     "link": "http://archive.org/download/01_20200501_202005/166.mp4"
+    },
+    {
+     "t": 8,
+     "e": 7,
+     "titulo": "How I Met Your Mother (2005) - S08E07 - El vagabundo del sello",
+     "link": "http://archive.org/download/01_20200501_202005/167.mp4"
+    },
+    {
+     "t": 8,
+     "e": 8,
+     "titulo": "How I Met Your Mother (2005) - S08E08 - Doce mujeres cachondas",
+     "link": "http://archive.org/download/01_20200501_202005/168.mp4"
+    },
+    {
+     "t": 8,
+     "e": 9,
+     "titulo": "How I Met Your Mother (2005) - S08E09 - Rastreo de langosta",
+     "link": "http://archive.org/download/01_20200501_202005/169.mp4"
+    },
+    {
+     "t": 8,
+     "e": 10,
+     "titulo": "How I Met Your Mother (2005) - S08E10 - La sobrecorrecciµn",
+     "link": "http://archive.org/download/01_20200501_202005/170.mp4"
+    },
+    {
+     "t": 8,
+     "e": 11,
+     "titulo": "How I Met Your Mother (2005) - S08E11 - La pÃgina final parte 1",
+     "link": "http://archive.org/download/01_20200501_202005/171.mp4"
+    },
+    {
+     "t": 8,
+     "e": 12,
+     "titulo": "How I Met Your Mother (2005) - S08E12 - La pÃgina final parte 2",
+     "link": "http://archive.org/download/01_20200501_202005/172.mp4"
+    },
+    {
+     "t": 8,
+     "e": 13,
+     "titulo": "How I Met Your Mother (2005) - S08E13 - ¢Banda o DJ?",
+     "link": "http://archive.org/download/01_20200501_202005/173.mp4"
+    },
+    {
+     "t": 8,
+     "e": 14,
+     "titulo": "How I Met Your Mother (2005) - S08E14 - ÀMarcar!",
+     "link": "http://archive.org/download/01_20200501_202005/174.mp4"
+    },
+    {
+     "t": 8,
+     "e": 15,
+     "titulo": "How I Met Your Mother (2005) - S08E15 - PD Te amo",
+     "link": "http://archive.org/download/01_20200501_202005/175.mp4"
+    },
+    {
+     "t": 8,
+     "e": 16,
+     "titulo": "How I Met Your Mother (2005) - S08E16 - Bad Crazy",
+     "link": "http://archive.org/download/01_20200501_202005/176.mp4"
+    },
+    {
+     "t": 8,
+     "e": 17,
+     "titulo": "How I Met Your Mother (2005) - S08E17 - El cenicero",
+     "link": "http://archive.org/download/01_20200501_202005/177.mp4"
+    },
+    {
+     "t": 8,
+     "e": 18,
+     "titulo": "How I Met Your Mother (2005) - S08E18 - Fin de semana en casa de Barney",
+     "link": "http://archive.org/download/01_20200501_202005/178.mp4"
+    },
+    {
+     "t": 8,
+     "e": 19,
+     "titulo": "How I Met Your Mother (2005) - S08E19 - La fortaleza",
+     "link": "http://archive.org/download/01_20200501_202005/179.mp4"
+    },
+    {
+     "t": 8,
+     "e": 20,
+     "titulo": "How I Met Your Mother (2005) - S08E20 - Los viajeros del tiempo",
+     "link": "http://archive.org/download/01_20200501_202005/180.mp4"
+    },
+    {
+     "t": 8,
+     "e": 21,
+     "titulo": "How I Met Your Mother (2005) - S08E21 - Romeward Bound",
+     "link": "http://archive.org/download/01_20200501_202005/181.mp4"
+    },
+    {
+     "t": 8,
+     "e": 22,
+     "titulo": "How I Met Your Mother (2005) - S08E22 - El hermano mitzvÃ",
+     "link": "http://archive.org/download/01_20200501_202005/182.mp4"
+    },
+    {
+     "t": 8,
+     "e": 23,
+     "titulo": "How I Met Your Mother (2005) - S08E23 - Algo viejo",
+     "link": "http://archive.org/download/01_20200501_202005/183.mp4"
+    },
+    {
+     "t": 8,
+     "e": 24,
+     "titulo": "How I Met Your Mother (2005) - S08E24 - Algo nuevo",
+     "link": "http://archive.org/download/01_20200501_202005/184.mp4"
+    },
+    {
+     "t": 9,
+     "e": 1,
+     "titulo": "How I Met Your Mother (2005) - S09E01 - El relicario",
+     "link": "http://archive.org/download/01_20200501_202005/185.mp4"
+    },
+    {
+     "t": 9,
+     "e": 2,
+     "titulo": "How I Met Your Mother (2005) - S09E02 - Regresando",
+     "link": "http://archive.org/download/01_20200501_202005/186.mp4"
+    },
+    {
+     "t": 9,
+     "e": 3,
+     "titulo": "How I Met Your Mother (2005) - S09E03 - Öltima vez en Nueva York",
+     "link": "http://archive.org/download/01_20200501_202005/187.mp4"
+    },
+    {
+     "t": 9,
+     "e": 4,
+     "titulo": "How I Met Your Mother (2005) - S09E04 - El cµdigo roto",
+     "link": "http://archive.org/download/01_20200501_202005/188.mp4"
+    },
+    {
+     "t": 9,
+     "e": 5,
+     "titulo": "How I Met Your Mother (2005) - S09E05 - El juego de pµker",
+     "link": "http://archive.org/download/01_20200501_202005/189.mp4"
+    },
+    {
+     "t": 9,
+     "e": 6,
+     "titulo": "How I Met Your Mother (2005) - S09E06 - Visiµn del caballero",
+     "link": "http://archive.org/download/01_20200501_202005/190.mp4"
+    },
+    {
+     "t": 9,
+     "e": 7,
+     "titulo": "How I Met Your Mother (2005) - S09E07 - No se hacen preguntas",
+     "link": "http://archive.org/download/01_20200501_202005/191.mp4"
+    },
+    {
+     "t": 9,
+     "e": 8,
+     "titulo": "How I Met Your Mother (2005) - S09E08 - El faro",
+     "link": "http://archive.org/download/01_20200501_202005/192.mp4"
+    },
+    {
+     "t": 9,
+     "e": 9,
+     "titulo": "How I Met Your Mother (2005) - S09E09 - Platµnico",
+     "link": "http://archive.org/download/01_20200501_202005/193.mp4"
+    },
+    {
+     "t": 9,
+     "e": 10,
+     "titulo": "How I Met Your Mother (2005) - S09E10 - MamÃ y papÃ",
+     "link": "http://archive.org/download/01_20200501_202005/194.mp4"
+    },
+    {
+     "t": 9,
+     "e": 11,
+     "titulo": "How I Met Your Mother (2005) - S09E11 - Cuentos antes de dormir",
+     "link": "http://archive.org/download/01_20200501_202005/195.mp4"
+    },
+    {
+     "t": 9,
+     "e": 12,
+     "titulo": "How I Met Your Mother (2005) - S09E12 - La cena de ensayo",
+     "link": "http://archive.org/download/01_20200501_202005/196.mp4"
+    },
+    {
+     "t": 9,
+     "e": 13,
+     "titulo": "How I Met Your Mother (2005) - S09E13 - Se busca bajista",
+     "link": "http://archive.org/download/01_20200501_202005/197.mp4"
+    },
+    {
+     "t": 9,
+     "e": 14,
+     "titulo": "How I Met Your Mother (2005) - S09E14 - Slapsviging 3 Slappointment en Slapmarra",
+     "link": "http://archive.org/download/01_20200501_202005/198.mp4"
+    },
+    {
+     "t": 9,
+     "e": 15,
+     "titulo": "How I Met Your Mother (2005) - S09E15 - Sin pausa",
+     "link": "http://archive.org/download/01_20200501_202005/199.mp4"
+    },
+    {
+     "t": 9,
+     "e": 16,
+     "titulo": "How I Met Your Mother (2005) - S09E16 - Cµmo me conociµ tu madre",
+     "link": "http://archive.org/download/01_20200501_202005/200.mp4"
+    },
+    {
+     "t": 9,
+     "e": 17,
+     "titulo": "How I Met Your Mother (2005) - S09E17 - Amanecer",
+     "link": "http://archive.org/download/01_20200501_202005/201.mp4"
+    },
+    {
+     "t": 9,
+     "e": 18,
+     "titulo": "How I Met Your Mother (2005) - S09E18 - Rally",
+     "link": "http://archive.org/download/01_20200501_202005/202.mp4"
+    },
+    {
+     "t": 9,
+     "e": 19,
+     "titulo": "How I Met Your Mother (2005) - S09E19 - Vesubio",
+     "link": "http://archive.org/download/01_20200501_202005/203.mp4"
+    },
+    {
+     "t": 9,
+     "e": 20,
+     "titulo": "How I Met Your Mother (2005) - S09E20 - Margarita",
+     "link": "http://archive.org/download/01_20200501_202005/204.mp4"
+    },
+    {
+     "t": 9,
+     "e": 21,
+     "titulo": "How I Met Your Mother (2005) - S09E21 - Gary Blauman",
+     "link": "http://archive.org/download/01_20200501_202005/205.mp4"
+    },
+    {
+     "t": 9,
+     "e": 22,
+     "titulo": "How I Met Your Mother (2005) - S09E22 - El fin del pasillo",
+     "link": "http://archive.org/download/01_20200501_202005/206.mp4"
+    },
+    {
+     "t": 9,
+     "e": 23,
+     "titulo": "How I Met Your Mother (2005) - S09E23 - Öltimo para siempre parte 1",
+     "link": "http://archive.org/download/01_20200501_202005/207.mp4"
+    },
+    {
+     "t": 9,
+     "e": 24,
+     "titulo": "How I Met Your Mother (2005) - S09E24 - Öltimo para siempre parte 2",
+     "link": "http://archive.org/download/01_20200501_202005/208.mp4"
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/0/2451.jpg"
+  },
+  {
+   "nombre": "iCarly (2021)",
+   "anio": "2021",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/463/1157974.jpg",
+   "plot": "A former teen internet sensation and her friends navigate the challenges of adulthood. Sometimes they get it right and sometimes things get kinda wacky.",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "iCarly (2021) - S01E01",
+     "link": "https://archive.org/download/000habanero/DER/1.mp4",
+     "desc": "Carly Shay navigates the next chapter of her life, moving past a failed relationship and reinventing her web show. Spencer tries to impress Harper with his art."
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "iCarly (2021) - S01E02",
+     "link": "https://archive.org/download/000habanero/DER/2.mp4",
+     "desc": "Carly finds it refreshing to date a guy who's never seen her show, until she discovers his huge secret. Meanwhile, when Spencer accidentally blinds himself with pepper spray, he enlists Freddie to be his \"guide dog.\""
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "iCarly (2021) - S01E03",
+     "link": "https://archive.org/download/000habanero/DER/3.mp4",
+     "desc": "A disgusted reaction from Carly is paired with Spencer's latest artwork to become a popular meme, giving Carly new viral fame but leaving Spencer feeling insulted and out for revenge."
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "iCarly (2021) - S01E04",
+     "link": "https://archive.org/download/000habanero/DER/4.mp4",
+     "desc": "After enlisting Harper's help for a red-carpet event, Carly starts to doubt that Harper understands her best interests and questions their friendship. Meanwhile, Spencer goes to extraordinary lengths to get Freddie his first post-divorce date."
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "iCarly (2021) - S01E05",
+     "link": "https://archive.org/download/000habanero/DER/5.mp4",
+     "desc": "Carly's nemesis Nevel invites the group to his wedding, but Carly suspects that the bride isn't what she claims to be. Harper and Spencer wager on who can collect the most phone numbers at the wedding."
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "iCarly (2021) - S01E06",
+     "link": "https://archive.org/download/000habanero/DER/6.mp4",
+     "desc": "Carly makes plans to spend her birthday alone in an attempt to stave off her dreaded birthday curse, but Spencer has different plans. Freddie tries to recapture his youth. Harper's idol leaves her awestruck."
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "iCarly (2021) - S01E07",
+     "link": "https://archive.org/download/000habanero/DER/7.mp4",
+     "desc": "Carly and Harper's search for a better workspace leads them to a private women's club where the leader is charismatic and demanding. Freddie enrolls Millicent in the Sunshine Girls, but she instead mobilizes the kids into workers for her cupcake empire."
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "iCarly (2021) - S01E08",
+     "link": "https://archive.org/download/000habanero/DER/8.mp4",
+     "desc": "Carly and Millicent push Freddie and his ex-wife together after a series of misunderstandings lead them to believe the couple wants to reunite. Harper and Spencer get roped into doing tech work on Millicent's school play."
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "iCarly (2021) - S01E09",
+     "link": "https://archive.org/download/000habanero/DER/9.mp4",
+     "desc": "A new powder supplement seems to have instant benefits for the group, but Freddie's devotion to the product puts his future at risk after Carly discovers it's a midlevel marketing scam."
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "iCarly (2021) - S01E10",
+     "link": "https://archive.org/download/000habanero/DER/10.mp4",
+     "desc": "Carly's first-ever girl's trip doesn't go as planned when the only other person on the getaway is Freddie. Harper's missing cousin resurfaces, and is instantly smitten with Spencer."
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "iCarly (2021) - S01E11",
+     "link": "https://archive.org/download/000habanero/DER/11.mp4",
+     "desc": "Carly is in over her head when she tries to repair her car herself rather than ask for help. Spencer tries to help Maeve reveal her secret to Harper."
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/463/1157974.jpg"
+  },
+  {
+   "nombre": "Locke & Key (2020)",
+   "anio": "2020",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/417/1043511.jpg",
+   "plot": "Locke &amp; Key revolves around three siblings who, after the gruesome murder of their father, move to their ancestral home in Massachusetts only to find the house has magical keys that give them a vast array of powers and abilities. Little do they know, a devious demon also wants the keys, and will stop at nothing to attain them.",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Locke & Key (2020) - S01E01",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/1.mp4",
+     "desc": "After the Lockes move into Keyhouse, Bode makes a new acquaintance — and a startling discovery. Tyler and Kinsey try to start over at a new high school."
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Locke & Key (2020) - S01E02",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/2.mp4",
+     "desc": "While Nina uncovers details about Rendell's past, Kinsey helps out the Savini Squad, Tyler falls in with a bad crowd, and Bode finds another key."
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Locke & Key (2020) - S01E03",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/3.mp4",
+     "desc": "Locating a powerful new key sends Bode's spirit soaring. Tyler's simmering rage boils over. Kinsey realizes just how much her fear is holding her back."
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Locke & Key (2020) - S01E04",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/4.mp4",
+     "desc": "Sporting a new hairdo and attitude, Kinsey takes a chance with Scot by sharing what's going on inside her head. Tyler tries to impress his crush."
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Locke & Key (2020) - S01E05",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/5.mp4",
+     "desc": "Kinsey uses a key to seek vengeance on a school bully. A troubled Nina finds a sympathetic ear. A long-buried memory casts Rendell in a new light."
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Locke & Key (2020) - S01E06",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/6.mp4",
+     "desc": "Kinsey explores the sea cave with the Savini Squad in tow, Nina confronts Ellie over Joe, and Tyler sabotages his relationship with Jackie. "
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Locke & Key (2020) - S01E07",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/7.mp4",
+     "desc": "The Locke family faces their worst nightmare when the person responsible for shattering their lives resurfaces and demands one of the keys. "
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Locke & Key (2020) - S01E08",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/8.mp4",
+     "desc": "Tyler and Kinsey feel torn when they figure out why Nina is acting strangely. Bode meets Rufus and Ellie's houseguest. Dodge zeroes in on the Omega Key. "
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Locke & Key (2020) - S01E09",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/9.mp4",
+     "desc": "As pieces begin to click into place for the Locke siblings, Ellie opens up about her connection to Dodge, and Kinsey comes clean with her friends. "
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Locke & Key (2020) - S01E10",
+     "link": "http://archive.org/download/1_20200304_20200304_2218/10.mp4",
+     "desc": "The battle over the Omega Key leads to decisions that can't be undone — and a dangerous door that promises plenty of trouble ahead."
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/417/1043511.jpg"
+  },
+  {
+   "nombre": "Nicky Jam: El ganador (2018)",
+   "anio": "2018",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/177/444810.jpg",
+   "plot": "Nicky Jam: El Ganador is Nicky Jam's official and authorized true story, from his humble origins in Boston, his turbulent life in the streets full of violence and vices, to his rise to become the King of Reggaeton, one of the most popular musical genres in the world. El Ganador is a story about overcoming obstacles, the pursuit of success and about having to start from zero with everything against you, again and again. It's about losing everything and recovering it by doing what you love, until fulfilling your dreams.",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E01 - Los Cangris",
+     "link": "http://archive.org/download/17_20190628/G1/1.mp4",
+     "desc": "In Puerto Rico in 2000, rising stars Nicky Jam and Daddy Yankee are offered an exciting opportunity just as their friend Tito's actions endanger them."
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E02 - Escape a Nueva Yol",
+     "link": "http://archive.org/download/17_20190628/G1/2.mp4",
+     "desc": "As they try to figure out why Cuti is after them, Los Cangris fly to New York to escape him. Aleysha reveals shocking news. Nicky's drug use escalates."
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E03 - Con el micrófono y la forty",
+     "link": "http://archive.org/download/17_20190628/G1/3.mp4",
+     "desc": "Cuti threatens Nicky's friends and family as Los Cangris prepare for Coyote's concert. Nicky recounts his mother's struggles during his childhood."
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E04 - En la cama",
+     "link": "http://archive.org/download/17_20190628/G1/4.mp4",
+     "desc": "Yankee helps bail Nicky out of trouble. While on tour, Nicky visits Aleysha in Florida, then stops in Massachusetts to seek out his mother."
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E05 - El infiltrado",
+     "link": "http://archive.org/download/17_20190628/G1/5.mp4",
+     "desc": "Nicky heads to prison, where his addiction brings him violent trouble, and a visitor surprises him. Isabel's debts create serious issues for José."
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E06 - Vida escante",
+     "link": "http://archive.org/download/17_20190628/G1/6.mp4",
+     "desc": "As a musical rivalry with Daddy Yankee develops, Nicky grows jealous of his success. José moves his family to his brother's home in San Juan."
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E07 - El origen",
+     "link": "http://archive.org/download/17_20190628/G1/7.mp4",
+     "desc": "As Nicky's opioid addiction worsens and impacts his career, his new girlfriend becomes hooked as well. José's criminal past catches up with him."
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E08 - El futuro es paisa",
+     "link": "http://archive.org/download/17_20190628/G1/8.mp4",
+     "desc": "After traveling to Colombia to perform, Nicky regains his confidence and meets a new woman. In 1994, teenage Nicky is discovered at a supermarket."
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E09 - Medellín",
+     "link": "http://archive.org/download/17_20190628/G1/9.mp4",
+     "desc": "Nicky moves to Medellín, writes music and pursues a relationship, but keeps partying hard. An eager Juan Diego tries to prove he's a hard worker."
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E10 - Cold Turkey",
+     "link": "http://archive.org/download/17_20190628/G1/10.mp4",
+     "desc": "While helping his son go cold turkey, José realizes how severe Nicky's drug addiction is. Temptation haunts the singer as he returns to work sober."
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E11 - Ave Fénix",
+     "link": "http://archive.org/download/17_20190628/G1/11.mp4",
+     "desc": "Juan Diego uses his savvy business acumen and bluffing tactics to revive Nicky's floundering music career. Meanwhile, the singer worries about his mom."
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Nicky Jam: El ganador (2018) - S01E12 - Un pastel",
+     "link": "http://archive.org/download/17_20190628/G1/12.mp4",
+     "desc": "While on tour, Nicky reconnects with his mom in the Dominican Republic. She joins him in Medellín to get sober and urges him to rethink his love life."
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/177/444810.jpg"
+  },
+  {
+   "nombre": "Santa Clarita Diet (2017)",
+   "anio": "2017",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/187/468729.jpg",
+   "plot": "Santa Clarita Diet follows Joel and Sheila, husband-and-wife realtors in the titular Los Angeles suburb, who live a boring existence until Sheila goes through a change that sends both their lives down a road of death and destruction—but in a good way.",
+   "temporadas": [
+    1,
+    2
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Santa Clarita Diet (2017) - S01E01 - Un murciélago o un mono",
+     "link": "http://archive.org/download/20_20190802/FFF/1.mp4",
+     "desc": "Joel and Sheila's marriage gets a jumpstart when Sheila debuts a truly killer new personality and an anything-goes menu. And they used to be so normal."
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Santa Clarita Diet (2017) - S01E02 - No podemos matar gente",
+     "link": "http://archive.org/download/20_20190802/FFF/2.mp4",
+     "desc": "The Hammonds try to live their new truth, Abby comes to a hard realization while browsing comics, and Joel treats Sheila to a very expensive meal."
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Santa Clarita Diet (2017) - S01E03 - Sí podemos matar gente",
+     "link": "http://archive.org/download/20_20190802/FFF/3.mp4",
+     "desc": "Sheila's tummy is growling and Joel needs to find her someone tasty ASAP. Meanwhile, Abby embraces her inner badass and helps out a friend in need."
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Santa Clarita Diet (2017) - S01E04 - Turista Sexual Pedorro",
+     "link": "http://archive.org/download/20_20190802/FFF/4.mp4",
+     "desc": "Sheila inspires her friends and insults the principal. Joel bonds with Abby, and Dan makes a damning discovery while spraying for ants."
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Santa Clarita Diet (2017) - S01E05 - Hombres comen hombres",
+     "link": "http://archive.org/download/20_20190802/FFF/5.mp4",
+     "desc": "Abby discovers that parents can't be trusted (especially hers). Joel learns there might be a cure for Sheila, and Dan puts his cards on the table."
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Santa Clarita Diet (2017) - S01E06 - Hay que cuidar los detalles",
+     "link": "http://archive.org/download/20_20190802/FFF/6.mp4",
+     "desc": "Joel and Sheila try dividing up the tasks, Eric and Abby stumble onto something big, and Dan learns that a realtor can only be pushed so far."
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Santa Clarita Diet (2017) - S01E07 - żExtrańo o desconsiderado?",
+     "link": "http://archive.org/download/20_20190802/FFF/7.mp4",
+     "desc": "With the cops looking for Dan, Sheila dines on the evidence. But that's a lot of evidence. Meanwhile, Joel stops to smell the coffee."
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Santa Clarita Diet (2017) - S01E08 - żQué cantidad de vómito?",
+     "link": "http://archive.org/download/20_20190802/FFF/8.mp4",
+     "desc": "A new-look Loki takes Joel and Sheila by surprise while Abby and Eric learn the fine art of leaving well enough alone."
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Santa Clarita Diet (2017) - S01E09 - ˇEl libro!",
+     "link": "http://archive.org/download/20_20190802/FFF/9.mp4",
+     "desc": "Joel and Eric seek out the mysterious Anton at a paranormal convention while Sheila and Abby bond over their shared love of bad behaviour."
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Santa Clarita Diet (2017) - S01E10 - Baka, bilis y bates de beisbol",
+     "link": "http://archive.org/download/20_20190802/FFF/10.mp4",
+     "desc": "Dr. Wolf is ready to get down to work, but with Sheila growing more aggressive by the minute, Joel worries it may be too late."
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Santa Clarita Diet (2017) - S01E11",
+     "link": "http://archive.org/download/10_20190802_201908/X/5.mp4",
+     "desc": "Santa Clarita Diet (2017) - temporada 1, episodio 11"
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Santa Clarita Diet (2017) - S01E12",
+     "link": "http://archive.org/download/10_20190802_201908/X/6.mp4",
+     "desc": "Santa Clarita Diet (2017) - temporada 1, episodio 12"
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Santa Clarita Diet (2017) - S01E13",
+     "link": "http://archive.org/download/10_20190802_201908/X/7.mp4",
+     "desc": "Santa Clarita Diet (2017) - temporada 1, episodio 13"
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "Santa Clarita Diet (2017) - S01E14",
+     "link": "http://archive.org/download/10_20190802_201908/X/8.mp4",
+     "desc": "Santa Clarita Diet (2017) - temporada 1, episodio 14"
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "Santa Clarita Diet (2017) - S01E15",
+     "link": "http://archive.org/download/10_20190802_201908/X/9.mp4",
+     "desc": "Santa Clarita Diet (2017) - temporada 1, episodio 15"
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "Santa Clarita Diet (2017) - S01E16",
+     "link": "http://archive.org/download/10_20190802_201908/X/10.mp4",
+     "desc": "Santa Clarita Diet (2017) - temporada 1, episodio 16"
+    },
+    {
+     "t": 2,
+     "e": 1,
+     "titulo": "Santa Clarita Diet (2017) - S02E01 - Ninguna familia es perfecta",
+     "link": "http://archive.org/download/20_20190802/FFF/11.mp4",
+     "desc": "OK, let's see here: Joel's stuck in an asylum, Sheila's chained to a pole, and Abby's on the hunt for Serbian bile. Yep, sounds about right."
+    },
+    {
+     "t": 2,
+     "e": 2,
+     "titulo": "Santa Clarita Diet (2017) - S02E02 - Coyote en ropa deportiva",
+     "link": "http://archive.org/download/20_20190802/FFF/12.mp4",
+     "desc": "Eager to secure a lucrative new listing, Joel and Sheila brainstorm how to knock rival realtors out of contention ... without resorting to murder."
+    },
+    {
+     "t": 2,
+     "e": 3,
+     "titulo": "Santa Clarita Diet (2017) - S02E03 - Zona gris moral",
+     "link": "http://archive.org/download/20_20190802/FFF/13.mp4",
+     "desc": "After an old nemesis asks for a favor, Joel and Sheila find themselves neck deep in Nazis, raffle tickets and surprisingly stunning woodwork."
+    },
+    {
+     "t": 2,
+     "e": 4,
+     "titulo": "Santa Clarita Diet (2017) - S02E04 - La reina de Inglaterra",
+     "link": "http://archive.org/download/20_20190802/FFF/14.mp4",
+     "desc": "Eric's having girl problems, Abby's rage is showing, there's a talking head in the basement, and now -- sheesh -- the neighbor wants lasagna."
+    },
+    {
+     "t": 2,
+     "e": 5,
+     "titulo": "Santa Clarita Diet (2017) - S02E05 - Todo sale como lo planeamos",
+     "link": "http://archive.org/download/20_20190802/FFF/15.mp4",
+     "desc": "A snarky online review comes back to haunt Joel. Meanwhile, Sheila's new friendship proves problematic, and Abby leans into her new persona."
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/187/468729.jpg"
+  },
+  {
+   "nombre": "Oscuro deseo (2020)",
+   "anio": "2020",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/389/972735.jpg",
+   "plot": "Married Alma spends a fateful weekend away from home that ignites passion, ends in tragedy and leads her to question the truth about those close to her.",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "Oscuro deseo (2020) - S01E01 - ES SOLO SEXO",
+     "link": "http://archive.org/download/od1b1gjjhed/od1b1gjjhed.mp4",
+     "desc": "A law professor overhears her husband in a suspicious phone conversation, and later visits her recently divorced friend, who drags her to a nightclub. "
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "Oscuro deseo (2020) - S01E02 - UNA ULTIMA NOCHE DE PASION",
+     "link": "http://archive.org/download/od1b1gjjhed/od1b2ghfgby.mp4",
+     "desc": "Alma tries to set boundaries with Darío, and later walks in on a scene that supports her suspicions about Leonardo. Zoe questions her sexual identity. "
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "Oscuro deseo (2020) - S01E03 - ESO QUE LOS NORMALES LLAMAN AMOR",
+     "link": "http://archive.org/download/od1b1gjjhed/od1b3jssjns.mp4",
+     "desc": "When forensic evidence suggests Brenda had just met with a lover, the police focus their efforts on identifying him. Darío gets Alma to open up to him. "
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "Oscuro deseo (2020) - S01E04 - PERO EL AMOR ESA PALABRA",
+     "link": "http://archive.org/download/od1b1gjjhed/od1b4jwhdb.mp4",
+     "desc": "Alma reveals her lover's name to Esteban, who pays him a visit. Darío finds an upsetting photo in his mom's room. Zoe tries to figure out who Animus is. "
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "Oscuro deseo (2020) - S01E05 - QUE SABES ACERCA DE DARIO GUERRA",
+     "link": "http://archive.org/download/od1b1gjjhed/od1b5hsjb.mp4",
+     "desc": "At the hotel, Darío spies on the anniversary celebration. Esteban digs deeper into Daríos's background and finds a connection to an old murder case. "
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "Oscuro deseo (2020) - S01E06 - EXTRAÑANDO LOS VIEJOS TIEMPOS",
+     "link": "http://archive.org/download/od1b6hfh/od1b6hfh.mp4",
+     "desc": "Esteban shows Alma a case file. Zoe follows a GPS signal in hopes of finding Animus. Security video footage reveals the last person who visited Brenda. "
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "Oscuro deseo (2020) - S01E07 - TE METISTE CON LA MUJER EQUIVOCADA",
+     "link": "http://archive.org/download/od1b6hfh/od1b7hgiuf.mp4",
+     "desc": "Flashbacks reveal the start of Lucinda's illness. To test a theory Esteban has, Alma follows his instructions and asks Darío to meet her at a motel. "
+    },
+    {
+     "t": 1,
+     "e": 8,
+     "titulo": "Oscuro deseo (2020) - S01E08 - EL CORAZON DELATOR",
+     "link": "http://archive.org/download/od1b6hfh/od1b8djjs.mp4",
+     "desc": "Alma has second thoughts about leading Darío into Esteban's trap and starts to panic. Meanwhile, Leonardo begins to suspect his wife is cheating on him. "
+    },
+    {
+     "t": 1,
+     "e": 9,
+     "titulo": "Oscuro deseo (2020) - S01E09 - UN PERVERSO JUEGO DE ESPEJOS",
+     "link": "http://archive.org/download/od1b6hfh/od1b9xxnxhs.mp4",
+     "desc": "Leonardo orders an exhumation. A flashback reveals the rest that transpired between Esteban and Darío. Zoe receives a surprise visitor at school. "
+    },
+    {
+     "t": 1,
+     "e": 10,
+     "titulo": "Oscuro deseo (2020) - S01E10 - ESA INSTANTANEA MUERTE ES BELLA",
+     "link": "http://archive.org/download/od1b10gdjj/od1b10gdjj.mp4",
+     "desc": "Zoe is taken on a mysterious outing. A clue at Darío's shop leads Alma to a horrifying realization. Esteban's review of the security videos pays off. "
+    },
+    {
+     "t": 1,
+     "e": 11,
+     "titulo": "Oscuro deseo (2020) - S01E11 - NADA ES LO QUE PARECE",
+     "link": "http://archive.org/download/od1b10gdjj/od1b11gbufd.mp4",
+     "desc": "Evidence found at the picnic site spurs Leonardo to hunt down Darío. Later, after begging Alma not to air their dirty laundry, he suffers a breakdown. "
+    },
+    {
+     "t": 1,
+     "e": 12,
+     "titulo": "Oscuro deseo (2020) - S01E12 - NOS HEMOS EQUIVOCADO TANTO",
+     "link": "http://archive.org/download/od1b10gdjj/od1b12dsfdgqw.mp4",
+     "desc": "Esteban asks Vallejo to steal police evidence. Leonardo makes an admission to his brother, and recalls his final meeting with Brenda at her home. "
+    },
+    {
+     "t": 1,
+     "e": 13,
+     "titulo": "Oscuro deseo (2020) - S01E13 - TU SOLO FUISTE UNA INOCENTE VICTIMA",
+     "link": "http://archive.org/download/od1b10gdjj/od1b13hdhc.mp4",
+     "desc": "A gruesome find is made. Esteban gets hold of Leonardo's phone records and shows them to Alma. Zoe detects Animus's phone signal and zeros in on it. "
+    },
+    {
+     "t": 1,
+     "e": 14,
+     "titulo": "Oscuro deseo (2020) - S01E14 - DOS VERDADES Y MENTIRAS",
+     "link": "http://archive.org/download/od1b10gdjj/od1b14xcvsv.mp4",
+     "desc": "The police apprehend a suspect carrying the evidence bag from Brenda's case. Alma demands answers from Darío. Leonardo's medical test results come back. "
+    },
+    {
+     "t": 1,
+     "e": 15,
+     "titulo": "Oscuro deseo (2020) - S01E15 - NUNCA HABLAMOS DE AMOR",
+     "link": "http://archive.org/download/pod-1b-15/Pod1b15.mp4",
+     "desc": "Lucinda insists she's owed money. García reviews the security videos and gets suspicious. Leonardo reveals what happened the last time he saw Brenda. "
+    },
+    {
+     "t": 1,
+     "e": 16,
+     "titulo": "Oscuro deseo (2020) - S01E16 - APOCALIPSIS 21 8 EL FUEGO ES ENCENDIDO EN SU IRA",
+     "link": "http://archive.org/download/pod-1b-15/Pod1b16.mp4",
+     "desc": "The man who stole the evidence related to Brenda's case tells García who hired him. Darío remembers where Esteban held him captive and returns there. "
+    },
+    {
+     "t": 1,
+     "e": 17,
+     "titulo": "Oscuro deseo (2020) - S01E17 - MATAMOS LO QUE AMAMOS",
+     "link": "http://archive.org/download/pod-1b-15/Pod1b17.mp4",
+     "desc": "Zoe makes a confession to her mom. On the run, Leonardo calls Esteban for help. García obtains an audio recording from the last phone call Brenda made. "
+    },
+    {
+     "t": 1,
+     "e": 18,
+     "titulo": "Oscuro deseo (2020) - S01E18 - LA RESPUESTA SIEMPRE ESTUVO AHI",
+     "link": "http://archive.org/download/pod-1b-15/Pod1b18.mp4",
+     "desc": "An unexpected encounter answers Alma's lingering questions about the past weeks. García receives forensic results from the textile factory explosion."
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/389/972735.jpg"
+  },
+  {
+   "nombre": "What If...? (2021)",
+   "anio": "2021",
+   "genero": "",
+   "poster": "https://static.tvmaze.com/uploads/images/original_untouched/543/1358372.jpg",
+   "plot": "What If…? flips the script on the MCU by reimagining events from the films in unexpected ways. Marvel Studios' first animated series focuses on different heroes from the MCU, featuring a voice cast that includes a host of stars who reprise their roles.",
+   "temporadas": [
+    1
+   ],
+   "episodios": [
+    {
+     "t": 1,
+     "e": 1,
+     "titulo": "What If...? (2021) - S01E01",
+     "link": "https://archive.org/download/00naran/a1.mp4",
+     "desc": "After an ambush in the lab, Peggy Carter steps in and takes the Super Soldier serum and uses her newfound power and strength to charge right into battle. "
+    },
+    {
+     "t": 1,
+     "e": 2,
+     "titulo": "What If...? (2021) - S01E02",
+     "link": "https://archive.org/download/00naran/a2.mp4",
+     "desc": "What would have happened if T'Challa and not Peter Quill were picked up by Yondu as a child and became Star-Lord?"
+    },
+    {
+     "t": 1,
+     "e": 3,
+     "titulo": "What If...? (2021) - S01E03",
+     "link": "https://archive.org/download/00naran/a3.mp4",
+     "desc": "Nick Fury struggles to launch The Avengers when candidates are targeted by a serial killer. Meanwhile, Loki presented himself to the Earth governments as king of Asgard using all his diplomacy."
+    },
+    {
+     "t": 1,
+     "e": 4,
+     "titulo": "What If...? (2021) - S01E04",
+     "link": "https://archive.org/download/00naran/a4.mp4",
+     "desc": "After losing the love of his life in a car crash, Doctor Strange becomes consumed with finding a spell that can bring Christine back to life."
+    },
+    {
+     "t": 1,
+     "e": 5,
+     "titulo": "What If...? (2021) - S01E05",
+     "link": "https://archive.org/download/00naran/a5.mp4",
+     "desc": "When The Avengers are infected by a zombie plague, surviving heroes search for a cure."
+    },
+    {
+     "t": 1,
+     "e": 6,
+     "titulo": "What If...? (2021) - S01E06",
+     "link": "https://archive.org/download/00naran/a6.mp4",
+     "desc": "An American soldier called Killmonger rescues Tony Stark when his Humvee is attacked in Afghanistan. "
+    },
+    {
+     "t": 1,
+     "e": 7,
+     "titulo": "What If...? (2021) - S01E07",
+     "link": "https://archive.org/download/00naran/a7.mp4",
+     "desc": "Thor, who never learned to be a good hero, throws an out-of-control intergalactic party on Earth. He learns a neat trick the Skrulls can do, then meets Jane Foster for the first time."
+    }
+   ],
+   "fondo": "https://static.tvmaze.com/uploads/images/original_untouched/543/1358372.jpg"
   }
  ],
  "canales": [
