@@ -20,7 +20,10 @@
    },
    "contenido": "11.625 peliculas + 2.858 series",
    "idioma": "español latino",
-   "tipo": "api-rest"
+   "tipo": "api-rest",
+   "peliculas": 9884,
+   "series": 2745,
+   "nota": "catalogo API completo (todas las peliculas y series)"
   },
   {
    "nombre": "HogarTV (API)",
