@@ -6,7 +6,7 @@
    "servidor": "http://stalkertvlatinopanel.com:8080",
    "usuario": "visual04",
    "password": "visual04",
-   "contenido": "11.070 peliculas + 2.829 series (112.176 episodios) + 1.137 canales en vivo",
+   "contenido": "11.070 peliculas + 2.840 series (112.377 episodios) + 1.137 canales en vivo (mas 78 peliculas extra verificadas en pelis-extra.json)",
    "idioma": "español latino",
    "tipo": "xtream"
   },
