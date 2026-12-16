@@ -1,0 +1,710 @@
+{
+ "fuente": "PS3FLIX + david2803/Iptv (verificado 1x1: HEAD + ffprobe)",
+ "actualizado": "2026-12-16",
+ "total": 78,
+ "peliculas": [
+  {
+   "nombre": "¿Cuánto Vale La Vida? (2021)",
+   "grupo": "DRAMA",
+   "poster": "https://image.tmdb.org/t/p/w154/rukf2HxdOcpL6hNswFmbHrrZJ5T.jpg",
+   "link": "https://archive.org/download/00-coco/CU4NT0V4L3L4V1D4.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg\" group-title=\"PELICULA LATINO | COMEDIA\",¿Qué Fue Del Sr Cha?",
+   "grupo": "COMEDIA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTcwMTVjYzktYzRlOS00Yzk1LTkyZjgtN2Q2MWNkNzY3NDM3XkEyXkFqcGdeQXVyNjEwNTM2Mzc@._V1_UX182_CR0,0,182,268_AL_.jpg",
+   "link": "https://archive.org/download/qu3fu3ch4o/qu3fu3ch4o.mp4",
+   "calidad": "1080p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "007 - Skyfall (2012)",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://i.ibb.co/GpfLbHm/007-Skyfall.jpg",
+   "link": "http://archive.org/download/mio53_yopmail_7/7.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "007 - Spectre (2015)",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://i.ibb.co/kg3FFwh/007-Spectre.jpg",
+   "link": "http://archive.org/download/mio53_yopmail_8/8.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "12 Años de esclavitud",
+   "grupo": "DRAMA",
+   "poster": "https://home.pelisplus.lat/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F1OoCd3fmjPHt9iCR4QxNGGrDyI0.jpg&w=256&q=75",
+   "link": "https://archive.org/download/logo-2_20230628/124no.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg\" group-title=\"PELICULA LATINO | DRAMA\",3 GENERACIONES",
+   "grupo": "DRAMA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTk1MTIwOTMwNl5BMl5BanBnXkFtZTgwODQzNjY5MTI@._V1_UX182_CR0,0,182,268_AL_.jpg",
+   "link": "http://archive.org/download/fb-img-1591912536797/7r3s%2063n3r4c1ion3s.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "A DOS METROS DE TI",
+   "grupo": "COMEDIA",
+   "poster": "http://archive.org/download/ec649aedfbd984d2e5a58e341cda8711/a-dos-metros-de-ti.jpg ",
+   "link": "http://archive.org/download/rasecaral42_gmail_45/P/2mtu.mkv",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg \" group-title=\"PELICULA LATINO | TERROR\",A NASTY PIECE OF WORK (2019)",
+   "grupo": "TERROR",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTUxODAwMTM2MV5BMl5BanBnXkFtZTgwNzczMTAxNjE@._V1_UX182_CR0,0,182,268_AL_.jpg ",
+   "link": "http://ia601401.us.archive.org/10/items/000_20191221/5.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "A Nice Girl Lik You",
+   "grupo": "COMEDIA",
+   "poster": "https://cuevana3.io/wp-content/uploads/2021/10/a-nice-girl-like-you-49739-poster-200x300.jpg",
+   "link": "https://archive.org/download/a-nice-girl-like-you/a%20nice%20girl%20like%20you.ia.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "A PRUEBA DE HOMBRES",
+   "grupo": "COMEDIA",
+   "poster": "http://archive.org/download/ec649aedfbd984d2e5a58e341cda8711/carteles-14751.jpg ",
+   "link": "http://archive.org/download/PaqueteClinico1/APruebaDeHombresPeliculaCompletaEnEspaolLatinoYoutube454544545.mp4",
+   "calidad": "480p",
+   "audio": "und",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg \" group-title=\"PELICULA LATINO | TERROR\",ABDUCTED:THE MARY STAUFFER STORY (2019)",
+   "grupo": "TERROR",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNmY1Yzc0YjUtOTM5MS00M2U1LTkxODMtNjU3Y2ExMGRlZTE5XkEyXkFqcGdeQXVyNTM3MDMyMDQ@._V1_UY268_CR87,0,182,268_AL_.jpg ",
+   "link": "http://ia801504.us.archive.org/7/items/000_20200306_20200306_0448/02.mp4",
+   "calidad": "480p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "a-nice-girl-like you",
+   "grupo": "COMEDIA",
+   "poster": "https://m.media-amazon.com/images/I/81svsnQcfiL._SL1500_.jpg",
+   "link": "https://archive.org/download/a-nice-girl-like-you/a%20nice%20girl%20like%20you.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "AKIRA ESPAÑOL",
+   "grupo": "ANIMACION",
+   "poster": "http://archive.org/download/4k-1r-4-3sp/4k1r4%203sp.jpg",
+   "link": "http://archive.org/download/4k-1r-4-3sp_202101/4k1r4%203sp.mkv",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg\" group-title=\"PELICULA LATINO | CIENCIA FICCION\",Alien warfare (2019)",
+   "grupo": "CIENCIA FICCION",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNWViOWNlZjQtMzJlNi00OTg0LTg3N2QtYWU0NmIxOGU2ODk4XkEyXkFqcGdeQXVyNDk0NDc0Nzk@._V1_UX182_CR0,0,182,268_AL_.jpg",
+   "link": "http://ia801409.us.archive.org/33/items/ziduyaliri_mail-register_002/002.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Alien",
+   "grupo": "CIENCIA FICCION",
+   "poster": "https://i.ibb.co/JKcw6MJ/gsdhsdhsd.jpg",
+   "link": "https://archive.org/download/aloctpsj/Lunes/aloctpsj.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Alita Battle Angel",
+   "grupo": "CIENCIA FICCION",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTQzYWYwYjctY2JhZS00NTYzLTllM2UtZWY5ZTk0NmYwYzIyXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/whats-app-audio-2021-05-21-at-7.37.12-pm/4l1ta.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Alguien como él (2021)",
+   "grupo": "ROMANCE",
+   "poster": "https://image.tmdb.org/t/p/w300/kW3AG5NHoyq52dcSbMiFB6LyHvk.jpg",
+   "link": "https://archive.org/download/00azucar/SDR/4LG1ENC0M03L.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Amarrados al amor (2022)",
+   "grupo": "ROMANCE",
+   "poster": "https://image.tmdb.org/t/p/w300/pDQOXcUs4hJvLlpkYn5VK0szzZF.jpg",
+   "link": "https://archive.org/download/ck-2_20210106/4M4RR4D0S.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Altares Sin Amor",
+   "grupo": "DRAMA",
+   "poster": "https://image.tmdb.org/t/p/w154/cD4uQM8oF2oEEn2mMuaImVvGkto.jpg",
+   "link": "https://archive.org/download/00-trorinja/4LTARESS1N4M0R.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg\" group-title=\"PELICULA LATINO | ACCION\",Amenaza en lo profundo (2020)",
+   "grupo": "ACCION",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNzM0OGZiZWItYmZiNC00NDgzLTg1MjMtYjM4MWZhOGZhMDUwXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_UX182_CR0,0,182,268_AL_.jpg",
+   "link": "http://ia801400.us.archive.org/7/items/000_20200402/07.mp4",
+   "calidad": "480p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Anaconda 2: En busca de la orquidia sangrienta",
+   "grupo": "CIENCIA FICCION",
+   "poster": "http://archive.org/download/buff_20210124/Anaconda-2-En-busca-de-la-orquidia-sangrienta.jpg",
+   "link": "https://archive.org/download/00300_20190920/00300.mkv",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Amor De Cuento",
+   "grupo": "ROMANCE",
+   "poster": "https://m.media-amazon.com/images/M/MV5BZmJmZTk0Y2MtY2QyZS00YjI0LWI3MmMtZDI5ZTUwYjA4NWFjXkEyXkFqcGdeQXVyMTAyMjQ3NzQ1._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/00-sierte/4m0rcu3n.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg \" group-title=\"PELICULA LATINO | TERROR\",ANABELLE 3",
+   "grupo": "TERROR",
+   "poster": "https://m.media-amazon.com/images/M/MV5BYmI4NDNiMmQtZTFkYi00ZDVmLThlYTAtMWJlMjU1M2I2ZmViXkEyXkFqcGdeQXVyNjg2NjQwMDQ@._V1_UX182_CR0,0,182,268_AL_.jpg ",
+   "link": "http://archive.org/download/00100rrt/020000511RE.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Años De Perro",
+   "grupo": "COMEDIA",
+   "poster": "https://image.tmdb.org/t/p/w154/1k2tOu6DWFxsSTbzg3zmlFLbgq8.jpg",
+   "link": "https://archive.org/download/cacahu/an0sp3rr.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Apolo 10 Una infancia espacial",
+   "grupo": "ANIMACION",
+   "poster": "https://image.tmdb.org/t/p/w185/fBShWJhX4oMlDicPHocQc7wDPlt.jpg",
+   "link": "https://archive.org/download/00naran/fgtyko/4p0l.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg \" group-title=\"PELICULA LATINO | TERROR\",ASI EN LA TIERRA COMO EL INFIERNO",
+   "grupo": "TERROR",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTQzNzg0NDI2MF5BMl5BanBnXkFtZTgwMzgxNzY2MTE@._V1_UX182_CR0,0,182,268_AL_.jpg ",
+   "link": "http://ia801401.us.archive.org/10/items/0_20200519/05.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Assasins Creed",
+   "grupo": "CIENCIA FICCION",
+   "poster": "http://archive.org/download/buff_20210124/Assasins-Creed.jpg",
+   "link": "https://ia601509.us.archive.org/32/items/nhu9tdftu/cvovcc.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg \" group-title=\"PELICULA LATINO | TERROR\",ASYLUM OF FEAR (2018)",
+   "grupo": "TERROR",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNTFlM2RmZTAtOTg1Ni00NDlkLWJkMTEtMGIwODMzNjNmYjE4XkEyXkFqcGdeQXVyMjM0MzY5NjU@._V1_UX182_CR0,0,182,268_AL_.jpg ",
+   "link": "http://ia801405.us.archive.org/20/items/000_20200108_202001/1.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg \" group-title=\"PELICULA LATINO | TERROR\",ASYLUM:TWISTED HORROR AND FANTASY TALES (2020)",
+   "grupo": "TERROR",
+   "poster": "https://m.media-amazon.com/images/M/MV5BY2RhMjM3ODMtOWU1MC00ODE4LWI1NTktYmY1MzZiOWVkZjZkXkEyXkFqcGdeQXVyNzc0MTgzMzU@._V1_UX182_CR0,0,182,268_AL_.jpg ",
+   "link": "http://ia801502.us.archive.org/15/items/000_20201007/000013.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg\" group-title=\"PELICULA LATINO | DRAMA\",Avenida Cloverfield 10",
+   "grupo": "DRAMA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMjEzMjczOTIxMV5BMl5BanBnXkFtZTgwOTUwMjI3NzE@._V1_UX182_CR0,0,182,268_AL_.jpg",
+   "link": "http://archive.org/download/4QU4M4N000_201904/4V3N1D4%20CR0083RF1L11.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "BAC Nord Brigada De Investigación (2021)",
+   "grupo": "ACCION",
+   "poster": "https://image.tmdb.org/t/p/w154/r2NnRp4mi4G3e0x9zINQIcnGNd8.jpg",
+   "link": "https://archive.org/download/00-jicama/B4CN0RD.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Bajo El Hechizo Del Amor (2021)",
+   "grupo": "ROMANCE",
+   "poster": "https://image.tmdb.org/t/p/w154/wNDu6aBv0yynUr8TcvSLUe8QLPt.jpg",
+   "link": "https://archive.org/download/00-jicama/B4J03LH3CHIS0.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Bahía de invierno (2021)",
+   "grupo": "ROMANCE",
+   "poster": "https://image.tmdb.org/t/p/w300/qIEVgsk9art4MY1O5hxQ0uvBrzv.jpg",
+   "link": "https://archive.org/download/00azucar/SDR/B41A.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg group-title=\" group-title=\"PELICULA LATINO | LATINO EXTRA\",BAMBOO EN EL INVIERNO",
+   "grupo": " group-title=",
+   "poster": "https://m.media-amazon.com/images/M/MV5BZDE3MGVhOGMtMGE0NC00MzA0LWFiMzgtMTJjMWJjYWUwNmI2XkEyXkFqcGdeQXVyNTM3MDMyMDQ@._V1_UY268_CR9,0,182,268_AL_.jpg group-title=",
+   "link": "http://archive.org/download/peliculas-cristianas/Bamboo%20en%20el%20Invierno.mkv",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Barbie Chelsea el cumpleanos perdido",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://image.tmdb.org/t/p/w154/fuV4ybeV2PRd4WjTsEYqxkcIpMy.jpg",
+   "link": "https://archive.org/download/00-sierte/b4rb13.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Barbie Grandes Sueños En La Gran Ciudad (2021)",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://image.tmdb.org/t/p/w154/8PCeAhmRkiWYLBq0quetaFrHZp3.jpg",
+   "link": "https://archive.org/download/00-jicama/B4RB1E.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "BATALLA EXTREMA!! LOS TRES GRANDES SUPER SAIYAJIN",
+   "grupo": "ANIMACION",
+   "poster": "http://archive.org/download/entertaiment09/B474LL43X7R3M4.jpg",
+   "link": "http://archive.org/download/cocinillas-17508325-115878909-1706x-960/7.mkv",
+   "calidad": "480p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Bartkowiak",
+   "grupo": "ACCION",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNmIwOTc1ZmQtNjdiMy00NWVmLWE3ODktNmM0NmMwNmRmMDk3XkEyXkFqcGdeQXVyMTEzMTI1Mjk3._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/pacto1/b4rt.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Batman The Long Halloween Part Two",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BYTZkZTM0NjYtN2Q2OS00YThjLWFkYTAtZDAwOWM3NjY1YjlhXkEyXkFqcGdeQXVyMTEyNzgwMDUw._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/pacto1/baha.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Batman The Long Halloween Part One",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://img.repelis.id/cover/batman-the-long-halloween-part-one-2-1624327802.jpg",
+   "link": "https://archive.org/download/fdr_20210624/b4th4l.mp4",
+   "calidad": "480p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "BIA Un Mundo Al Revés",
+   "grupo": "COMEDIA",
+   "poster": "https://image.tmdb.org/t/p/w154/3zV7PVZeDF3ebqArBwsjmyY8TO.jpg",
+   "link": "https://archive.org/download/esd_20210305/b1a.mp4",
+   "calidad": "1080p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Bienvenido Al Mundo De Los Ogglies",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BZjNmNWZjNTMtZjBjOS00ODVlLTk5YmUtMzNhOTQ5NzUxZGExXkEyXkFqcGdeQXVyMjMwODE4ODI@._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/00chayo/rt/0gg1.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Bill and Ted's bogus journey",
+   "grupo": "CIENCIA FICCION",
+   "poster": "https://i.ibb.co/fMpyvdP/Bill-and-Ted-s-bogus-journey-Copiar.jpg",
+   "link": "https://archive.org/download/bill-and-teds-excellent-adventure/algo/El%20alucinante%20viaje%20de%20Bill%20y%20Ted%20%281991%29.mkv",
+   "calidad": "1080p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Bill and Ted excellent adventure",
+   "grupo": "CIENCIA FICCION",
+   "poster": "https://i.ibb.co/QQ0fMCR/Bill-and-Ted-excellent-adventure-Copiar.jpg",
+   "link": "https://archive.org/download/bill-and-teds-excellent-adventure/algo/Bill%20And%20Teds%20Excellent%20Adventure.mkv",
+   "calidad": "1080p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Blade Runner (1982)",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://archive.org/download/bla2por/blapor.png",
+   "link": "https://archive.org/download/006_20200426/006.mkv",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "BOAT TRIP Este barco es un peligro",
+   "grupo": "COMEDIA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMjAxNzQ4MjczMV5BMl5BanBnXkFtZTYwNjEzNTk5._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/c18c087a-b078-45f5-ba8a-d966acb2b669/b04t.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Cacería Jurásica (2021)",
+   "grupo": "CIENCIA FICCION",
+   "poster": "https://image.tmdb.org/t/p/w300/wto7rICtlIr8MpekJhhnh2CPBK6.jpg",
+   "link": "https://archive.org/download/00azucar/SDR/C4C3R1.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Caos",
+   "grupo": "CIENCIA FICCION",
+   "poster": "https://i.ibb.co/n65z2fs/caos1.jpg",
+   "link": "https://archive.org/download/tinaco_20210405/Ch40s.mkv",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Cerca de ti",
+   "grupo": "DRAMA",
+   "poster": "https://image.tmdb.org/t/p/w185/gNwvuL1ybHSro7K79VAxdsfG7qj.jpg",
+   "link": "https://archive.org/download/descarga_202101/hgty/c3rc4.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "CHARLIE Y LA FABRICA DE CHOCOLATES",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BNjcxMjg1Njg2NF5BMl5BanBnXkFtZTcwMjQ4NzMzMw@@._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/flor_20210624/CH4R.mp4",
+   "calidad": "720p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Chica Skater",
+   "grupo": "DRAMA",
+   "poster": "https://image.tmdb.org/t/p/w154/5X12L80iPN51xkA8p395hRlV6UI.jpg",
+   "link": "https://archive.org/download/dfrte/ch1k4sk4.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Cielo de Medianoche",
+   "grupo": "CIENCIA FICCION",
+   "poster": "http://archive.org/download/buff_20210124/medianoche.png",
+   "link": "https://ia601508.us.archive.org/18/items/hydrogen_202101/1_5154673870094991849.mp4",
+   "calidad": "1080p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg \" group-title=\"PELICULA LATINO | COMEDIA\",CJ7",
+   "grupo": "COMEDIA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTUxNTQxNTY5OF5BMl5BanBnXkFtZTcwNjEyNjg1MQ@@._V1_UX182_CR0,0,182,268_AL_.jpg ",
+   "link": "http://ia601402.us.archive.org/28/items/ziduyaliri_mail-register_06/06.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "CIELO ROJO SANGRE",
+   "grupo": "TERROR",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMDQ0MWEzMDEtMGZmNC00NjQ0LWJlNDItZDMyNDc5MmFkODJjXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/02sssd/c1el0r0j0.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "COMO HACKEAR A TU JEFE",
+   "grupo": "COMEDIA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BZWZhMjY5YmQtMmJmNC00YWFiLWExYzEtYTczODM4YjdjMjYxXkEyXkFqcGdeQXVyMzMyNjg0MTc@._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/0hyu_20210713/c0m0h4ck.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg\" group-title=\"PELICULA LATINO | ACCION\",Contrabando",
+   "grupo": "ACCION",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMjE3NzY5NTg0OF5BMl5BanBnXkFtZTcwODk4MzgxNw@@._V1_UX182_CR0,0,182,268_AL_.jpg",
+   "link": "http://ia601509.us.archive.org/16/items/2_20191128_20191128_1720/16.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Cowboys & Aliens",
+   "grupo": "CIENCIA FICCION",
+   "poster": "http://archive.org/download/buff_20210124/vaqueros-vs-aliens.jpg",
+   "link": "https://ia601402.us.archive.org/24/items/uranion/1_5102974163342065908mh.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Crónicas de Navidad",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://i.ibb.co/5kz8kN0/Cronicas-DENavidad.jpg",
+   "link": "http://ia801502.us.archive.org/1/items/The.Predator.BRSf.Latino489498498494/Cr0nicaNav1dad.m1080p.Castellano64867489749486498.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Cuentos Al Caer La Noche (2021)",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://image.tmdb.org/t/p/w154/ysJte1iqN8pFQ470tumnViB1wHP.jpg",
+   "link": "https://archive.org/download/00-coco/CU3NTOSD3L4N0CH3.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "DANIEL EL TRAVIESO",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BOWY1NGQ3YjktMmU0MS00Y2YyLThlOGEtNTNjNDJkNjVjZTM4XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_FMjpg_UX1000_.jpg",
+   "link": "http://archive.org/download/02_20200612/02.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "DC SUPER HERO GIRLS LEGENDS OF ATLANTIS",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BOGMzNDQ2NDEtODFkNS00NzQ1LWJiOGMtYjZiZDBjYmY5NmQ3XkEyXkFqcGdeQXVyMzYyODU2NTU@._V1_FMjpg_UX1000_.jpg",
+   "link": "http://ia801506.us.archive.org/18/items/sototo_patonce_01/01.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "De La Nada Scooby Doo (2021)",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://image.tmdb.org/t/p/w154/x8GhefqOhKv8ilKC4UN5B2ax08.jpg",
+   "link": "https://archive.org/download/00-coco/D3L4N4D4.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "DEVUELVEME A MI GOHAN",
+   "grupo": "ANIMACION",
+   "poster": "http://archive.org/download/entertaiment09/D3VU3LV3M34M1G0H4N.jpg",
+   "link": "http://archive.org/download/cocinillas-17508325-115878909-1706x-960/1.mkv",
+   "calidad": "480p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg\" group-title=\"PELICULA LATINO | DRAMA\",DICHA",
+   "grupo": "DRAMA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BYmFjNWY5NjQtMTJiNC00NjFlLWIxMGQtNzhmMmQ0MjhiZjQyXkEyXkFqcGdeQXVyMTEyMjM2NDc2._V1_UX182_CR0,0,182,268_AL_.jpg",
+   "link": "https://archive.org/download/qu3fu3ch4o/d1ch4.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "DREAMER CAMINO HACIA LA VICTORIA",
+   "grupo": "DRAMA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BY2NjNjJkOTQtOTU1Ny00ZWYxLWFjOWYtYjZkOTg4MWU1MGYwXkEyXkFqcGdeQXVyNjc3MjQzNTI@._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/pacto1/DR34.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Dragon Fury (2021)",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://image.tmdb.org/t/p/w154/6WcJ4cV2Y3gnTYp5zHu968TYmTJ.jpg",
+   "link": "https://archive.org/download/00-jicama/DR4G0NFURY.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "Dulce Y Amargo",
+   "grupo": "COMEDIA",
+   "poster": "https://image.tmdb.org/t/p/w154/3yGwAPl6LWpi8QwHjwCMaqsPgNB.jpg",
+   "link": "https://archive.org/download/dfrte/dulc3y4m4.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "EL ATAQUE DEL DRAGON",
+   "grupo": "ANIMACION",
+   "poster": "http://archive.org/download/entertaiment09/3L474QU3D3LDR460N.jpg",
+   "link": "http://archive.org/download/cocinillas-17508325-115878909-1706x-960/13.mkv",
+   "calidad": "480p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "El Escape De Akilla",
+   "grupo": "DRAMA",
+   "poster": "https://image.tmdb.org/t/p/w154/vUejGoNyr6kyQ1NBApTzMKvhckY.jpg",
+   "link": "https://archive.org/download/h1erb4/3lsc4p3dek1ra.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "EL HOMBRE ARAÑA 1",
+   "grupo": "LATINO EXTRA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BZDEyN2NhMjgtMjdhNi00MmNlLWE5YTgtZGE4MzNjMTRlMGEwXkEyXkFqcGdeQXVyNDUyOTg3Njg@._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/desct_202107/h41.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "EL HOMBRE MAS FUERTE DE ESTE MUNDO",
+   "grupo": "ANIMACION",
+   "poster": "http://archive.org/download/entertaiment09/3LH0MBR3M45FU3R73D33573MUND0.png",
+   "link": "http://archive.org/download/cocinillas-17508325-115878909-1706x-960/2.mkv",
+   "calidad": "480p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "EL HOMBRE DEL AGUA",
+   "grupo": "DRAMA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BOWMzNzQ2YTctYmE1Ni00ZjUyLThlOWYtOGNhYmU1ZTkzOWIxXkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/0hyu_20210713/h0mbr34gu4.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "El Mapa De Los Instantes Perfectos",
+   "grupo": "DRAMA",
+   "poster": "https://image.tmdb.org/t/p/w154/foHto5PECzIaKT4ADV9x2nWY0jg.jpg",
+   "link": "https://archive.org/download/esd_20210305/3lm4p4d3l0s1nt4nt3s.mp4",
+   "calidad": "1080p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "EL PODER INVENSIBLE",
+   "grupo": "ANIMACION",
+   "poster": "http://archive.org/download/entertaiment09/3LP0D3R1NV3NC1BL3.png",
+   "link": "http://archive.org/download/cocinillas-17508325-115878909-1706x-960/8.mkv",
+   "calidad": "480p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "0,182,268_AL_.jpg \" group-title=\"PELICULA LATINO | COMEDIA\",EL PAQUETE",
+   "grupo": "COMEDIA",
+   "poster": "https://m.media-amazon.com/images/M/MV5BZmZiYTI2MDMtZjVkMi00YjhkLWI1ZDYtZjJjNzlhZmQ3NDUyXkEyXkFqcGdeQXVyNzA0ODkzNw@@._V1_UX182_CR0,0,182,268_AL_.jpg ",
+   "link": "http://ia601402.us.archive.org/22/items/6wQiVCGFZj4jj4A/6wQiVCGFZj4jj4A.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "EL REGRESO DEL GUERRERO LEGENDARIO",
+   "grupo": "ANIMACION",
+   "poster": "http://archive.org/download/entertaiment09/3LR3GR350D3L6U3RR3R0L363ND4R10.jpg",
+   "link": "http://archive.org/download/cocinillas-17508325-115878909-1706x-960/10.mkv",
+   "calidad": "480p",
+   "audio": "lat",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "El Resort Del Amor",
+   "grupo": "ROMANCE",
+   "poster": "https://m.media-amazon.com/images/M/MV5BZjhhN2RhNGMtM2VkYS00MjkwLTg4M2MtOWQ2ZTE2NTg0MTBmXkEyXkFqcGdeQXVyMDA4NzMyOA@@._V1_FMjpg_UX1000_.jpg",
+   "link": "https://archive.org/download/pacto1/r3s0r.mp4",
+   "calidad": "720p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  },
+  {
+   "nombre": "El rey del fin del mundo",
+   "grupo": "DRAMA",
+   "poster": "https://image.tmdb.org/t/p/w300/A1PrC0mVUcMNF1165I6yw2djuG3.jpg",
+   "link": "https://archive.org/download/00azucar/SDR/3LR3Y.mp4",
+   "calidad": "480p",
+   "audio": "spa",
+   "fuente": "PS3FLIX/archive.org"
+  }
+ ],
+ "nota": "Enlaces sobre archive.org y dl.dropbox.com. Audio en español verificado por pista (spa/lat) o marca de la fuente."
+}
