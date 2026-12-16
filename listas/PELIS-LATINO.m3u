@@ -1,5 +1,5 @@
 #EXTM3U
-# Panel Stalker (latino): peliculas VOD
+# Panel Stalker (latino): peliculas VOD (11.070 del panel Stalker, todas con portada) + extra latino verificado
 
 #EXTINF:-1 tvg-name="Catching Feelings (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6lIbEslUg7Cklsoc09a6yQ0cH6.jpg" group-title="ORIGINALES NETFLIX",Catching Feelings (2017)
 http://stalkertvlatinopanel.com:8080/movie/visual04/visual04/739968.mkv
@@ -22141,3 +22141,159 @@ http://stalkertvlatinopanel.com:8080/movie/visual04/visual04/793283.mkv
 http://stalkertvlatinopanel.com:8080/movie/visual04/visual04/793284.mkv
 #EXTINF:-1 tvg-name="Sunshine (2007)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mHyxp18J0ARdq41XgWMxLy1TLOn.jpg" group-title="CIENCIA FICCION",Sunshine (2007)
 http://stalkertvlatinopanel.com:8080/movie/visual04/visual04/793956.mkv
+#EXTINF:-1 tvg-name="¿Cuánto Vale La Vida? (2021)" tvg-logo="https://image.tmdb.org/t/p/w154/rukf2HxdOcpL6hNswFmbHrrZJ5T.jpg" group-title="PELICULA LATINO | DRAMA",¿Cuánto Vale La Vida? (2021)
+https://archive.org/download/00-coco/CU4NT0V4L3L4V1D4.mp4
+#EXTINF:-1 tvg-name="¿Qué Fue Del Sr Cha?" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTcwMTVjYzktYzRlOS00Yzk1LTkyZjgtN2Q2MWNkNzY3NDM3XkEyXkFqcGdeQXVyNjEwNTM2Mzc@._V1_UX182_CR0,0,182,268_AL_.jpg" group-title="PELICULA LATINO | COMEDIA",¿Qué Fue Del Sr Cha?
+https://archive.org/download/qu3fu3ch4o/qu3fu3ch4o.mp4
+#EXTINF:-1 tvg-name="007 - Skyfall (2012)" tvg-logo="https://i.ibb.co/GpfLbHm/007-Skyfall.jpg" group-title="PELICULA LATINO | LATINO EXTRA",007 - Skyfall (2012)
+http://archive.org/download/mio53_yopmail_7/7.mp4
+#EXTINF:-1 tvg-name="007 - Spectre (2015)" tvg-logo="https://i.ibb.co/kg3FFwh/007-Spectre.jpg" group-title="PELICULA LATINO | LATINO EXTRA",007 - Spectre (2015)
+http://archive.org/download/mio53_yopmail_8/8.mp4
+#EXTINF:-1 tvg-name="12 Años de esclavitud" tvg-logo="https://home.pelisplus.lat/_next/image?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F1OoCd3fmjPHt9iCR4QxNGGrDyI0.jpg&w=256&q=75" group-title="PELICULA LATINO | DRAMA",12 Años de esclavitud
+https://archive.org/download/logo-2_20230628/124no.mp4
+#EXTINF:-1 tvg-name="3 GENERACIONES" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTk1MTIwOTMwNl5BMl5BanBnXkFtZTgwODQzNjY5MTI@._V1_UX182_CR0,0,182,268_AL_.jpg" group-title="PELICULA LATINO | DRAMA",3 GENERACIONES
+http://archive.org/download/fb-img-1591912536797/7r3s%2063n3r4c1ion3s.mp4
+#EXTINF:-1 tvg-name="A DOS METROS DE TI" tvg-logo="http://archive.org/download/ec649aedfbd984d2e5a58e341cda8711/a-dos-metros-de-ti.jpg " group-title="PELICULA LATINO | COMEDIA",A DOS METROS DE TI
+http://archive.org/download/rasecaral42_gmail_45/P/2mtu.mkv
+#EXTINF:-1 tvg-name="A NASTY PIECE OF WORK (2019)" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTUxODAwMTM2MV5BMl5BanBnXkFtZTgwNzczMTAxNjE@._V1_UX182_CR0,0,182,268_AL_.jpg " group-title="PELICULA LATINO | TERROR",A NASTY PIECE OF WORK (2019)
+http://ia601401.us.archive.org/10/items/000_20191221/5.mp4
+#EXTINF:-1 tvg-name="A Nice Girl Lik You" tvg-logo="https://cuevana3.io/wp-content/uploads/2021/10/a-nice-girl-like-you-49739-poster-200x300.jpg" group-title="PELICULA LATINO | COMEDIA",A Nice Girl Lik You
+https://archive.org/download/a-nice-girl-like-you/a%20nice%20girl%20like%20you.ia.mp4
+#EXTINF:-1 tvg-name="A PRUEBA DE HOMBRES" tvg-logo="http://archive.org/download/ec649aedfbd984d2e5a58e341cda8711/carteles-14751.jpg " group-title="PELICULA LATINO | COMEDIA",A PRUEBA DE HOMBRES
+http://archive.org/download/PaqueteClinico1/APruebaDeHombresPeliculaCompletaEnEspaolLatinoYoutube454544545.mp4
+#EXTINF:-1 tvg-name="ABDUCTED:THE MARY STAUFFER STORY (2019)" tvg-logo="https://m.media-amazon.com/images/M/MV5BNmY1Yzc0YjUtOTM5MS00M2U1LTkxODMtNjU3Y2ExMGRlZTE5XkEyXkFqcGdeQXVyNTM3MDMyMDQ@._V1_UY268_CR87,0,182,268_AL_.jpg " group-title="PELICULA LATINO | TERROR",ABDUCTED:THE MARY STAUFFER STORY (2019)
+http://ia801504.us.archive.org/7/items/000_20200306_20200306_0448/02.mp4
+#EXTINF:-1 tvg-name="a-nice-girl-like you" tvg-logo="https://m.media-amazon.com/images/I/81svsnQcfiL._SL1500_.jpg" group-title="PELICULA LATINO | COMEDIA",a-nice-girl-like you
+https://archive.org/download/a-nice-girl-like-you/a%20nice%20girl%20like%20you.mp4
+#EXTINF:-1 tvg-name="AKIRA ESPAÑOL" tvg-logo="http://archive.org/download/4k-1r-4-3sp/4k1r4%203sp.jpg" group-title="PELICULA LATINO | ANIMACION",AKIRA ESPAÑOL
+http://archive.org/download/4k-1r-4-3sp_202101/4k1r4%203sp.mkv
+#EXTINF:-1 tvg-name="Alien warfare (2019)" tvg-logo="https://m.media-amazon.com/images/M/MV5BNWViOWNlZjQtMzJlNi00OTg0LTg3N2QtYWU0NmIxOGU2ODk4XkEyXkFqcGdeQXVyNDk0NDc0Nzk@._V1_UX182_CR0,0,182,268_AL_.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Alien warfare (2019)
+http://ia801409.us.archive.org/33/items/ziduyaliri_mail-register_002/002.mp4
+#EXTINF:-1 tvg-name="Alien" tvg-logo="https://i.ibb.co/JKcw6MJ/gsdhsdhsd.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Alien
+https://archive.org/download/aloctpsj/Lunes/aloctpsj.mp4
+#EXTINF:-1 tvg-name="Alita Battle Angel" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQzYWYwYjctY2JhZS00NTYzLTllM2UtZWY5ZTk0NmYwYzIyXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Alita Battle Angel
+https://archive.org/download/whats-app-audio-2021-05-21-at-7.37.12-pm/4l1ta.mp4
+#EXTINF:-1 tvg-name="Alguien como él (2021)" tvg-logo="https://image.tmdb.org/t/p/w300/kW3AG5NHoyq52dcSbMiFB6LyHvk.jpg" group-title="PELICULA LATINO | ROMANCE",Alguien como él (2021)
+https://archive.org/download/00azucar/SDR/4LG1ENC0M03L.mp4
+#EXTINF:-1 tvg-name="Amarrados al amor (2022)" tvg-logo="https://image.tmdb.org/t/p/w300/pDQOXcUs4hJvLlpkYn5VK0szzZF.jpg" group-title="PELICULA LATINO | ROMANCE",Amarrados al amor (2022)
+https://archive.org/download/ck-2_20210106/4M4RR4D0S.mp4
+#EXTINF:-1 tvg-name="Altares Sin Amor" tvg-logo="https://image.tmdb.org/t/p/w154/cD4uQM8oF2oEEn2mMuaImVvGkto.jpg" group-title="PELICULA LATINO | DRAMA",Altares Sin Amor
+https://archive.org/download/00-trorinja/4LTARESS1N4M0R.mp4
+#EXTINF:-1 tvg-name="Amenaza en lo profundo (2020)" tvg-logo="https://m.media-amazon.com/images/M/MV5BNzM0OGZiZWItYmZiNC00NDgzLTg1MjMtYjM4MWZhOGZhMDUwXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_UX182_CR0,0,182,268_AL_.jpg" group-title="PELICULA LATINO | ACCION",Amenaza en lo profundo (2020)
+http://ia801400.us.archive.org/7/items/000_20200402/07.mp4
+#EXTINF:-1 tvg-name="Anaconda 2: En busca de la orquidia sangrienta" tvg-logo="http://archive.org/download/buff_20210124/Anaconda-2-En-busca-de-la-orquidia-sangrienta.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Anaconda 2: En busca de la orquidia sangrienta
+https://archive.org/download/00300_20190920/00300.mkv
+#EXTINF:-1 tvg-name="Amor De Cuento" tvg-logo="https://m.media-amazon.com/images/M/MV5BZmJmZTk0Y2MtY2QyZS00YjI0LWI3MmMtZDI5ZTUwYjA4NWFjXkEyXkFqcGdeQXVyMTAyMjQ3NzQ1._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | ROMANCE",Amor De Cuento
+https://archive.org/download/00-sierte/4m0rcu3n.mp4
+#EXTINF:-1 tvg-name="ANABELLE 3" tvg-logo="https://m.media-amazon.com/images/M/MV5BYmI4NDNiMmQtZTFkYi00ZDVmLThlYTAtMWJlMjU1M2I2ZmViXkEyXkFqcGdeQXVyNjg2NjQwMDQ@._V1_UX182_CR0,0,182,268_AL_.jpg " group-title="PELICULA LATINO | TERROR",ANABELLE 3
+http://archive.org/download/00100rrt/020000511RE.mp4
+#EXTINF:-1 tvg-name="Años De Perro" tvg-logo="https://image.tmdb.org/t/p/w154/1k2tOu6DWFxsSTbzg3zmlFLbgq8.jpg" group-title="PELICULA LATINO | COMEDIA",Años De Perro
+https://archive.org/download/cacahu/an0sp3rr.mp4
+#EXTINF:-1 tvg-name="Apolo 10 Una infancia espacial" tvg-logo="https://image.tmdb.org/t/p/w185/fBShWJhX4oMlDicPHocQc7wDPlt.jpg" group-title="PELICULA LATINO | ANIMACION",Apolo 10 Una infancia espacial
+https://archive.org/download/00naran/fgtyko/4p0l.mp4
+#EXTINF:-1 tvg-name="ASI EN LA TIERRA COMO EL INFIERNO" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQzNzg0NDI2MF5BMl5BanBnXkFtZTgwMzgxNzY2MTE@._V1_UX182_CR0,0,182,268_AL_.jpg " group-title="PELICULA LATINO | TERROR",ASI EN LA TIERRA COMO EL INFIERNO
+http://ia801401.us.archive.org/10/items/0_20200519/05.mp4
+#EXTINF:-1 tvg-name="Assasins Creed" tvg-logo="http://archive.org/download/buff_20210124/Assasins-Creed.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Assasins Creed
+https://ia601509.us.archive.org/32/items/nhu9tdftu/cvovcc.mp4
+#EXTINF:-1 tvg-name="ASYLUM OF FEAR (2018)" tvg-logo="https://m.media-amazon.com/images/M/MV5BNTFlM2RmZTAtOTg1Ni00NDlkLWJkMTEtMGIwODMzNjNmYjE4XkEyXkFqcGdeQXVyMjM0MzY5NjU@._V1_UX182_CR0,0,182,268_AL_.jpg " group-title="PELICULA LATINO | TERROR",ASYLUM OF FEAR (2018)
+http://ia801405.us.archive.org/20/items/000_20200108_202001/1.mp4
+#EXTINF:-1 tvg-name="ASYLUM:TWISTED HORROR AND FANTASY TALES (2020)" tvg-logo="https://m.media-amazon.com/images/M/MV5BY2RhMjM3ODMtOWU1MC00ODE4LWI1NTktYmY1MzZiOWVkZjZkXkEyXkFqcGdeQXVyNzc0MTgzMzU@._V1_UX182_CR0,0,182,268_AL_.jpg " group-title="PELICULA LATINO | TERROR",ASYLUM:TWISTED HORROR AND FANTASY TALES (2020)
+http://ia801502.us.archive.org/15/items/000_20201007/000013.mp4
+#EXTINF:-1 tvg-name="Avenida Cloverfield 10" tvg-logo="https://m.media-amazon.com/images/M/MV5BMjEzMjczOTIxMV5BMl5BanBnXkFtZTgwOTUwMjI3NzE@._V1_UX182_CR0,0,182,268_AL_.jpg" group-title="PELICULA LATINO | DRAMA",Avenida Cloverfield 10
+http://archive.org/download/4QU4M4N000_201904/4V3N1D4%20CR0083RF1L11.mp4
+#EXTINF:-1 tvg-name="BAC Nord Brigada De Investigación (2021)" tvg-logo="https://image.tmdb.org/t/p/w154/r2NnRp4mi4G3e0x9zINQIcnGNd8.jpg" group-title="PELICULA LATINO | ACCION",BAC Nord Brigada De Investigación (2021)
+https://archive.org/download/00-jicama/B4CN0RD.mp4
+#EXTINF:-1 tvg-name="Bajo El Hechizo Del Amor (2021)" tvg-logo="https://image.tmdb.org/t/p/w154/wNDu6aBv0yynUr8TcvSLUe8QLPt.jpg" group-title="PELICULA LATINO | ROMANCE",Bajo El Hechizo Del Amor (2021)
+https://archive.org/download/00-jicama/B4J03LH3CHIS0.mp4
+#EXTINF:-1 tvg-name="Bahía de invierno (2021)" tvg-logo="https://image.tmdb.org/t/p/w300/qIEVgsk9art4MY1O5hxQ0uvBrzv.jpg" group-title="PELICULA LATINO | ROMANCE",Bahía de invierno (2021)
+https://archive.org/download/00azucar/SDR/B41A.mp4
+#EXTINF:-1 tvg-name="BAMBOO EN EL INVIERNO" tvg-logo="https://m.media-amazon.com/images/M/MV5BZDE3MGVhOGMtMGE0NC00MzA0LWFiMzgtMTJjMWJjYWUwNmI2XkEyXkFqcGdeQXVyNTM3MDMyMDQ@._V1_UY268_CR9,0,182,268_AL_.jpg group-title=" group-title="PELICULA LATINO | LATINO EXTRA",BAMBOO EN EL INVIERNO
+http://archive.org/download/peliculas-cristianas/Bamboo%20en%20el%20Invierno.mkv
+#EXTINF:-1 tvg-name="Barbie Chelsea el cumpleanos perdido" tvg-logo="https://image.tmdb.org/t/p/w154/fuV4ybeV2PRd4WjTsEYqxkcIpMy.jpg" group-title="PELICULA LATINO | LATINO EXTRA",Barbie Chelsea el cumpleanos perdido
+https://archive.org/download/00-sierte/b4rb13.mp4
+#EXTINF:-1 tvg-name="Barbie Grandes Sueños En La Gran Ciudad (2021)" tvg-logo="https://image.tmdb.org/t/p/w154/8PCeAhmRkiWYLBq0quetaFrHZp3.jpg" group-title="PELICULA LATINO | LATINO EXTRA",Barbie Grandes Sueños En La Gran Ciudad (2021)
+https://archive.org/download/00-jicama/B4RB1E.mp4
+#EXTINF:-1 tvg-name="BATALLA EXTREMA!! LOS TRES GRANDES SUPER SAIYAJIN" tvg-logo="http://archive.org/download/entertaiment09/B474LL43X7R3M4.jpg" group-title="PELICULA LATINO | ANIMACION",BATALLA EXTREMA!! LOS TRES GRANDES SUPER SAIYAJIN
+http://archive.org/download/cocinillas-17508325-115878909-1706x-960/7.mkv
+#EXTINF:-1 tvg-name="Bartkowiak" tvg-logo="https://m.media-amazon.com/images/M/MV5BNmIwOTc1ZmQtNjdiMy00NWVmLWE3ODktNmM0NmMwNmRmMDk3XkEyXkFqcGdeQXVyMTEzMTI1Mjk3._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | ACCION",Bartkowiak
+https://archive.org/download/pacto1/b4rt.mp4
+#EXTINF:-1 tvg-name="Batman The Long Halloween Part Two" tvg-logo="https://m.media-amazon.com/images/M/MV5BYTZkZTM0NjYtN2Q2OS00YThjLWFkYTAtZDAwOWM3NjY1YjlhXkEyXkFqcGdeQXVyMTEyNzgwMDUw._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | LATINO EXTRA",Batman The Long Halloween Part Two
+https://archive.org/download/pacto1/baha.mp4
+#EXTINF:-1 tvg-name="Batman The Long Halloween Part One" tvg-logo="https://img.repelis.id/cover/batman-the-long-halloween-part-one-2-1624327802.jpg" group-title="PELICULA LATINO | LATINO EXTRA",Batman The Long Halloween Part One
+https://archive.org/download/fdr_20210624/b4th4l.mp4
+#EXTINF:-1 tvg-name="BIA Un Mundo Al Revés" tvg-logo="https://image.tmdb.org/t/p/w154/3zV7PVZeDF3ebqArBwsjmyY8TO.jpg" group-title="PELICULA LATINO | COMEDIA",BIA Un Mundo Al Revés
+https://archive.org/download/esd_20210305/b1a.mp4
+#EXTINF:-1 tvg-name="Bienvenido Al Mundo De Los Ogglies" tvg-logo="https://m.media-amazon.com/images/M/MV5BZjNmNWZjNTMtZjBjOS00ODVlLTk5YmUtMzNhOTQ5NzUxZGExXkEyXkFqcGdeQXVyMjMwODE4ODI@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | LATINO EXTRA",Bienvenido Al Mundo De Los Ogglies
+https://archive.org/download/00chayo/rt/0gg1.mp4
+#EXTINF:-1 tvg-name="Bill and Ted's bogus journey" tvg-logo="https://i.ibb.co/fMpyvdP/Bill-and-Ted-s-bogus-journey-Copiar.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Bill and Ted's bogus journey
+https://archive.org/download/bill-and-teds-excellent-adventure/algo/El%20alucinante%20viaje%20de%20Bill%20y%20Ted%20%281991%29.mkv
+#EXTINF:-1 tvg-name="Bill and Ted excellent adventure" tvg-logo="https://i.ibb.co/QQ0fMCR/Bill-and-Ted-excellent-adventure-Copiar.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Bill and Ted excellent adventure
+https://archive.org/download/bill-and-teds-excellent-adventure/algo/Bill%20And%20Teds%20Excellent%20Adventure.mkv
+#EXTINF:-1 tvg-name="Blade Runner (1982)" tvg-logo="https://archive.org/download/bla2por/blapor.png" group-title="PELICULA LATINO | LATINO EXTRA",Blade Runner (1982)
+https://archive.org/download/006_20200426/006.mkv
+#EXTINF:-1 tvg-name="BOAT TRIP Este barco es un peligro" tvg-logo="https://m.media-amazon.com/images/M/MV5BMjAxNzQ4MjczMV5BMl5BanBnXkFtZTYwNjEzNTk5._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | COMEDIA",BOAT TRIP Este barco es un peligro
+https://archive.org/download/c18c087a-b078-45f5-ba8a-d966acb2b669/b04t.mp4
+#EXTINF:-1 tvg-name="Cacería Jurásica (2021)" tvg-logo="https://image.tmdb.org/t/p/w300/wto7rICtlIr8MpekJhhnh2CPBK6.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Cacería Jurásica (2021)
+https://archive.org/download/00azucar/SDR/C4C3R1.mp4
+#EXTINF:-1 tvg-name="Caos" tvg-logo="https://i.ibb.co/n65z2fs/caos1.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Caos
+https://archive.org/download/tinaco_20210405/Ch40s.mkv
+#EXTINF:-1 tvg-name="Cerca de ti" tvg-logo="https://image.tmdb.org/t/p/w185/gNwvuL1ybHSro7K79VAxdsfG7qj.jpg" group-title="PELICULA LATINO | DRAMA",Cerca de ti
+https://archive.org/download/descarga_202101/hgty/c3rc4.mp4
+#EXTINF:-1 tvg-name="CHARLIE Y LA FABRICA DE CHOCOLATES" tvg-logo="https://m.media-amazon.com/images/M/MV5BNjcxMjg1Njg2NF5BMl5BanBnXkFtZTcwMjQ4NzMzMw@@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | LATINO EXTRA",CHARLIE Y LA FABRICA DE CHOCOLATES
+https://archive.org/download/flor_20210624/CH4R.mp4
+#EXTINF:-1 tvg-name="Chica Skater" tvg-logo="https://image.tmdb.org/t/p/w154/5X12L80iPN51xkA8p395hRlV6UI.jpg" group-title="PELICULA LATINO | DRAMA",Chica Skater
+https://archive.org/download/dfrte/ch1k4sk4.mp4
+#EXTINF:-1 tvg-name="Cielo de Medianoche" tvg-logo="http://archive.org/download/buff_20210124/medianoche.png" group-title="PELICULA LATINO | CIENCIA FICCION",Cielo de Medianoche
+https://ia601508.us.archive.org/18/items/hydrogen_202101/1_5154673870094991849.mp4
+#EXTINF:-1 tvg-name="CJ7" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTUxNTQxNTY5OF5BMl5BanBnXkFtZTcwNjEyNjg1MQ@@._V1_UX182_CR0,0,182,268_AL_.jpg " group-title="PELICULA LATINO | COMEDIA",CJ7
+http://ia601402.us.archive.org/28/items/ziduyaliri_mail-register_06/06.mp4
+#EXTINF:-1 tvg-name="CIELO ROJO SANGRE" tvg-logo="https://m.media-amazon.com/images/M/MV5BMDQ0MWEzMDEtMGZmNC00NjQ0LWJlNDItZDMyNDc5MmFkODJjXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | TERROR",CIELO ROJO SANGRE
+https://archive.org/download/02sssd/c1el0r0j0.mp4
+#EXTINF:-1 tvg-name="COMO HACKEAR A TU JEFE" tvg-logo="https://m.media-amazon.com/images/M/MV5BZWZhMjY5YmQtMmJmNC00YWFiLWExYzEtYTczODM4YjdjMjYxXkEyXkFqcGdeQXVyMzMyNjg0MTc@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | COMEDIA",COMO HACKEAR A TU JEFE
+https://archive.org/download/0hyu_20210713/c0m0h4ck.mp4
+#EXTINF:-1 tvg-name="Contrabando" tvg-logo="https://m.media-amazon.com/images/M/MV5BMjE3NzY5NTg0OF5BMl5BanBnXkFtZTcwODk4MzgxNw@@._V1_UX182_CR0,0,182,268_AL_.jpg" group-title="PELICULA LATINO | ACCION",Contrabando
+http://ia601509.us.archive.org/16/items/2_20191128_20191128_1720/16.mp4
+#EXTINF:-1 tvg-name="Cowboys & Aliens" tvg-logo="http://archive.org/download/buff_20210124/vaqueros-vs-aliens.jpg" group-title="PELICULA LATINO | CIENCIA FICCION",Cowboys & Aliens
+https://ia601402.us.archive.org/24/items/uranion/1_5102974163342065908mh.mp4
+#EXTINF:-1 tvg-name="Crónicas de Navidad" tvg-logo="https://i.ibb.co/5kz8kN0/Cronicas-DENavidad.jpg" group-title="PELICULA LATINO | LATINO EXTRA",Crónicas de Navidad
+http://ia801502.us.archive.org/1/items/The.Predator.BRSf.Latino489498498494/Cr0nicaNav1dad.m1080p.Castellano64867489749486498.mp4
+#EXTINF:-1 tvg-name="Cuentos Al Caer La Noche (2021)" tvg-logo="https://image.tmdb.org/t/p/w154/ysJte1iqN8pFQ470tumnViB1wHP.jpg" group-title="PELICULA LATINO | LATINO EXTRA",Cuentos Al Caer La Noche (2021)
+https://archive.org/download/00-coco/CU3NTOSD3L4N0CH3.mp4
+#EXTINF:-1 tvg-name="DANIEL EL TRAVIESO" tvg-logo="https://m.media-amazon.com/images/M/MV5BOWY1NGQ3YjktMmU0MS00Y2YyLThlOGEtNTNjNDJkNjVjZTM4XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | LATINO EXTRA",DANIEL EL TRAVIESO
+http://archive.org/download/02_20200612/02.mp4
+#EXTINF:-1 tvg-name="DC SUPER HERO GIRLS LEGENDS OF ATLANTIS" tvg-logo="https://m.media-amazon.com/images/M/MV5BOGMzNDQ2NDEtODFkNS00NzQ1LWJiOGMtYjZiZDBjYmY5NmQ3XkEyXkFqcGdeQXVyMzYyODU2NTU@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | LATINO EXTRA",DC SUPER HERO GIRLS LEGENDS OF ATLANTIS
+http://ia801506.us.archive.org/18/items/sototo_patonce_01/01.mp4
+#EXTINF:-1 tvg-name="De La Nada Scooby Doo (2021)" tvg-logo="https://image.tmdb.org/t/p/w154/x8GhefqOhKv8ilKC4UN5B2ax08.jpg" group-title="PELICULA LATINO | LATINO EXTRA",De La Nada Scooby Doo (2021)
+https://archive.org/download/00-coco/D3L4N4D4.mp4
+#EXTINF:-1 tvg-name="DEVUELVEME A MI GOHAN" tvg-logo="http://archive.org/download/entertaiment09/D3VU3LV3M34M1G0H4N.jpg" group-title="PELICULA LATINO | ANIMACION",DEVUELVEME A MI GOHAN
+http://archive.org/download/cocinillas-17508325-115878909-1706x-960/1.mkv
+#EXTINF:-1 tvg-name="DICHA" tvg-logo="https://m.media-amazon.com/images/M/MV5BYmFjNWY5NjQtMTJiNC00NjFlLWIxMGQtNzhmMmQ0MjhiZjQyXkEyXkFqcGdeQXVyMTEyMjM2NDc2._V1_UX182_CR0,0,182,268_AL_.jpg" group-title="PELICULA LATINO | DRAMA",DICHA
+https://archive.org/download/qu3fu3ch4o/d1ch4.mp4
+#EXTINF:-1 tvg-name="DREAMER CAMINO HACIA LA VICTORIA" tvg-logo="https://m.media-amazon.com/images/M/MV5BY2NjNjJkOTQtOTU1Ny00ZWYxLWFjOWYtYjZkOTg4MWU1MGYwXkEyXkFqcGdeQXVyNjc3MjQzNTI@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | DRAMA",DREAMER CAMINO HACIA LA VICTORIA
+https://archive.org/download/pacto1/DR34.mp4
+#EXTINF:-1 tvg-name="Dragon Fury (2021)" tvg-logo="https://image.tmdb.org/t/p/w154/6WcJ4cV2Y3gnTYp5zHu968TYmTJ.jpg" group-title="PELICULA LATINO | LATINO EXTRA",Dragon Fury (2021)
+https://archive.org/download/00-jicama/DR4G0NFURY.mp4
+#EXTINF:-1 tvg-name="Dulce Y Amargo" tvg-logo="https://image.tmdb.org/t/p/w154/3yGwAPl6LWpi8QwHjwCMaqsPgNB.jpg" group-title="PELICULA LATINO | COMEDIA",Dulce Y Amargo
+https://archive.org/download/dfrte/dulc3y4m4.mp4
+#EXTINF:-1 tvg-name="EL ATAQUE DEL DRAGON" tvg-logo="http://archive.org/download/entertaiment09/3L474QU3D3LDR460N.jpg" group-title="PELICULA LATINO | ANIMACION",EL ATAQUE DEL DRAGON
+http://archive.org/download/cocinillas-17508325-115878909-1706x-960/13.mkv
+#EXTINF:-1 tvg-name="El Escape De Akilla" tvg-logo="https://image.tmdb.org/t/p/w154/vUejGoNyr6kyQ1NBApTzMKvhckY.jpg" group-title="PELICULA LATINO | DRAMA",El Escape De Akilla
+https://archive.org/download/h1erb4/3lsc4p3dek1ra.mp4
+#EXTINF:-1 tvg-name="EL HOMBRE ARAÑA 1" tvg-logo="https://m.media-amazon.com/images/M/MV5BZDEyN2NhMjgtMjdhNi00MmNlLWE5YTgtZGE4MzNjMTRlMGEwXkEyXkFqcGdeQXVyNDUyOTg3Njg@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | LATINO EXTRA",EL HOMBRE ARAÑA 1
+https://archive.org/download/desct_202107/h41.mp4
+#EXTINF:-1 tvg-name="EL HOMBRE MAS FUERTE DE ESTE MUNDO" tvg-logo="http://archive.org/download/entertaiment09/3LH0MBR3M45FU3R73D33573MUND0.png" group-title="PELICULA LATINO | ANIMACION",EL HOMBRE MAS FUERTE DE ESTE MUNDO
+http://archive.org/download/cocinillas-17508325-115878909-1706x-960/2.mkv
+#EXTINF:-1 tvg-name="EL HOMBRE DEL AGUA" tvg-logo="https://m.media-amazon.com/images/M/MV5BOWMzNzQ2YTctYmE1Ni00ZjUyLThlOWYtOGNhYmU1ZTkzOWIxXkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | DRAMA",EL HOMBRE DEL AGUA
+https://archive.org/download/0hyu_20210713/h0mbr34gu4.mp4
+#EXTINF:-1 tvg-name="El Mapa De Los Instantes Perfectos" tvg-logo="https://image.tmdb.org/t/p/w154/foHto5PECzIaKT4ADV9x2nWY0jg.jpg" group-title="PELICULA LATINO | DRAMA",El Mapa De Los Instantes Perfectos
+https://archive.org/download/esd_20210305/3lm4p4d3l0s1nt4nt3s.mp4
+#EXTINF:-1 tvg-name="EL PODER INVENSIBLE" tvg-logo="http://archive.org/download/entertaiment09/3LP0D3R1NV3NC1BL3.png" group-title="PELICULA LATINO | ANIMACION",EL PODER INVENSIBLE
+http://archive.org/download/cocinillas-17508325-115878909-1706x-960/8.mkv
+#EXTINF:-1 tvg-name="EL PAQUETE" tvg-logo="https://m.media-amazon.com/images/M/MV5BZmZiYTI2MDMtZjVkMi00YjhkLWI1ZDYtZjJjNzlhZmQ3NDUyXkEyXkFqcGdeQXVyNzA0ODkzNw@@._V1_UX182_CR0,0,182,268_AL_.jpg " group-title="PELICULA LATINO | COMEDIA",EL PAQUETE
+http://ia601402.us.archive.org/22/items/6wQiVCGFZj4jj4A/6wQiVCGFZj4jj4A.mp4
+#EXTINF:-1 tvg-name="EL REGRESO DEL GUERRERO LEGENDARIO" tvg-logo="http://archive.org/download/entertaiment09/3LR3GR350D3L6U3RR3R0L363ND4R10.jpg" group-title="PELICULA LATINO | ANIMACION",EL REGRESO DEL GUERRERO LEGENDARIO
+http://archive.org/download/cocinillas-17508325-115878909-1706x-960/10.mkv
+#EXTINF:-1 tvg-name="El Resort Del Amor" tvg-logo="https://m.media-amazon.com/images/M/MV5BZjhhN2RhNGMtM2VkYS00MjkwLTg4M2MtOWQ2ZTE2NTg0MTBmXkEyXkFqcGdeQXVyMDA4NzMyOA@@._V1_FMjpg_UX1000_.jpg" group-title="PELICULA LATINO | ROMANCE",El Resort Del Amor
+https://archive.org/download/pacto1/r3s0r.mp4
+#EXTINF:-1 tvg-name="El rey del fin del mundo" tvg-logo="https://image.tmdb.org/t/p/w300/A1PrC0mVUcMNF1165I6yw2djuG3.jpg" group-title="PELICULA LATINO | DRAMA",El rey del fin del mundo
+https://archive.org/download/00azucar/SDR/3LR3Y.mp4
